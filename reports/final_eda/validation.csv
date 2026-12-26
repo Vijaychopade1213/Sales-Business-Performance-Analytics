@@ -1,0 +1,39 @@
+﻿Section,Check,Status
+97.1 Source,EDA matches transformed CSV,PASS
+97.1 Source,Expected transaction grain,PASS
+97.1 Source,Valid quantities and dates,PASS
+97.1 Source,All calendar months present,PASS
+97.1 Source,Missing discounts preserved,PASS
+97.1 Source,Gross revenue,PASS
+97.1 Source,Cost,PASS
+97.1 Source,Discount rounding,PASS
+97.1 Source,Net revenue,PASS
+97.1 Source,Gross profit,PASS
+97.1 Source,Margin,PASS
+97.2 KPIs,All references available,PASS
+97.2 KPIs,All KPI differences within tolerance,PASS
+97.2 KPIs,Known cost bridge,PASS
+97.2 KPIs,Known discount bridge,PASS
+97.3 Reports,Baseline report counts,PASS
+97.3 Reports,Every CSV has data,PASS
+97.3 Reports,Recorded validation statuses,PASS
+97.3 Reports,Full yearly trend restored,PASS
+97.4 Charts,All 178 images across 11 sections,PASS
+97.4 Charts,All PNG paths accounted for,PASS
+97.4 Charts,All hashes match catalog,PASS
+97.4 Charts,Every image linked in both guides,PASS
+97.5 Findings,Published metrics agree,PASS
+97.5 Findings,"Annual orders, revenue and profit",PASS
+97.5 Findings,Annual growth,PASS
+97.5 Findings,Peak and low months,PASS
+97.5 Findings,Retail margin above online,PASS
+97.5 Findings,Discounts through 15% profitable,PASS
+97.5 Findings,RFM group counts,PASS
+97.6 Replay,Code and data match validated run,PASS
+97.6 Replay,Inventory covered,PASS
+97.6 Replay,354 EDA reports compared,PASS
+97.7 Power BI inputs,Customer key maps to one profile,PASS
+97.7 Power BI inputs,Product key maps to one profile,PASS
+97.7 Power BI inputs,Required keys populated,PASS
+97.7 Power BI inputs,Calendar fields consistent,PASS
+97.7 Power BI inputs,RFM keys align,PASS

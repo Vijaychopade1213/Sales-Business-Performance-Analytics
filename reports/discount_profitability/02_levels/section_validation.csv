@@ -1,0 +1,6 @@
+﻿Validation Check,Status
+Orders and amounts reconcile,PASS
+Order outcomes balance,PASS
+Unknown amounts and rates stay missing,PASS
+Zero discount kept separate,PASS
+Revenue shares sum to 100,PASS

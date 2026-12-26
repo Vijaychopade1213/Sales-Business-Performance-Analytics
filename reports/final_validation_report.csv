@@ -1,0 +1,15 @@
+Quality Check,Issue Count,Status
+Duplicate records,0,PASS
+Duplicate order IDs,0,PASS
+Missing customer names,0,PASS
+Missing payment methods,0,PASS
+Invalid quantities,0,PASS
+Invalid unit prices,0,PASS
+Invalid cost prices,0,PASS
+Invalid discount values,0,PASS
+Cost greater than selling price,0,PASS
+Missing order dates,0,PASS
+Dates outside expected range,0,PASS
+Region formatting issues,0,PASS
+Category whitespace issues,0,PASS
+Discount flag mismatches,0,PASS

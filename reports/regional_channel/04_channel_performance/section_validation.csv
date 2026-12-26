@@ -1,0 +1,38 @@
+﻿Validation Check,Status
+Two sales channels available,PASS
+Expected channel names available,PASS
+Unique sales channel records,PASS
+Orders reconciled,PASS
+Quantity reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Gross revenue reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+Profitable orders reconciled,PASS
+Loss orders reconciled,PASS
+Break-even orders reconciled,PASS
+Revenue contribution reconciled,PASS
+Profit contribution reconciled,PASS
+Order contribution reconciled,PASS
+Quantity contribution reconciled,PASS
+Weighted margins correct,PASS
+Average order values correct,PASS
+Financial coverage valid,PASS
+Loss order rates valid,PASS
+Effective discount rates valid,PASS
+Unique customer activity records,PASS
+Customer count reconciled,PASS
+Customer orders reconciled,PASS
+Online customer orders reconciled,PASS
+Retail customer orders reconciled,PASS
+Customer usage counts reconciled,PASS
+Customer preference counts reconciled,PASS
+Customer usage percentages reconciled,PASS
+Customer preference percentages reconciled,PASS
+Customer online shares valid,PASS
+Comparison report complete,PASS
+Business insights complete,PASS
+Executive summary complete,PASS
+Previous geographical validation passed,PASS
+Original dataset unchanged,PASS

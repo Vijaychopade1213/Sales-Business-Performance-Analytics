@@ -1,0 +1,11 @@
+﻿Limitation,Description,Business Consideration
+Synthetic Dataset,Transactions were generated for portfolio analysis.,Do not present findings as actual company performance.
+Incomplete Financial Records,Some transactions have unknown discounts and profitability.,Interpret financial KPIs using known financial records.
+Limited Historical Period,Only three calendar years are available.,Avoid treating historical growth as a reliable forecast.
+Inventory Data Unavailable,"Stock levels, stockouts and holding costs are unavailable.",Validate inventory recommendations with operational data.
+Gross Profit Only,Operating expenses and taxes are excluded.,Do not interpret gross profit as net business profit.
+ABC Thresholds,ABC classes use cumulative contribution thresholds.,Treat classifications as analyst-defined portfolio benchmarks.
+Growth Base Effect,Small previous-year values may produce high growth percentages.,Evaluate absolute changes alongside percentage growth.
+No Causal Analysis,Descriptive findings do not establish causes.,Investigate underlying factors before implementing changes.
+Priority Classification,High and Medium priorities are analyst-assigned.,Confirm priorities with business stakeholders.
+Concentration Measurement,HHI measures internal portfolio concentration.,Do not interpret it as external market concentration.

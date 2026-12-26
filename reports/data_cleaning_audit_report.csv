@@ -1,0 +1,13 @@
+Cleaning Activity,Count,Action Taken
+Original dataset,100000,Raw records received
+Duplicate records removed,0,Exact duplicates removed
+Customer names recovered,800,Recovered using customer ID mapping
+Missing payment methods handled,600,Replaced with Unknown
+Missing discounts identified,400,Flagged without imputation
+Invalid quantities rejected,349,Separated into rejected transactions CSV
+Region formatting corrected,500,Standardized capitalization
+Category formatting corrected,299,Removed unnecessary whitespace
+Missing discounts remaining,398,Retained for transparent reporting
+Final retained records,99151,Cleaned dataset
+Quality checks passed,14,Post-cleaning validation
+Quality checks failed,0,Post-cleaning validation

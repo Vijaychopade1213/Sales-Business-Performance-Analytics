@@ -1,0 +1,12 @@
+﻿section,figures,plotting_cells,minimum_width_px,total_bytes,size_mib
+01_univariate,6,6,2174,679772,0.65
+02_bivariate,7,7,2169,919067,0.88
+03_multivariate,8,8,2195,2604802,2.48
+04_correlation,15,4,1633,2081905,1.99
+05_outliers,23,9,1232,1808812,1.73
+06_financial,21,6,1230,1760963,1.68
+07_time_series,29,7,1517,6681537,6.37
+08_products,29,6,1358,3366611,3.21
+09_regional,30,6,1153,2137336,2.04
+10_customers,6,6,1864,920420,0.88
+11_discounts,4,4,1684,352243,0.34

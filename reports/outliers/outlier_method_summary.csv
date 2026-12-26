@@ -1,0 +1,4 @@
+﻿Method,Total Transactions,Total Outlier Occurrences,Flagged Transactions,Unflagged Transactions,Flagged Percentage,Multiple Flag Transactions
+IQR,99151,101855,23822,75329,24.02598057508245,17720
+Z-Score,99151,18047,7266,91885,7.328216558582364,3723
+Modified Z-Score,99151,124741,29180,69971,29.429859507216268,21233

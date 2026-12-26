@@ -1,0 +1,16 @@
+Validation Check,Status
+Numerical report exists,PASS
+Categorical report exists,PASS
+Numerical report shape,PASS
+Categorical report shape,PASS
+Quantity record count,PASS
+Net revenue record count,PASS
+Profit record count,PASS
+Missing profit values,PASS
+Categorical missing values,PASS
+Unique regions,PASS
+Unique product categories,PASS
+Unique sales channels,PASS
+Unique cities,PASS
+Unique subcategories,PASS
+Original dataset unchanged,PASS

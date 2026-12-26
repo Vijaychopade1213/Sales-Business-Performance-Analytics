@@ -1,0 +1,16 @@
+﻿Metric,Value
+Total Variable Pairs,45.0
+Direction Agreements,42.0
+Direction Disagreements,3.0
+Direction Agreement (%),93.33333333333333
+Strength Agreements,29.0
+Strength Disagreements,16.0
+Strength Agreement (%),64.44444444444444
+Pearson Stronger,17.0
+Spearman Stronger,28.0
+Equal Strength,0.0
+Mean Absolute Difference,0.08525160127714364
+Median Absolute Difference,0.057237080186768034
+Maximum Absolute Difference,0.4437514660838629
+Minimum Absolute Difference,7.834274072605093e-05
+Method Coefficient Agreement,0.9610943591459653

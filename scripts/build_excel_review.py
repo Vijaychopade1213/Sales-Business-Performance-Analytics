@@ -1,0 +1,167 @@
+﻿"""Rebuild the Excel management report from project data and validated KPIs."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import numpy as np
+import pandas as pd
+from openpyxl import Workbook, load_workbook
+from openpyxl.chart import LineChart, BarChart, Reference
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.table import Table, TableStyleInfo
+
+root = Path(__file__).resolve().parents[1]
+dest = root / "excel" / "Sales_Executive_Review.xlsx"
+dest.parent.mkdir(exist_ok=True)
+sales = pd.read_csv(root / "data/processed/retail_sales_transformed.csv", parse_dates=["order_date"])
+ref = pd.read_csv(root / "reports/business_kpi_summary.csv").set_index("KPI")["Value"]
+known = sales.discount.notna()
+if not sales.order_id.is_unique or sales.order_id.isna().any():
+    raise ValueError("Order IDs must be unique and complete")
+for field in ["net_revenue", "profit", "discount_amount", "profit_margin"]:
+    if not sales[field].notna().equals(known):
+        raise ValueError(field)
+net, profit = sales.net_revenue.sum(), sales.profit.sum()
+values = {
+    "Total Gross Revenue": sales.gross_revenue.sum(),
+    "Total Known Discount": sales.discount_amount.sum(),
+    "Total Known Net Revenue": net,
+    "Total Product Cost": sales.total_cost.sum(),
+    "Known-Discount Product Cost": sales.loc[known, "total_cost"].sum(),
+    "Total Known Gross Profit": profit,
+    "Overall Profit Margin": 100 * profit / net,
+    "Total Orders": len(sales),
+    "Total Customers": sales.customer_id.nunique(),
+    "Total Products": sales.product_id.nunique(),
+    "Total Quantity Sold": sales.quantity.sum(),
+    "Known-Discount Average Order Value": net / known.sum(),
+    "Profitable Orders": sales.profit.gt(0).sum(),
+    "Loss-Making Orders": sales.profit.lt(0).sum(),
+    "Break-Even Orders": sales.profit.eq(0).sum(),
+    "Unknown Profit Orders": (~known).sum(),
+    "Financial Data Coverage": 100 * known.mean(),
+}
+if set(ref.index) != set(values) or not np.allclose(ref, pd.Series(values)[ref.index], atol=.005, rtol=0):
+    raise ValueError("KPI mismatch. Review the source and reference before publishing.")
+
+book = Workbook()
+dashboard = book.active
+dashboard.title = "Overview"
+navy, teal, pale = "123349", "006C70", "E4F3F3"
+money, percent, count = '#,##0.00;[Red](#,##0.00);0.00', '0.00%;[Red](0.00%);0.00%', '#,##0'
+
+
+def strip(ws, row, left, right, text, bg=navy, fg="FFFFFF", size=11):
+    ws.merge_cells(start_row=row, start_column=left, end_row=row, end_column=right)
+    cell = ws.cell(row, left, text)
+    cell.fill = PatternFill("solid", fgColor=bg)
+    cell.font = Font(name="Calibri", size=size, bold=True, color=fg)
+    cell.alignment = Alignment(vertical="center", horizontal="left", indent=1)
+    ws.row_dimensions[row].height = size + 14
+    return cell
+
+
+def setup(ws, title, subtitle, widths):
+    ws.sheet_view.showGridLines = False
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 1
+    for i, width in enumerate(widths, 1):
+        ws.column_dimensions[get_column_letter(i)].width = width
+    strip(ws, 1, 1, len(widths), title, size=17)
+    strip(ws, 2, 1, len(widths), subtitle, teal)
+    if ws.title != "Overview":
+        ws.freeze_panes = "B5"
+
+
+def sheet(name, frame, widths, formats, note):
+    ws = book.create_sheet(name)
+    setup(ws, name + "   /   Sales review", note, widths)
+    ws.append([])
+    ws.append(list(frame.columns))
+    for row in frame.itertuples(index=False, name=None):
+        ws.append([None if pd.isna(v) else v for v in row])
+        ws.row_dimensions[ws.max_row].height = 19
+        for cell, fmt in zip(ws[ws.max_row], formats):
+            cell.number_format = fmt
+    tab = Table(displayName="Review" + name, ref=f"A4:{get_column_letter(len(widths))}{ws.max_row}")
+    tab.tableStyleInfo = TableStyleInfo(name="TableStyleMedium2", showRowStripes=True)
+    ws.add_table(tab)
+    ws.row_dimensions[4].height = 26
+    return ws
+
+
+sales["period"] = sales.order_date.dt.strftime("%Y-%m")
+frames = {}
+for name, key in [("Monthly", "period"), ("Category", "category"), ("Region", "region"),
+                  ("Channel", "sales_channel")]:
+    grouped = sales.groupby(key)
+    result = grouped.agg(Orders=("order_id", "size"), Known=("profit", "count"))
+    result[["Net revenue", "Gross profit"]] = grouped[["net_revenue", "profit"]].sum(min_count=1)
+    result["Margin"] = result["Gross profit"] / result["Net revenue"].replace(0, np.nan)
+    result["AOV"] = result["Net revenue"] / result.Known.replace(0, np.nan)
+    result["Coverage"] = result.Known / result.Orders
+    if name != "Monthly":
+        result = result.sort_values("Net revenue", ascending=False)
+    frame = result.rename_axis("Month" if name == "Monthly" else name).reset_index()
+    frames[name] = frame
+    sheet(name, frame, [24, 13, 13, 21, 21, 14, 16, 15],
+          ["General", count, count, money, money, percent, money, percent],
+          "INR   /   Known = orders with recorded discounts. Margin and AOV use known orders only.")
+
+audit = pd.DataFrame({"Metric": ref.index, "Calculated": pd.Series(values)[ref.index].values,
+                      "Reference": ref.values, "Difference": pd.Series(values)[ref.index].values - ref.values,
+                      "Result": "PASS"})
+frames["Validation"] = audit
+sheet("Validation", audit, [43, 23, 23, 17, 14], ["General", money, money, "0.000000", "General"],
+      "Compared with business_kpi_summary.csv   /   Margin and coverage in percentage points. Tolerance 0.005.")
+setup(dashboard, "Retail sales   /   Executive review",
+      f"Synthetic data    |    {sales.period.min()} to {sales.period.max()}    |    INR    |    {len(sales):,} orders",
+      [14] * 12)
+
+for i, (label, value, fmt) in enumerate([
+    ("Known net revenue", net, money), ("Known gross profit", profit, money),
+    ("Weighted margin", profit / net, percent), ("Average order value", net / known.sum(), money)
+]):
+    col = 1 + 3*i
+    strip(dashboard, 4, col, col+2, label, teal)
+    strip(dashboard, 5, col, col+2, value, pale, navy, 15).number_format = fmt
+
+for name, chart, anchor, title in [
+    ("Monthly", LineChart(), "A7", "Monthly net revenue (INR)"),
+    ("Category", BarChart(), "G7", "Net revenue by category (INR)")
+]:
+    ws = book[name]
+    chart.add_data(Reference(ws, min_col=4, min_row=4, max_row=ws.max_row), titles_from_data=True)
+    chart.set_categories(Reference(ws, min_col=1, min_row=5, max_row=ws.max_row))
+    chart.title, chart.legend, chart.width, chart.height = title, None, 15.5, 8.7
+    chart.y_axis.numFmt = '0,,"M"'
+    if name == "Monthly":
+        chart.x_axis.tickLblSkip = 6
+        chart.series[0].graphicalProperties.line.solidFill = teal
+    else:
+        chart.type = "bar"
+        chart.series[0].graphicalProperties.solidFill = "21658A"
+    dashboard.add_chart(chart, anchor)
+strip(dashboard, 26, 1, 12, f"Financial coverage   {known.mean():.2%}    |    {(~known).sum():,} missing discounts remain blank and are excluded from profit and revenue.", pale, navy)
+strip(dashboard, 27, 1, 12, "Read the detail tabs for monthly trends, categories, regions and channels. Validation compares all 17 KPIs.", navy)
+dashboard.print_area = "A1:L27"
+with TemporaryDirectory(dir=dest.parent) as tmp:
+    path = Path(tmp) / dest.name
+    book.save(path)
+    check = load_workbook(path)
+    if len(check["Overview"]._charts) != 2:
+        raise ValueError("Chart count")
+    for name, frame in frames.items():
+        rows = list(check[name].values)
+        saved = pd.DataFrame(rows[4:], columns=rows[3])
+        pd.testing.assert_frame_equal(saved, frame, check_dtype=False, atol=.000001, rtol=0)
+        if name != "Validation":
+            np.testing.assert_allclose(saved[["Orders", "Known", "Net revenue", "Gross profit"]].sum(),
+                                       [len(sales), known.sum(), net, profit], atol=.005, rtol=0)
+        print(name, len(saved))
+    check.close()
+    path.replace(dest)
+print(dest)
+

@@ -1,0 +1,9 @@
+﻿Validation Check,Status
+Every order counted once per customer,PASS
+Unknown financial orders retained,PASS
+SQL repeat definition,PASS
+Distribution covers all customers,PASS
+First and subsequent orders reconcile,PASS
+Distinct dates and additional orders reconcile,PASS
+First return only for customers with multiple dates,PASS
+Positive gaps reconcile with observed spans,PASS

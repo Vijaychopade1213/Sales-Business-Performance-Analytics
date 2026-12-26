@@ -1,0 +1,350 @@
+order_id,order_date,customer_id,customer_name,segment,region,state,city,product_id,product_name,category,sub_category,quantity,unit_price,discount,cost_price,payment_method,sales_channel,discount_missing_flag,rejection_reason
+ORD0041332,2023-02-21,C00731,Customer 00731,Small Business,South,Kerala,Kochi,P0169,Fitness Equipment Model 9,Sports,Fitness Equipment,-1,1878.89,0.2,1442.45,UPI,Online,0,Negative quantity
+ORD0015603,2023-01-09,C00705,Customer 00705,Consumer,North,Delhi,New Delhi,P0154,Personal Care Model 4,Grocery,Personal Care,-1,608.38,0.1,451.34,Credit Card,Retail Store,0,Negative quantity
+ORD0005465,2024-04-12,C00765,Customer 00765,Corporate,East,West Bengal,Kolkata,P0037,Smartphones Model 7,Electronics,Smartphones,-1,52376.96,0.1,32483.24,UPI,Retail Store,0,Negative quantity
+ORD0074018,2025-01-06,C01381,Customer 01381,Small Business,East,West Bengal,Kolkata,P0190,Football Model 10,Sports,Football,0,1718.28,0.05,1321.2,Credit Card,Retail Store,0,Zero quantity
+ORD0019527,2023-06-23,C00263,Customer 00263,Consumer,East,Bihar,Patna,P0120,Appliances Model 10,Home & Kitchen,Appliances,-1,1919.16,0.15,1118.38,UPI,Retail Store,0,Negative quantity
+ORD0096556,2025-01-30,C03236,Customer 03236,Corporate,West,Maharashtra,Pune,P0188,Football Model 8,Sports,Football,-1,883.16,0.2,524.89,Debit Card,Online,0,Negative quantity
+ORD0057505,2025-10-30,C00349,Customer 00349,Consumer,East,Odisha,Bhubaneswar,P0133,Beverages Model 3,Grocery,Beverages,0,462.86,0.1,277.56,UPI,Online,0,Zero quantity
+ORD0092177,2025-02-26,C03578,Customer 03578,Consumer,North,Delhi,New Delhi,P0129,Snacks Model 9,Grocery,Snacks,0,248.64,0.0,144.6,UPI,Online,0,Zero quantity
+ORD0093052,2024-04-25,C01401,Customer 01401,Corporate,West,Gujarat,Ahmedabad,P0103,Home Decor Model 3,Home & Kitchen,Home Decor,0,252.96,0.05,156.56,Credit Card,Online,0,Zero quantity
+ORD0056108,2025-10-25,C00844,Customer 00844,Small Business,South,Karnataka,Bengaluru,P0158,Personal Care Model 8,Grocery,Personal Care,0,581.27,0.0,376.81,Debit Card,Retail Store,0,Zero quantity
+ORD0061342,2024-10-07,C00456,Customer 00456,Corporate,Central,Madhya Pradesh,Indore,P0131,Beverages Model 1,Grocery,Beverages,-1,98.7,0.25,78.7,Cash,Retail Store,0,Negative quantity
+ORD0079716,2025-04-24,C00607,Customer 00607,Consumer,North,Rajasthan,Jaipur,P0050,Shirts Model 10,Clothing,Shirts,-1,647.81,,543.23,UPI,Online,1,Negative quantity
+ORD0045980,2023-10-11,C03600,Customer 03600,Consumer,Central,Madhya Pradesh,Indore,P0155,Personal Care Model 5,Grocery,Personal Care,-1,436.37,0.1,258.3,Cash,Retail Store,0,Negative quantity
+ORD0059434,2024-01-26,C04749,Customer 04749,Consumer,West,Maharashtra,Pune,P0138,Beverages Model 8,Grocery,Beverages,0,349.94,0.0,233.79,UPI,Retail Store,0,Zero quantity
+ORD0039488,2025-12-14,C04585,Customer 04585,Corporate,West,Maharashtra,Mumbai,P0051,Jeans Model 1,Clothing,Jeans,-1,3244.03,0.1,2465.18,Credit Card,Online,0,Negative quantity
+ORD0090314,2024-06-21,C04934,Customer 04934,Consumer,South,Tamil Nadu,Chennai,P0046,Shirts Model 6,Clothing,Shirts,-1,719.86,0.0,546.3,UPI,Online,0,Negative quantity
+ORD0088045,2024-01-22,C04231,Customer 04231,Consumer,South,Tamil Nadu,Chennai,P0091,Furniture Model 1,Home & Kitchen,Furniture,-1,26942.19,0.15,22039.63,Debit Card,Online,0,Negative quantity
+ORD0080458,2024-06-07,C03373,Customer 03373,Consumer,South,Kerala,Kochi,P0039,Smartphones Model 9,Electronics,Smartphones,-1,23266.88,0.0,17417.0,Debit Card,Online,0,Negative quantity
+ORD0091609,2025-09-07,C03237,Customer 03237,Small Business,South,Kerala,Kochi,P0122,Snacks Model 2,Grocery,Snacks,-1,85.14,0.15,60.38,UPI,Online,0,Negative quantity
+ORD0009925,2024-10-26,C01075,Customer 01075,Consumer,North,Punjab,Ludhiana,P0164,Fitness Equipment Model 4,Sports,Fitness Equipment,-1,12163.68,0.0,8633.98,Credit Card,Online,0,Negative quantity
+ORD0090161,2025-11-10,C03986,Customer 03986,Consumer,South,Telangana,Hyderabad,P0058,Jeans Model 8,Clothing,Jeans,0,1194.96,0.15,964.31,UPI,Online,0,Zero quantity
+ORD0036564,2024-12-01,C03721,Customer 03721,Consumer,Central,Madhya Pradesh,Indore,P0072,Jackets Model 2,Clothing,Jackets,0,5689.13,0.15,4104.81,UPI,Retail Store,0,Zero quantity
+ORD0072447,2025-06-24,C03215,Customer 03215,Consumer,South,Tamil Nadu,Chennai,P0006,Mobile Accessories Model 6,Electronics,Mobile Accessories,-1,1979.83,0.3,1639.36,UPI,Online,0,Negative quantity
+ORD0016911,2025-10-26,C02213,Customer 02213,Consumer,East,Bihar,Patna,P0166,Fitness Equipment Model 6,Sports,Fitness Equipment,-1,11155.95,0.0,6813.18,UPI,Retail Store,0,Negative quantity
+ORD0017156,2025-11-19,C04450,Customer 04450,Corporate,South,Telangana,Hyderabad,P0193,Sportswear Model 3,Sports,Sportswear,0,1566.71,0.25,1325.42,Credit Card,Retail Store,0,Zero quantity
+ORD0027111,2023-04-12,C03470,Customer 03470,Consumer,Central,Madhya Pradesh,Indore,P0074,Jackets Model 4,Clothing,Jackets,-1,2657.84,0.1,1876.97,UPI,Online,0,Negative quantity
+ORD0009194,2023-05-17,C00083,Customer 00083,Consumer,South,Karnataka,Bengaluru,P0066,Footwear Model 6,Clothing,Footwear,0,1267.67,0.2,1049.04,UPI,Retail Store,0,Zero quantity
+ORD0091848,2023-04-12,C00535,Customer 00535,Corporate,East,Odisha,Bhubaneswar,P0180,Cricket Model 10,Sports,Cricket,-1,4089.58,0.25,2984.89,UPI,Retail Store,0,Negative quantity
+ORD0000183,2023-04-19,C03668,Customer 03668,Consumer,West,Maharashtra,Pune,P0099,Furniture Model 9,Home & Kitchen,Furniture,-1,18782.72,0.1,15258.49,UPI,Online,0,Negative quantity
+ORD0068404,2025-07-16,C02726,Customer 02726,Consumer,East,Odisha,Bhubaneswar,P0179,Cricket Model 9,Sports,Cricket,-1,6182.21,0.1,4882.55,UPI,Online,0,Negative quantity
+ORD0033359,2025-10-08,C03657,Customer 03657,Consumer,South,Tamil Nadu,Chennai,P0111,Appliances Model 1,Home & Kitchen,Appliances,-1,8572.29,0.0,5971.24,UPI,Retail Store,0,Negative quantity
+ORD0078821,2023-04-29,C04329,Customer 04329,Consumer,Central,Chhattisgarh,Raipur,P0022,Headphones Model 2,Electronics,Headphones,0,5751.99,0.1,3702.61,Cash,Retail Store,0,Zero quantity
+ORD0075390,2025-12-22,C00965,Customer 00965,Consumer,West,Gujarat,Ahmedabad,P0114,Appliances Model 4,Home & Kitchen,Appliances,-1,2084.2,0.05,1493.45,Cash,Retail Store,0,Negative quantity
+ORD0075498,2023-10-21,C03968,Customer 03968,Small Business,East,West Bengal,Kolkata,P0173,Cricket Model 3,Sports,Cricket,0,6326.21,0.1,4988.43,UPI,Retail Store,0,Zero quantity
+ORD0005861,2024-07-19,C00827,Customer 00827,Corporate,Central,Chhattisgarh,Raipur,P0052,Jeans Model 2,Clothing,Jeans,0,1444.44,0.05,1214.42,Unknown,Online,0,Zero quantity
+ORD0034668,2024-10-24,C00639,Customer 00639,Corporate,North,Delhi,New Delhi,P0024,Headphones Model 4,Electronics,Headphones,-1,3406.09,0.15,2167.97,Debit Card,Retail Store,0,Negative quantity
+ORD0053906,2025-03-23,C03047,Customer 03047,Consumer,North,Rajasthan,Jaipur,P0053,Jeans Model 3,Clothing,Jeans,-1,2880.5,0.15,2203.78,Credit Card,Online,0,Negative quantity
+ORD0041460,2023-08-20,C03396,Customer 03396,Consumer,North,Rajasthan,Jaipur,P0087,Cookware Model 7,Home & Kitchen,Cookware,-1,1503.04,0.1,1248.75,Debit Card,Online,0,Negative quantity
+ORD0019846,2024-03-14,C01354,Customer 01354,Corporate,North,Rajasthan,Jaipur,P0157,Personal Care Model 7,Grocery,Personal Care,-1,387.23,0.05,255.67,UPI,Online,0,Negative quantity
+ORD0002855,2025-01-16,C03316,Customer 03316,Consumer,Central,Chhattisgarh,Raipur,P0048,Shirts Model 8,Clothing,Shirts,-1,1033.18,0.1,763.61,UPI,Retail Store,0,Negative quantity
+ORD0042325,2023-10-24,C03455,Customer 03455,Consumer,North,Punjab,Ludhiana,P0106,Home Decor Model 6,Home & Kitchen,Home Decor,0,2838.2,0.0,2055.81,Credit Card,Retail Store,0,Zero quantity
+ORD0001261,2024-02-05,C02800,Customer 02800,Consumer,West,Gujarat,Ahmedabad,P0030,Headphones Model 10,Electronics,Headphones,-1,1548.48,0.05,904.87,Cash,Retail Store,0,Negative quantity
+ORD0036763,2024-10-08,C01907,Customer 01907,Consumer,West,Gujarat,Ahmedabad,P0034,Smartphones Model 4,Electronics,Smartphones,-1,37078.77,0.0,23774.35,Debit Card,Online,0,Negative quantity
+ORD0078915,2024-04-09,C01262,Customer 01262,Consumer,Central,Chhattisgarh,Raipur,P0059,Jeans Model 9,Clothing,Jeans,0,2823.85,0.0,2162.61,UPI,Online,0,Zero quantity
+ORD0057998,2024-11-28,C04229,Customer 04229,Consumer,South,Telangana,Hyderabad,P0026,Headphones Model 6,Electronics,Headphones,0,1999.31,0.0,1104.04,UPI,Online,0,Zero quantity
+ORD0097195,2023-08-09,C04286,Customer 04286,Consumer,West,Maharashtra,Pune,P0041,Shirts Model 1,Clothing,Shirts,-1,1795.06,0.2,1206.13,Credit Card,Online,0,Negative quantity
+ORD0092224,2024-01-11,C01761,Customer 01761,Small Business,Central,Madhya Pradesh,Indore,P0108,Home Decor Model 8,Home & Kitchen,Home Decor,-1,2918.55,0.3,2252.23,Credit Card,Retail Store,0,Negative quantity
+ORD0055415,2025-10-11,C03132,Customer 03132,Consumer,North,Punjab,Ludhiana,P0072,Jackets Model 2,Clothing,Jackets,-1,5689.13,0.05,4104.81,UPI,Retail Store,0,Negative quantity
+ORD0046556,2025-12-13,C00021,Customer 00021,Corporate,Central,Chhattisgarh,Raipur,P0057,Jeans Model 7,Clothing,Jeans,-1,1556.68,0.2,1126.67,UPI,Online,0,Negative quantity
+ORD0051825,2025-12-28,C00129,Customer 00129,Consumer,South,Kerala,Kochi,P0110,Home Decor Model 10,Home & Kitchen,Home Decor,0,3724.74,0.15,2492.87,Credit Card,Online,0,Zero quantity
+ORD0010890,2025-09-13,C00605,Customer 00605,Corporate,West,Gujarat,Ahmedabad,P0018,Laptops Model 8,Electronics,Laptops,-1,55521.13,0.25,33692.52,Debit Card,Online,0,Negative quantity
+ORD0035034,2024-07-12,C00773,Customer 00773,Small Business,North,Rajasthan,Jaipur,P0159,Personal Care Model 9,Grocery,Personal Care,-1,600.22,0.1,453.6,Debit Card,Online,0,Negative quantity
+ORD0020493,2025-02-15,C03544,Customer 03544,Consumer,East,West Bengal,Kolkata,P0107,Home Decor Model 7,Home & Kitchen,Home Decor,0,959.15,0.1,758.92,Cash,Retail Store,0,Zero quantity
+ORD0063355,2024-05-03,C02698,Customer 02698,Consumer,West,Maharashtra,Mumbai,P0034,Smartphones Model 4,Electronics,Smartphones,0,37078.77,0.05,23774.35,Credit Card,Online,0,Zero quantity
+ORD0008842,2025-01-17,C00124,Customer 00124,Consumer,South,Tamil Nadu,Chennai,P0191,Sportswear Model 1,Sports,Sportswear,0,2114.28,0.15,1756.63,Credit Card,Online,0,Zero quantity
+ORD0030885,2025-07-23,C04866,Customer 04866,Consumer,South,Telangana,Hyderabad,P0077,Jackets Model 7,Clothing,Jackets,-1,1701.25,0.25,1218.45,Cash,Retail Store,0,Negative quantity
+ORD0075591,2025-06-11,C01401,Customer 01401,Corporate,West,Gujarat,Ahmedabad,P0185,Football Model 5,Sports,Football,0,1534.46,0.0,1257.51,UPI,Online,0,Zero quantity
+ORD0073899,2024-01-04,C01369,Customer 01369,Corporate,West,Gujarat,Ahmedabad,P0196,Sportswear Model 6,Sports,Sportswear,0,2374.93,0.0,1393.08,UPI,Online,0,Zero quantity
+ORD0054541,2023-11-14,C01662,Customer 01662,Consumer,West,Gujarat,Ahmedabad,P0185,Football Model 5,Sports,Football,0,1534.46,0.1,1257.51,Debit Card,Retail Store,0,Zero quantity
+ORD0089304,2025-11-19,C00354,Customer 00354,Consumer,North,Punjab,Ludhiana,P0065,Footwear Model 5,Clothing,Footwear,-1,965.31,0.25,701.1,UPI,Retail Store,0,Negative quantity
+ORD0033950,2025-07-13,C01909,Customer 01909,Consumer,South,Telangana,Hyderabad,P0126,Snacks Model 6,Grocery,Snacks,-1,202.54,0.0,164.11,UPI,Online,0,Negative quantity
+ORD0086500,2025-06-18,C02647,Customer 02647,Consumer,East,West Bengal,Kolkata,P0069,Footwear Model 9,Clothing,Footwear,-1,4813.52,0.1,3343.91,UPI,Retail Store,0,Negative quantity
+ORD0097662,2024-04-07,C01770,Customer 01770,Consumer,North,Rajasthan,Jaipur,P0118,Appliances Model 8,Home & Kitchen,Appliances,0,23426.05,0.0,18537.23,Credit Card,Online,0,Zero quantity
+ORD0090133,2025-10-22,C03233,Customer 03233,Corporate,North,Punjab,Ludhiana,P0058,Jeans Model 8,Clothing,Jeans,0,1194.96,0.0,964.31,UPI,Online,0,Zero quantity
+ORD0059369,2024-05-15,C03247,Customer 03247,Small Business,West,Gujarat,Ahmedabad,P0133,Beverages Model 3,Grocery,Beverages,0,462.86,0.15,277.56,UPI,Online,0,Zero quantity
+ORD0039630,2025-03-28,C03459,Customer 03459,Consumer,West,Maharashtra,Mumbai,P0005,Mobile Accessories Model 5,Electronics,Mobile Accessories,0,814.95,0.1,558.34,Credit Card,Online,0,Zero quantity
+ORD0062487,2023-01-19,C04316,Customer 04316,Consumer,North,Punjab,Ludhiana,P0084,Cookware Model 4,Home & Kitchen,Cookware,0,4200.01,0.1,3328.4,Debit Card,Retail Store,0,Zero quantity
+ORD0034201,2025-05-22,C04176,Customer 04176,Corporate,Central,Madhya Pradesh,Indore,P0162,Fitness Equipment Model 2,Sports,Fitness Equipment,-1,5261.24,0.15,3738.8,UPI,Retail Store,0,Negative quantity
+ORD0019778,2025-11-19,C02531,Customer 02531,Consumer,Central,Chhattisgarh,Raipur,P0151,Personal Care Model 1,Grocery,Personal Care,-1,1179.54,0.1,696.36,UPI,Retail Store,0,Negative quantity
+ORD0018907,2024-07-19,C00418,Customer 00418,Small Business,North,Rajasthan,Jaipur,P0178,Cricket Model 8,Sports,Cricket,-1,3888.09,0.0,2748.06,UPI,Retail Store,0,Negative quantity
+ORD0081116,2023-10-19,C03886,Customer 03886,Consumer,North,Delhi,New Delhi,P0111,Appliances Model 1,Home & Kitchen,Appliances,-1,8572.29,0.05,5971.24,Debit Card,Online,0,Negative quantity
+ORD0056289,2024-04-05,C02937,Customer 02937,Corporate,North,Delhi,New Delhi,P0200,Sportswear Model 10,Sports,Sportswear,-1,1821.5,0.15,1243.53,UPI,Retail Store,0,Negative quantity
+ORD0046329,2024-12-30,C00701,Customer 00701,Consumer,North,Delhi,New Delhi,P0142,Staples Model 2,Grocery,Staples,-1,274.91,0.15,171.77,Cash,Retail Store,0,Negative quantity
+ORD0051368,2024-02-21,C04114,Customer 04114,Corporate,North,Rajasthan,Jaipur,P0020,Laptops Model 10,Electronics,Laptops,0,39749.11,0.1,29849.36,Credit Card,Retail Store,0,Zero quantity
+ORD0061974,2024-10-19,C00580,Customer 00580,Consumer,Central,Chhattisgarh,Raipur,P0144,Staples Model 4,Grocery,Staples,0,96.79,0.0,64.08,UPI,Online,0,Zero quantity
+ORD0068640,2024-02-27,C03457,Customer 03457,Small Business,East,Odisha,Bhubaneswar,P0021,Headphones Model 1,Electronics,Headphones,-1,3778.64,0.0,3022.17,Debit Card,Retail Store,0,Negative quantity
+ORD0085534,2025-01-12,C02984,Customer 02984,Consumer,North,Punjab,Ludhiana,P0190,Football Model 10,Sports,Football,-1,1718.28,0.2,1321.2,UPI,Online,0,Negative quantity
+ORD0000628,2025-03-14,C02365,Customer 02365,Consumer,South,Telangana,Hyderabad,P0040,Smartphones Model 10,Electronics,Smartphones,-1,36965.67,0.15,29024.32,UPI,Retail Store,0,Negative quantity
+ORD0011528,2025-01-03,C04323,Customer 04323,Small Business,West,Maharashtra,Mumbai,P0004,Mobile Accessories Model 4,Electronics,Mobile Accessories,-1,3853.47,0.0,3028.13,Credit Card,Online,0,Negative quantity
+ORD0054866,2024-10-27,C02246,Customer 02246,Corporate,North,Delhi,New Delhi,P0146,Staples Model 6,Grocery,Staples,0,841.79,0.1,476.11,Debit Card,Online,0,Zero quantity
+ORD0061592,2024-09-05,C02349,Customer 02349,Small Business,West,Gujarat,Ahmedabad,P0054,Jeans Model 4,Clothing,Jeans,-1,1958.21,0.1,1236.95,UPI,Online,0,Negative quantity
+ORD0047571,2025-12-02,C04232,Customer 04232,Consumer,West,Maharashtra,Mumbai,P0195,Sportswear Model 5,Sports,Sportswear,0,767.28,0.1,617.78,Credit Card,Online,0,Zero quantity
+ORD0075057,2025-02-20,C00668,Customer 00668,Consumer,South,Tamil Nadu,Chennai,P0118,Appliances Model 8,Home & Kitchen,Appliances,0,23426.05,0.05,18537.23,Cash,Retail Store,0,Zero quantity
+ORD0039930,2025-03-20,C00244,Customer 00244,Consumer,West,Gujarat,Ahmedabad,P0124,Snacks Model 4,Grocery,Snacks,-1,188.87,0.0,127.26,Cash,Retail Store,0,Negative quantity
+ORD0025996,2025-03-27,C04737,Customer 04737,Corporate,Central,Chhattisgarh,Raipur,P0078,Jackets Model 8,Clothing,Jackets,0,1542.88,0.15,1159.74,UPI,Online,0,Zero quantity
+ORD0055228,2024-05-26,C01170,Customer 01170,Consumer,East,Odisha,Bhubaneswar,P0194,Sportswear Model 4,Sports,Sportswear,-1,2625.06,0.0,2192.87,UPI,Retail Store,0,Negative quantity
+ORD0041328,2023-02-17,C02207,Customer 02207,Small Business,Central,Madhya Pradesh,Indore,P0192,Sportswear Model 2,Sports,Sportswear,0,2818.93,0.3,1955.8,Cash,Retail Store,0,Zero quantity
+ORD0067032,2024-03-14,C02605,Customer 02605,Consumer,South,Tamil Nadu,Chennai,P0099,Furniture Model 9,Home & Kitchen,Furniture,0,18782.72,0.15,15258.49,UPI,Online,0,Zero quantity
+ORD0002374,2024-03-12,C00923,Customer 00923,Consumer,South,Kerala,Kochi,P0064,Footwear Model 4,Clothing,Footwear,-1,1984.38,0.0,1177.45,Credit Card,Retail Store,0,Negative quantity
+ORD0054122,2025-01-02,C03555,Customer 03555,Corporate,North,Punjab,Ludhiana,P0057,Jeans Model 7,Clothing,Jeans,0,1556.68,0.1,1126.67,Debit Card,Online,0,Zero quantity
+ORD0033565,2025-10-28,C01506,Customer 01506,Consumer,South,Tamil Nadu,Chennai,P0104,Home Decor Model 4,Home & Kitchen,Home Decor,0,700.92,0.0,528.0,UPI,Online,0,Zero quantity
+ORD0088592,2025-11-17,C01249,Customer 01249,Corporate,South,Kerala,Kochi,P0032,Smartphones Model 2,Electronics,Smartphones,0,37392.28,0.1,29147.27,UPI,Online,0,Zero quantity
+ORD0053795,2024-03-14,C01144,Customer 01144,Small Business,North,Rajasthan,Jaipur,P0045,Shirts Model 5,Clothing,Shirts,0,738.67,0.1,517.3,Net Banking,Retail Store,0,Zero quantity
+ORD0033116,2024-08-29,C00693,Customer 00693,Small Business,North,Rajasthan,Jaipur,P0069,Footwear Model 9,Clothing,Footwear,0,4813.52,0.0,3343.91,UPI,Retail Store,0,Zero quantity
+ORD0034892,2025-08-02,C00194,Customer 00194,Consumer,East,Odisha,Bhubaneswar,P0060,Jeans Model 10,Clothing,Jeans,0,1909.86,0.1,1409.84,Debit Card,Online,0,Zero quantity
+ORD0085905,2023-10-01,C03792,Customer 03792,Consumer,East,Bihar,Patna,P0046,Shirts Model 6,Clothing,Shirts,-1,719.86,0.1,546.3,Cash,Retail Store,0,Negative quantity
+ORD0041823,2024-10-23,C03781,Customer 03781,Consumer,South,Tamil Nadu,Chennai,P0037,Smartphones Model 7,Electronics,Smartphones,0,52376.96,0.0,32483.24,UPI,Retail Store,0,Zero quantity
+ORD0098101,2025-11-02,C03501,Customer 03501,Consumer,Central,Chhattisgarh,Raipur,P0184,Football Model 4,Sports,Football,-1,3164.99,0.1,2378.08,UPI,Retail Store,0,Negative quantity
+ORD0008280,2025-11-14,C04172,Customer 04172,Small Business,South,Tamil Nadu,Chennai,P0152,Personal Care Model 2,Grocery,Personal Care,-1,827.3,0.0,582.64,UPI,Online,0,Negative quantity
+ORD0018222,2024-03-18,C04245,Customer 04245,Consumer,West,Maharashtra,Pune,P0094,Furniture Model 4,Home & Kitchen,Furniture,0,12462.42,0.0,7207.52,Credit Card,Retail Store,0,Zero quantity
+ORD0066071,2025-09-17,C01391,Customer 01391,Corporate,East,Bihar,Patna,P0057,Jeans Model 7,Clothing,Jeans,-1,1556.68,0.25,1126.67,Cash,Retail Store,0,Negative quantity
+ORD0085171,2025-04-05,C01177,Customer 01177,Consumer,West,Maharashtra,Pune,P0127,Snacks Model 7,Grocery,Snacks,-1,147.09,0.0,91.84,UPI,Online,0,Negative quantity
+ORD0029828,2025-07-20,C04673,Customer 04673,Consumer,Central,Madhya Pradesh,Indore,P0066,Footwear Model 6,Clothing,Footwear,-1,1267.67,0.25,1049.04,Unknown,Retail Store,0,Negative quantity
+ORD0043918,2025-04-29,C01385,Customer 01385,Consumer,East,Odisha,Bhubaneswar,P0121,Snacks Model 1,Grocery,Snacks,0,252.24,0.0,199.03,UPI,Retail Store,0,Zero quantity
+ORD0014195,2025-06-26,C01352,Customer 01352,Corporate,East,West Bengal,Kolkata,P0111,Appliances Model 1,Home & Kitchen,Appliances,-1,8572.29,0.1,5971.24,UPI,Online,0,Negative quantity
+ORD0074576,2024-10-24,C04164,Customer 04164,Consumer,South,Tamil Nadu,Chennai,P0070,Footwear Model 10,Clothing,Footwear,-1,4022.31,0.05,2312.1,Debit Card,Retail Store,0,Negative quantity
+ORD0060004,2023-04-08,C00047,Customer 00047,Consumer,South,Kerala,Kochi,P0131,Beverages Model 1,Grocery,Beverages,-1,98.7,0.1,78.7,Credit Card,Online,0,Negative quantity
+ORD0091074,2024-01-29,C04583,Customer 04583,Corporate,Central,Madhya Pradesh,Indore,P0133,Beverages Model 3,Grocery,Beverages,0,462.86,0.2,277.56,UPI,Retail Store,0,Zero quantity
+ORD0094441,2025-09-03,C01481,Customer 01481,Small Business,South,Tamil Nadu,Chennai,P0013,Laptops Model 3,Electronics,Laptops,-1,75594.93,0.1,45991.32,UPI,Retail Store,0,Negative quantity
+ORD0012128,2023-08-12,C03256,Customer 03256,Consumer,South,Telangana,Hyderabad,P0029,Headphones Model 9,Electronics,Headphones,0,3941.87,0.05,2840.6,UPI,Online,0,Zero quantity
+ORD0041571,2023-02-02,C03387,Customer 03387,Consumer,North,Rajasthan,Jaipur,P0028,Headphones Model 8,Electronics,Headphones,0,5788.74,0.05,4539.64,Cash,Retail Store,0,Zero quantity
+ORD0052428,2024-10-07,C02501,Customer 02501,Consumer,Central,Chhattisgarh,Raipur,P0198,Sportswear Model 8,Sports,Sportswear,0,438.14,0.05,300.69,UPI,Online,0,Zero quantity
+ORD0035155,2024-03-08,C04800,Customer 04800,Consumer,East,West Bengal,Kolkata,P0104,Home Decor Model 4,Home & Kitchen,Home Decor,0,700.92,0.3,528.0,Credit Card,Online,0,Zero quantity
+ORD0068071,2025-03-29,C02522,Customer 02522,Corporate,East,West Bengal,Kolkata,P0045,Shirts Model 5,Clothing,Shirts,-1,738.67,0.0,517.3,Debit Card,Online,0,Negative quantity
+ORD0086289,2024-10-03,C02844,Customer 02844,Consumer,West,Maharashtra,Mumbai,P0118,Appliances Model 8,Home & Kitchen,Appliances,-1,23426.05,0.0,18537.23,Credit Card,Online,0,Negative quantity
+ORD0030489,2024-10-20,C00107,Customer 00107,Consumer,East,West Bengal,Kolkata,P0185,Football Model 5,Sports,Football,-1,1534.46,0.0,1257.51,UPI,Online,0,Negative quantity
+ORD0097205,2024-02-18,C04526,Customer 04526,Consumer,South,Karnataka,Bengaluru,P0014,Laptops Model 4,Electronics,Laptops,-1,55336.87,0.1,31162.47,Debit Card,Retail Store,0,Negative quantity
+ORD0086543,2023-08-13,C01692,Customer 01692,Consumer,North,Delhi,New Delhi,P0139,Beverages Model 9,Grocery,Beverages,0,179.46,0.15,125.87,UPI,Online,0,Zero quantity
+ORD0049524,2025-06-09,C02043,Customer 02043,Corporate,South,Tamil Nadu,Chennai,P0053,Jeans Model 3,Clothing,Jeans,-1,2880.5,0.1,2203.78,UPI,Retail Store,0,Negative quantity
+ORD0057932,2023-06-09,C02921,Customer 02921,Small Business,North,Punjab,Ludhiana,P0064,Footwear Model 4,Clothing,Footwear,0,1984.38,0.0,1177.45,Credit Card,Retail Store,0,Zero quantity
+ORD0091540,2023-10-19,C02242,Customer 02242,Consumer,Central,Chhattisgarh,Raipur,P0165,Fitness Equipment Model 5,Sports,Fitness Equipment,-1,9677.31,0.05,6159.09,UPI,Retail Store,0,Negative quantity
+ORD0056068,2023-05-08,C00060,Customer 00060,Consumer,South,Karnataka,Bengaluru,P0052,Jeans Model 2,Clothing,Jeans,0,1444.44,0.1,1214.42,UPI,Retail Store,0,Zero quantity
+ORD0025610,2025-03-09,C04654,Customer 04654,Consumer,South,Kerala,Kochi,P0040,Smartphones Model 10,Electronics,Smartphones,-1,36965.67,0.2,29024.32,Cash,Retail Store,0,Negative quantity
+ORD0007973,2023-05-22,C03051,Customer 03051,Consumer,South,Kerala,Kochi,P0055,Jeans Model 5,Clothing,Jeans,-1,969.89,0.2,796.07,Credit Card,Retail Store,0,Negative quantity
+ORD0065114,2024-12-20,C03793,Customer 03793,Corporate,East,Bihar,Patna,P0147,Staples Model 7,Grocery,Staples,0,928.6,0.15,538.34,UPI,Retail Store,0,Zero quantity
+ORD0084007,2025-05-06,C01362,Customer 01362,Consumer,Central,Chhattisgarh,Raipur,P0050,Shirts Model 10,Clothing,Shirts,0,647.81,0.1,543.23,UPI,Retail Store,0,Zero quantity
+ORD0039922,2023-07-29,C04195,Customer 04195,Small Business,East,Odisha,Bhubaneswar,P0152,Personal Care Model 2,Grocery,Personal Care,-1,827.3,0.1,582.64,UPI,Retail Store,0,Negative quantity
+ORD0066148,2023-12-31,C02114,Customer 02114,Corporate,East,Bihar,Patna,P0082,Cookware Model 2,Home & Kitchen,Cookware,-1,1382.01,0.1,775.62,Credit Card,Retail Store,0,Negative quantity
+ORD0092879,2023-06-20,C00599,Customer 00599,Corporate,South,Telangana,Hyderabad,P0117,Appliances Model 7,Home & Kitchen,Appliances,-1,24206.45,0.1,17641.97,Cash,Retail Store,0,Negative quantity
+ORD0080054,2024-05-28,C03346,Customer 03346,Consumer,West,Maharashtra,Pune,P0074,Jackets Model 4,Clothing,Jackets,-1,2657.84,0.1,1876.97,Credit Card,Retail Store,0,Negative quantity
+ORD0099067,2025-10-13,C04260,Customer 04260,Corporate,East,West Bengal,Kolkata,P0164,Fitness Equipment Model 4,Sports,Fitness Equipment,0,12163.68,0.05,8633.98,Credit Card,Online,0,Zero quantity
+ORD0042094,2024-05-21,C03633,Customer 03633,Corporate,East,West Bengal,Kolkata,P0099,Furniture Model 9,Home & Kitchen,Furniture,-1,18782.72,0.1,15258.49,Credit Card,Online,0,Negative quantity
+ORD0034420,2025-10-27,C01225,Customer 01225,Consumer,North,Delhi,New Delhi,P0019,Laptops Model 9,Electronics,Laptops,0,33444.9,0.15,23167.67,Credit Card,Retail Store,0,Zero quantity
+ORD0078866,2024-05-27,C00992,Customer 00992,Consumer,South,Telangana,Hyderabad,P0126,Snacks Model 6,Grocery,Snacks,-1,202.54,0.15,164.11,Credit Card,Online,0,Negative quantity
+ORD0021233,2024-07-12,C00714,Customer 00714,Small Business,East,West Bengal,Kolkata,P0047,Shirts Model 7,Clothing,Shirts,0,1336.93,0.15,888.13,UPI,Online,0,Zero quantity
+ORD0074767,2023-11-22,C01210,Customer 01210,Small Business,Central,Madhya Pradesh,Indore,P0153,Personal Care Model 3,Grocery,Personal Care,0,1293.48,0.25,891.0,UPI,Online,0,Zero quantity
+ORD0005065,2024-08-29,C02381,Customer 02381,Consumer,North,Rajasthan,Jaipur,P0104,Home Decor Model 4,Home & Kitchen,Home Decor,-1,700.92,0.05,528.0,Credit Card,Online,0,Negative quantity
+ORD0038097,2024-04-26,C03691,Customer 03691,Consumer,South,Karnataka,Bengaluru,P0010,Mobile Accessories Model 10,Electronics,Mobile Accessories,0,4172.63,0.0,3085.66,UPI,Retail Store,0,Zero quantity
+ORD0090645,2023-07-31,C03617,Customer 03617,Consumer,South,Kerala,Kochi,P0092,Furniture Model 2,Home & Kitchen,Furniture,-1,16528.03,0.1,10656.92,Credit Card,Retail Store,0,Negative quantity
+ORD0080583,2025-10-01,C03985,Customer 03985,Small Business,South,Tamil Nadu,Chennai,P0137,Beverages Model 7,Grocery,Beverages,-1,55.09,0.15,40.07,UPI,Online,0,Negative quantity
+ORD0004279,2024-02-14,C01814,Customer 01814,Consumer,South,Telangana,Hyderabad,P0121,Snacks Model 1,Grocery,Snacks,-1,252.24,0.0,199.03,Cash,Retail Store,0,Negative quantity
+ORD0012893,2025-10-14,C01137,Customer 01137,Corporate,South,Karnataka,Bengaluru,P0002,Mobile Accessories Model 2,Electronics,Mobile Accessories,0,4321.27,0.15,3280.75,Debit Card,Online,0,Zero quantity
+ORD0006965,2023-08-03,C03997,Customer 03997,Corporate,South,Tamil Nadu,Chennai,P0009,Mobile Accessories Model 9,Electronics,Mobile Accessories,-1,2862.01,0.15,1628.9,Net Banking,Retail Store,0,Negative quantity
+ORD0079101,2025-12-27,C00144,Customer 00144,Corporate,Central,Chhattisgarh,Raipur,P0185,Football Model 5,Sports,Football,-1,1534.46,0.1,1257.51,Cash,Retail Store,0,Negative quantity
+ORD0071954,2024-06-30,C00800,Customer 00800,Consumer,West,Gujarat,Ahmedabad,P0175,Cricket Model 5,Sports,Cricket,-1,4843.58,0.1,2802.08,Cash,Retail Store,0,Negative quantity
+ORD0082678,2024-01-24,C04378,Customer 04378,Consumer,West,Maharashtra,Mumbai,P0162,Fitness Equipment Model 2,Sports,Fitness Equipment,0,5261.24,0.1,3738.8,UPI,Online,0,Zero quantity
+ORD0038277,2024-10-20,C00155,Customer 00155,Consumer,South,Kerala,Kochi,P0197,Sportswear Model 7,Sports,Sportswear,0,2223.6,0.15,1680.66,UPI,Online,0,Zero quantity
+ORD0056463,2024-03-01,C02589,Customer 02589,Consumer,West,Maharashtra,Mumbai,P0037,Smartphones Model 7,Electronics,Smartphones,0,52376.96,0.0,32483.24,UPI,Retail Store,0,Zero quantity
+ORD0040086,2023-10-04,C02170,Customer 02170,Consumer,South,Telangana,Hyderabad,P0058,Jeans Model 8,Clothing,Jeans,-1,1194.96,0.1,964.31,UPI,Online,0,Negative quantity
+ORD0076581,2023-12-30,C01830,Customer 01830,Corporate,Central,Chhattisgarh,Raipur,P0164,Fitness Equipment Model 4,Sports,Fitness Equipment,-1,12163.68,0.05,8633.98,Credit Card,Retail Store,0,Negative quantity
+ORD0074880,2024-10-14,C03247,Customer 03247,Small Business,West,Gujarat,Ahmedabad,P0103,Home Decor Model 3,Home & Kitchen,Home Decor,-1,252.96,0.15,156.56,Credit Card,Online,0,Negative quantity
+ORD0097238,2023-05-02,C02318,Customer 02318,Consumer,Central,Chhattisgarh,Raipur,P0135,Beverages Model 5,Grocery,Beverages,-1,84.28,0.05,46.89,UPI,Retail Store,0,Negative quantity
+ORD0089786,2023-05-02,C00021,Customer 00021,Corporate,Central,Chhattisgarh,Raipur,P0187,Football Model 7,Sports,Football,0,1647.51,0.25,1061.54,Credit Card,Retail Store,0,Zero quantity
+ORD0030828,2023-08-12,C00575,Customer 00575,Consumer,South,Karnataka,Bengaluru,P0169,Fitness Equipment Model 9,Sports,Fitness Equipment,0,1878.89,0.0,1442.45,UPI,Online,0,Zero quantity
+ORD0022573,2024-10-26,C00311,Customer 00311,Small Business,East,Odisha,Bhubaneswar,P0016,Laptops Model 6,Electronics,Laptops,-1,73409.54,0.2,61682.58,Credit Card,Retail Store,0,Negative quantity
+ORD0057980,2023-11-16,C03432,Customer 03432,Consumer,South,Telangana,Hyderabad,P0003,Mobile Accessories Model 3,Electronics,Mobile Accessories,0,652.05,0.1,549.47,Credit Card,Online,0,Zero quantity
+ORD0024739,2023-11-29,C00203,Customer 00203,Consumer,South,Tamil Nadu,Chennai,P0195,Sportswear Model 5,Sports,Sportswear,0,767.28,0.1,617.78,Debit Card,Retail Store,0,Zero quantity
+ORD0059178,2025-05-30,C00939,Customer 00939,Consumer,East,Odisha,Bhubaneswar,P0184,Football Model 4,Sports,Football,-1,3164.99,0.2,2378.08,UPI,Retail Store,0,Negative quantity
+ORD0001093,2023-07-19,C01994,Customer 01994,Consumer,South,Kerala,Kochi,P0188,Football Model 8,Sports,Football,-1,883.16,0.25,524.89,UPI,Online,0,Negative quantity
+ORD0032649,2025-04-10,C00705,Customer 00705,Consumer,North,Delhi,New Delhi,P0090,Cookware Model 10,Home & Kitchen,Cookware,-1,4490.88,0.25,3478.56,UPI,Online,0,Negative quantity
+ORD0063128,2025-09-15,C00353,Customer 00353,Corporate,South,Tamil Nadu,Chennai,P0196,Sportswear Model 6,Sports,Sportswear,0,2374.93,0.1,1393.08,UPI,Retail Store,0,Zero quantity
+ORD0002021,2023-10-11,C03845,Customer 03845,Consumer,North,Rajasthan,Jaipur,P0152,Personal Care Model 2,Grocery,Personal Care,0,827.3,0.05,582.64,UPI,Retail Store,0,Zero quantity
+ORD0050354,2025-05-14,C02208,Customer 02208,Corporate,East,Odisha,Bhubaneswar,P0178,Cricket Model 8,Sports,Cricket,-1,3888.09,0.05,2748.06,UPI,Retail Store,0,Negative quantity
+ORD0004881,2023-05-22,C01822,Customer 01822,Consumer,South,Kerala,Kochi,P0148,Staples Model 8,Grocery,Staples,-1,851.4,0.1,698.83,Debit Card,Retail Store,0,Negative quantity
+ORD0064302,2023-01-21,C04998,Customer 04998,Consumer,South,Tamil Nadu,Chennai,P0083,Cookware Model 3,Home & Kitchen,Cookware,-1,2907.81,0.0,1922.87,Cash,Retail Store,0,Negative quantity
+ORD0016573,2024-08-15,C00599,Customer 00599,Corporate,South,Telangana,Hyderabad,P0122,Snacks Model 2,Grocery,Snacks,0,85.14,0.2,60.38,Net Banking,Online,0,Zero quantity
+ORD0094594,2024-08-14,C01436,Customer 01436,Small Business,North,Delhi,New Delhi,P0056,Jeans Model 6,Clothing,Jeans,0,1976.17,,1206.86,UPI,Retail Store,1,Zero quantity
+ORD0093515,2025-04-21,C01329,Customer 01329,Consumer,East,Bihar,Patna,P0154,Personal Care Model 4,Grocery,Personal Care,0,608.38,0.1,451.34,Credit Card,Online,0,Zero quantity
+ORD0019258,2023-09-03,C04971,Customer 04971,Consumer,East,Odisha,Bhubaneswar,P0070,Footwear Model 10,Clothing,Footwear,-1,4022.31,0.1,2312.1,UPI,Online,0,Negative quantity
+ORD0038773,2025-06-04,C02546,Customer 02546,Small Business,East,West Bengal,Kolkata,P0066,Footwear Model 6,Clothing,Footwear,0,1267.67,0.0,1049.04,Credit Card,Retail Store,0,Zero quantity
+ORD0036555,2023-10-29,C04210,Customer 04210,Consumer,South,Telangana,Hyderabad,P0124,Snacks Model 4,Grocery,Snacks,-1,188.87,0.0,127.26,UPI,Retail Store,0,Negative quantity
+ORD0038208,2023-08-24,C04495,Customer 04495,Corporate,South,Tamil Nadu,Chennai,P0196,Sportswear Model 6,Sports,Sportswear,-1,2374.93,0.3,1393.08,UPI,Online,0,Negative quantity
+ORD0079128,2023-12-20,C02184,Customer 02184,Small Business,South,Tamil Nadu,Chennai,P0079,Jackets Model 9,Clothing,Jackets,-1,2406.17,0.1,1799.4,Debit Card,Online,0,Negative quantity
+ORD0028123,2024-08-24,C01811,Customer 01811,Consumer,North,Delhi,New Delhi,P0110,Home Decor Model 10,Home & Kitchen,Home Decor,-1,3724.74,0.0,2492.87,UPI,Online,0,Negative quantity
+ORD0038066,2023-10-26,C02996,Customer 02996,Consumer,South,Telangana,Hyderabad,P0109,Home Decor Model 9,Home & Kitchen,Home Decor,0,698.02,0.05,409.83,Credit Card,Retail Store,0,Zero quantity
+ORD0027632,2024-09-15,C02623,Customer 02623,Corporate,Central,Madhya Pradesh,Indore,P0110,Home Decor Model 10,Home & Kitchen,Home Decor,-1,3724.74,0.2,2492.87,UPI,Online,0,Negative quantity
+ORD0075191,2024-09-20,C00197,Customer 00197,Consumer,Central,Madhya Pradesh,Indore,P0084,Cookware Model 4,Home & Kitchen,Cookware,0,4200.01,0.1,3328.4,Debit Card,Online,0,Zero quantity
+ORD0065845,2023-06-13,C00662,Customer 00662,Consumer,Central,Chhattisgarh,Raipur,P0174,Cricket Model 4,Sports,Cricket,-1,7584.41,0.1,4747.95,UPI,Online,0,Negative quantity
+ORD0028936,2025-04-20,C01717,Customer 01717,Corporate,Central,Chhattisgarh,Raipur,P0044,Shirts Model 4,Clothing,Shirts,0,1916.95,0.25,1319.94,Credit Card,Online,0,Zero quantity
+ORD0061858,2025-02-02,C00893,Customer 00893,Corporate,North,Punjab,Ludhiana,P0196,Sportswear Model 6,Sports,Sportswear,0,2374.93,0.25,1393.08,Credit Card,Retail Store,0,Zero quantity
+ORD0007293,2024-02-06,C00940,Customer 00940,Consumer,South,Kerala,Kochi,P0185,Football Model 5,Sports,Football,-1,1534.46,0.1,1257.51,Credit Card,Online,0,Negative quantity
+ORD0072553,2023-10-21,C00224,Customer 00224,Corporate,South,Tamil Nadu,Chennai,P0150,Staples Model 10,Grocery,Staples,-1,790.5,0.1,587.14,UPI,Online,0,Negative quantity
+ORD0053086,2025-11-12,C03074,Customer 03074,Consumer,East,West Bengal,Kolkata,P0133,Beverages Model 3,Grocery,Beverages,0,462.86,0.1,277.56,UPI,Retail Store,0,Zero quantity
+ORD0002690,2024-11-16,C04289,Customer 04289,Small Business,West,Maharashtra,Mumbai,P0065,Footwear Model 5,Clothing,Footwear,0,965.31,0.15,701.1,UPI,Retail Store,0,Zero quantity
+ORD0008648,2024-08-21,C04449,Customer 04449,Consumer,North,Rajasthan,Jaipur,P0130,Snacks Model 10,Grocery,Snacks,-1,38.64,0.25,28.14,Credit Card,Retail Store,0,Negative quantity
+ORD0045023,2024-12-09,C02521,Customer 02521,Consumer,West,Gujarat,Ahmedabad,P0056,Jeans Model 6,Clothing,Jeans,0,1976.17,0.2,1206.86,UPI,Retail Store,0,Zero quantity
+ORD0058998,2024-10-15,C03755,Customer 03755,Consumer,West,Maharashtra,Pune,P0017,Laptops Model 7,Electronics,Laptops,-1,46178.65,0.3,30530.46,UPI,Online,0,Negative quantity
+ORD0030461,2024-12-29,C01889,Customer 01889,Consumer,West,Maharashtra,Mumbai,P0034,Smartphones Model 4,Electronics,Smartphones,0,37078.77,0.0,23774.35,Net Banking,Retail Store,0,Zero quantity
+ORD0041396,2025-06-21,C04726,Customer 04726,Consumer,South,Karnataka,Bengaluru,P0180,Cricket Model 10,Sports,Cricket,-1,4089.58,0.15,2984.89,Credit Card,Retail Store,0,Negative quantity
+ORD0030766,2024-05-20,C00029,Customer 00029,Consumer,East,Bihar,Patna,P0031,Smartphones Model 1,Electronics,Smartphones,-1,42756.95,0.1,29559.11,UPI,Online,0,Negative quantity
+ORD0096346,2023-12-19,C01440,Customer 01440,Consumer,South,Karnataka,Bengaluru,P0079,Jackets Model 9,Clothing,Jackets,-1,2406.17,0.2,1799.4,Credit Card,Online,0,Negative quantity
+ORD0050060,2025-08-22,C04315,Customer 04315,Consumer,South,Tamil Nadu,Chennai,P0053,Jeans Model 3,Clothing,Jeans,0,2880.5,0.0,2203.78,Cash,Retail Store,0,Zero quantity
+ORD0059076,2025-11-13,C01665,Customer 01665,Consumer,South,Tamil Nadu,Chennai,P0082,Cookware Model 2,Home & Kitchen,Cookware,0,1382.01,0.2,775.62,Debit Card,Retail Store,0,Zero quantity
+ORD0050912,2023-06-15,C03867,Customer 03867,Consumer,Central,Chhattisgarh,Raipur,P0139,Beverages Model 9,Grocery,Beverages,-1,179.46,0.0,125.87,UPI,Online,0,Negative quantity
+ORD0093574,2023-04-09,C01857,Customer 01857,Consumer,West,Maharashtra,Pune,P0124,Snacks Model 4,Grocery,Snacks,-1,188.87,0.1,127.26,Cash,Retail Store,0,Negative quantity
+ORD0083420,2023-11-20,C01018,Customer 01018,Consumer,South,Karnataka,Bengaluru,P0106,Home Decor Model 6,Home & Kitchen,Home Decor,-1,2838.2,0.15,2055.81,Cash,Retail Store,0,Negative quantity
+ORD0070896,2024-08-02,C01987,Customer 01987,Consumer,South,Telangana,Hyderabad,P0066,Footwear Model 6,Clothing,Footwear,-1,1267.67,0.2,1049.04,UPI,Online,0,Negative quantity
+ORD0028765,2024-12-21,C04336,Customer 04336,Consumer,North,Delhi,New Delhi,P0099,Furniture Model 9,Home & Kitchen,Furniture,0,18782.72,0.1,15258.49,Debit Card,Retail Store,0,Zero quantity
+ORD0067092,2025-02-15,C01389,Customer 01389,Consumer,Central,Chhattisgarh,Raipur,P0144,Staples Model 4,Grocery,Staples,0,96.79,0.15,64.08,Net Banking,Online,0,Zero quantity
+ORD0035541,2023-02-17,C02602,Customer 02602,Small Business,North,Delhi,New Delhi,P0017,Laptops Model 7,Electronics,Laptops,-1,46178.65,0.3,30530.46,Cash,Retail Store,0,Negative quantity
+ORD0063056,2024-12-05,C01552,Customer 01552,Consumer,East,Odisha,Bhubaneswar,P0129,Snacks Model 9,Grocery,Snacks,-1,248.64,0.1,144.6,UPI,Retail Store,0,Negative quantity
+ORD0009327,2024-05-12,C03592,Customer 03592,Corporate,East,Odisha,Bhubaneswar,P0071,Jackets Model 1,Clothing,Jackets,0,3433.29,0.05,2393.73,UPI,Online,0,Zero quantity
+ORD0038185,2024-07-01,C02136,Customer 02136,Consumer,West,Maharashtra,Mumbai,P0027,Headphones Model 7,Electronics,Headphones,0,6401.93,0.0,4797.96,UPI,Online,0,Zero quantity
+ORD0059408,2025-06-12,C00423,Customer 00423,Consumer,East,West Bengal,Kolkata,P0131,Beverages Model 1,Grocery,Beverages,-1,98.7,0.05,78.7,UPI,Online,0,Negative quantity
+ORD0048800,2023-02-26,C04627,Customer 04627,Consumer,East,West Bengal,Kolkata,P0020,Laptops Model 10,Electronics,Laptops,-1,39749.11,0.15,29849.36,UPI,Online,0,Negative quantity
+ORD0038967,2024-08-03,C02950,Customer 02950,Consumer,North,Rajasthan,Jaipur,P0033,Smartphones Model 3,Electronics,Smartphones,-1,41005.35,0.1,29362.86,UPI,Retail Store,0,Negative quantity
+ORD0060571,2025-09-20,C01132,Customer 01132,Consumer,South,Tamil Nadu,Chennai,P0081,Cookware Model 1,Home & Kitchen,Cookware,0,806.38,0.0,665.11,Debit Card,Online,0,Zero quantity
+ORD0089997,2024-11-26,C01737,Customer 01737,Corporate,West,Maharashtra,Mumbai,P0018,Laptops Model 8,Electronics,Laptops,-1,55521.13,0.1,33692.52,Credit Card,Online,0,Negative quantity
+ORD0067923,2023-07-29,C02619,Customer 02619,Corporate,West,Maharashtra,Pune,P0071,Jackets Model 1,Clothing,Jackets,-1,3433.29,0.05,2393.73,UPI,Online,0,Negative quantity
+ORD0001674,2025-04-09,C01483,Customer 01483,Consumer,North,Punjab,Ludhiana,P0161,Fitness Equipment Model 1,Sports,Fitness Equipment,0,13787.05,0.3,9571.98,Debit Card,Online,0,Zero quantity
+ORD0055210,2025-01-10,C04718,Customer 04718,Consumer,South,Tamil Nadu,Chennai,P0128,Snacks Model 8, Grocery ,Snacks,-1,86.27,0.05,66.76,Credit Card,Retail Store,0,Negative quantity
+ORD0068216,2025-10-20,C04098,Customer 04098,Consumer,South,Karnataka,Bengaluru,P0046,Shirts Model 6,Clothing,Shirts,0,719.86,0.25,546.3,Debit Card,Online,0,Zero quantity
+ORD0029501,2023-02-08,C04943,Customer 04943,Consumer,North,Rajasthan,Jaipur,P0185,Football Model 5,Sports,Football,0,1534.46,0.05,1257.51,Net Banking,Retail Store,0,Zero quantity
+ORD0038491,2024-06-16,C03353,Customer 03353,Consumer,North,Rajasthan,Jaipur,P0100,Furniture Model 10,Home & Kitchen,Furniture,-1,7500.17,0.15,4823.34,Credit Card,Online,0,Negative quantity
+ORD0038317,2023-11-10,C01181,Customer 01181,Consumer,West,Maharashtra,Pune,P0197,Sportswear Model 7,Sports,Sportswear,-1,2223.6,0.05,1680.66,UPI,Retail Store,0,Negative quantity
+ORD0036794,2024-06-29,C01640,Customer 01640,Consumer,South,Kerala,Kochi,P0146,Staples Model 6,Grocery,Staples,-1,841.79,0.1,476.11,UPI,Online,0,Negative quantity
+ORD0066566,2025-04-08,C03242,Customer 03242,Consumer,North,Rajasthan,Jaipur,P0042,Shirts Model 2,Clothing,Shirts,0,2109.44,0.05,1265.86,Credit Card,Retail Store,0,Zero quantity
+ORD0069759,2025-07-17,C03444,Customer 03444,Consumer,West,Gujarat,Ahmedabad,P0176,Cricket Model 6,Sports,Cricket,-1,5044.48,0.15,3033.69,UPI,Retail Store,0,Negative quantity
+ORD0052593,2023-03-18,C03319,Customer 03319,Consumer,East,Odisha,Bhubaneswar,P0053,Jeans Model 3,Clothing,Jeans,-1,2880.5,0.0,2203.78,Credit Card,Online,0,Negative quantity
+ORD0002943,2023-11-15,C04932,Customer 04932,Small Business,East,Odisha,Bhubaneswar,P0167,Fitness Equipment Model 7,Sports,Fitness Equipment,-1,10574.57,0.05,8546.53,Debit Card,Online,0,Negative quantity
+ORD0009008,2025-10-17,C00750,Customer 00750,Corporate,Central,Madhya Pradesh,Indore,P0032,Smartphones Model 2,Electronics,Smartphones,0,37392.28,0.05,29147.27,Credit Card,Retail Store,0,Zero quantity
+ORD0005130,2024-03-06,C01010,Customer 01010,Consumer,Central,Madhya Pradesh,Indore,P0058,Jeans Model 8,Clothing,Jeans,0,1194.96,0.15,964.31,UPI,Retail Store,0,Zero quantity
+ORD0006704,2025-11-09,C02604,Customer 02604,Consumer,South,Tamil Nadu,Chennai,P0088,Cookware Model 8,Home & Kitchen,Cookware,-1,1073.66,0.1,604.98,UPI,Online,0,Negative quantity
+ORD0017922,2024-05-29,C02502,Customer 02502,Consumer,South,Karnataka,Bengaluru,P0049,Shirts Model 9,Clothing,Shirts,0,1159.81,0.05,668.39,UPI,Online,0,Zero quantity
+ORD0054072,2024-08-17,C03957,Customer 03957,Consumer,East,Bihar,Patna,P0182,Football Model 2,Sports,Football,0,733.28,0.15,422.6,Debit Card,Retail Store,0,Zero quantity
+ORD0005225,2025-11-14,C02266,Customer 02266,Consumer,North,Rajasthan,Jaipur,P0116,Appliances Model 6,Home & Kitchen,Appliances,0,4797.98,0.0,3242.16,UPI,Retail Store,0,Zero quantity
+ORD0008697,2024-02-10,C02684,Customer 02684,Consumer,South,Karnataka,Bengaluru,P0178,Cricket Model 8,Sports,Cricket,0,3888.09,0.1,2748.06,Credit Card,Online,0,Zero quantity
+ORD0055713,2024-09-08,C02376,Customer 02376,Consumer,West,Maharashtra,Mumbai,P0089,Cookware Model 9,Home & Kitchen,Cookware,0,2344.96,0.25,1987.85,UPI,Online,0,Zero quantity
+ORD0094279,2023-10-17,C04962,Customer 04962,Consumer,Central,Madhya Pradesh,Indore,P0052,Jeans Model 2,Clothing,Jeans,-1,1444.44,0.0,1214.42,UPI,Online,0,Negative quantity
+ORD0057613,2023-08-12,C01528,Customer 01528,Consumer,North,Delhi,New Delhi,P0007,Mobile Accessories Model 7,Electronics,Mobile Accessories,-1,3290.55,0.0,2622.0,UPI,Online,0,Negative quantity
+ORD0009211,2024-10-10,C03486,Customer 03486,Consumer,East,Odisha,Bhubaneswar,P0154,Personal Care Model 4,Grocery,Personal Care,0,608.38,0.15,451.34,Cash,Retail Store,0,Zero quantity
+ORD0031102,2025-04-05,C01490,Customer 01490,Consumer,Central,Madhya Pradesh,Indore,P0176,Cricket Model 6,Sports,Cricket,-1,5044.48,0.15,3033.69,Credit Card,Online,0,Negative quantity
+ORD0028856,2023-08-08,C03195,Customer 03195,Consumer,South,Karnataka,Bengaluru,P0188,Football Model 8,Sports,Football,-1,883.16,0.0,524.89,UPI,Online,0,Negative quantity
+ORD0049254,2024-07-16,C04734,Customer 04734,Consumer,North,Rajasthan,Jaipur,P0108,Home Decor Model 8,Home & Kitchen,Home Decor,-1,2918.55,0.0,2252.23,UPI,Retail Store,0,Negative quantity
+ORD0096726,2025-12-07,C00279,Customer 00279,Consumer,South,Kerala,Kochi,P0157,Personal Care Model 7,Grocery,Personal Care,-1,387.23,0.0,255.67,Credit Card,Online,0,Negative quantity
+ORD0068396,2023-05-08,C01203,Customer 01203,Consumer,South,Karnataka,Bengaluru,P0114,Appliances Model 4,Home & Kitchen,Appliances,-1,2084.2,0.1,1493.45,UPI,Retail Store,0,Negative quantity
+ORD0083940,2023-11-11,C02337,Customer 02337,Corporate,West,Maharashtra,Mumbai,P0187,Football Model 7,Sports,Football,0,1647.51,0.15,1061.54,UPI,Online,0,Zero quantity
+ORD0018393,2023-06-29,C04210,Customer 04210,Consumer,South,Telangana,Hyderabad,P0031,Smartphones Model 1,Electronics,Smartphones,0,42756.95,0.15,29559.11,Credit Card,Online,0,Zero quantity
+ORD0088776,2025-01-26,C00119,Customer 00119,Small Business,South,Telangana,Hyderabad,P0068,Footwear Model 8,Clothing,Footwear,-1,3159.12,0.1,1759.13,Credit Card,Online,0,Negative quantity
+ORD0084992,2023-06-14,C00268,Customer 00268,Consumer,East,West Bengal,Kolkata,P0021,Headphones Model 1,Electronics,Headphones,-1,3778.64,0.15,3022.17,UPI,Online,0,Negative quantity
+ORD0022316,2025-01-26,C03311,Customer 03311,Consumer,South,Kerala,Kochi,P0179,Cricket Model 9,Sports,Cricket,0,6182.21,0.0,4882.55,UPI,Online,0,Zero quantity
+ORD0033669,2025-02-02,C01814,Customer 01814,Consumer,South,Telangana,Hyderabad,P0068,Footwear Model 8,Clothing,Footwear,0,3159.12,0.1,1759.13,Debit Card,Online,0,Zero quantity
+ORD0055016,2023-03-24,C03459,Customer 03459,Consumer,West,Maharashtra,Mumbai,P0151,Personal Care Model 1,Grocery,Personal Care,-1,1179.54,0.0,696.36,Debit Card,Online,0,Negative quantity
+ORD0049536,2023-05-14,C04733,Customer 04733,Consumer,North,Punjab,Ludhiana,P0021,Headphones Model 1,Electronics,Headphones,-1,3778.64,0.0,3022.17,Credit Card,Online,0,Negative quantity
+ORD0087473,2024-05-13,C01121,Customer 01121,Consumer,South,Kerala,Kochi,P0121,Snacks Model 1,Grocery,Snacks,-1,252.24,0.2,199.03,UPI,Retail Store,0,Negative quantity
+ORD0094752,2023-12-31,C04859,Customer 04859,Consumer,South,Tamil Nadu,Chennai,P0026,Headphones Model 6,Electronics,Headphones,0,1999.31,0.0,1104.04,Cash,Retail Store,0,Zero quantity
+ORD0006877,2025-06-03,C02729,Customer 02729,Consumer,South,Karnataka,Bengaluru,P0148,Staples Model 8,Grocery,Staples,0,851.4,0.0,698.83,UPI,Retail Store,0,Zero quantity
+ORD0089948,2025-02-27,C03533,Customer 03533,Consumer,East,West Bengal,Kolkata,P0141,Staples Model 1,Grocery,Staples,0,91.3,0.2,55.19,UPI,Online,0,Zero quantity
+ORD0081378,2024-10-11,C01748,Customer 01748,Corporate,South,Karnataka,Bengaluru,P0048,Shirts Model 8,Clothing,Shirts,0,1033.18,0.1,763.61,UPI,Online,0,Zero quantity
+ORD0079894,2023-04-13,C00541,Customer 00541,Corporate,South,Karnataka,Bengaluru,P0045,Shirts Model 5,Clothing,Shirts,-1,738.67,0.2,517.3,Credit Card,Online,0,Negative quantity
+ORD0085064,2023-10-20,C00136,Customer 00136,Corporate,East,Odisha,Bhubaneswar,P0191,Sportswear Model 1,Sports,Sportswear,-1,2114.28,0.05,1756.63,UPI,Retail Store,0,Negative quantity
+ORD0048761,2024-11-27,C03408,Customer 03408,Consumer,North,Punjab,Ludhiana,P0189,Football Model 9,Sports,Football,-1,3763.67,0.1,2564.46,Net Banking,Retail Store,0,Negative quantity
+ORD0053656,2024-07-28,C02006,Customer 02006,Consumer,North,Delhi,New Delhi,P0034,Smartphones Model 4,Electronics,Smartphones,-1,37078.77,0.1,23774.35,Credit Card,Online,0,Negative quantity
+ORD0081680,2025-11-27,C01581,Customer 01581,Corporate,South,Telangana,Hyderabad,P0025,Headphones Model 5,Electronics,Headphones,0,5618.72,0.1,3325.87,Cash,Retail Store,0,Zero quantity
+ORD0056311,2024-10-17,C00209,Customer 00209,Small Business,South,Karnataka,Bengaluru,P0039,Smartphones Model 9,Electronics,Smartphones,0,23266.88,0.1,17417.0,Credit Card,Online,0,Zero quantity
+ORD0066612,2024-11-21,C00809,Customer 00809,Consumer,North,Rajasthan,Jaipur,P0070,Footwear Model 10,Clothing,Footwear,0,4022.31,0.1,2312.1,UPI,Retail Store,0,Zero quantity
+ORD0038149,2023-01-05,C04539,Customer 04539,Consumer,West,Maharashtra,Pune,P0189,Football Model 9,Sports,Football,-1,3763.67,0.05,2564.46,UPI,Online,0,Negative quantity
+ORD0034483,2024-08-12,C01371,Customer 01371,Consumer,Central,Chhattisgarh,Raipur,P0092,Furniture Model 2,Home & Kitchen,Furniture,-1,16528.03,0.2,10656.92,Debit Card,Online,0,Negative quantity
+ORD0090360,2025-10-19,C03181,Customer 03181,Consumer,North,Rajasthan,Jaipur,P0106,Home Decor Model 6,Home & Kitchen,Home Decor,-1,2838.2,0.15,2055.81,UPI,Online,0,Negative quantity
+ORD0038218,2025-08-29,C01406,Customer 01406,Consumer,Central,Chhattisgarh,Raipur,P0027,Headphones Model 7,Electronics,Headphones,-1,6401.93,0.0,4797.96,Credit Card,Retail Store,0,Negative quantity
+ORD0075615,2025-11-18,C03781,Customer 03781,Consumer,South,Tamil Nadu,Chennai,P0199,Sportswear Model 9,Sports,Sportswear,0,2958.74,0.15,1889.47,Cash,Retail Store,0,Zero quantity
+ORD0040850,2024-09-19,C04688,Customer 04688,Consumer,Central,Madhya Pradesh,Indore,P0111,Appliances Model 1,Home & Kitchen,Appliances,0,8572.29,0.0,5971.24,Cash,Retail Store,0,Zero quantity
+ORD0072171,2025-10-25,C04239,Customer 04239,Consumer,South,Telangana,Hyderabad,P0066,Footwear Model 6,Clothing,Footwear,-1,1267.67,0.0,1049.04,UPI,Online,0,Negative quantity
+ORD0063178,2024-10-29,C01746,Customer 01746,Consumer,Central,Chhattisgarh,Raipur,P0051,Jeans Model 1,Clothing,Jeans,-1,3244.03,0.0,2465.18,Cash,Retail Store,0,Negative quantity
+ORD0064747,2024-11-30,C00239,Customer 00239,Consumer,South,Karnataka,Bengaluru,P0081,Cookware Model 1,Home & Kitchen,Cookware,-1,806.38,0.0,665.11,UPI,Retail Store,0,Negative quantity
+ORD0073391,2025-05-07,C01667,Customer 01667,Consumer,North,Punjab,Ludhiana,P0164,Fitness Equipment Model 4,Sports,Fitness Equipment,0,12163.68,0.1,8633.98,Debit Card,Retail Store,0,Zero quantity
+ORD0052300,2025-04-05,C01800,Customer 01800,Consumer,South,Tamil Nadu,Chennai,P0119,Appliances Model 9,Home & Kitchen,Appliances,-1,12483.47,0.1,9804.88,Cash,Retail Store,0,Negative quantity
+ORD0015165,2023-10-05,C00426,Customer 00426,Consumer,South,Tamil Nadu,Chennai,P0144,Staples Model 4,Grocery,Staples,0,96.79,0.25,64.08,UPI,Retail Store,0,Zero quantity
+ORD0098119,2023-01-11,C01739,Customer 01739,Consumer,North,Punjab,Ludhiana,P0001,Mobile Accessories Model 1,Electronics,Mobile Accessories,-1,3914.99,0.0,2668.71,UPI,Online,0,Negative quantity
+ORD0089037,2023-11-01,C00458,Customer 00458,Corporate,Central,Chhattisgarh,Raipur,P0107,Home Decor Model 7,Home & Kitchen,Home Decor,-1,959.15,0.05,758.92,UPI,Retail Store,0,Negative quantity
+ORD0077870,2025-08-28,C01314,Customer 01314,Consumer,South,Tamil Nadu,Chennai,P0135,Beverages Model 5,Grocery,Beverages,0,84.28,0.0,46.89,Debit Card,Online,0,Zero quantity
+ORD0063538,2025-03-16,C02664,Customer 02664,Consumer,North,Rajasthan,Jaipur,P0026,Headphones Model 6,Electronics,Headphones,0,1999.31,0.0,1104.04,UPI,Online,0,Zero quantity
+ORD0059939,2025-11-02,C03775,Customer 03775,Consumer,Central,Madhya Pradesh,Indore,P0020,Laptops Model 10,Electronics,Laptops,-1,39749.11,0.2,29849.36,Debit Card,Online,0,Negative quantity
+ORD0025111,2025-10-01,C02608,Customer 02608,Corporate,North,Rajasthan,Jaipur,P0015,Laptops Model 5,Electronics,Laptops,-1,35028.82,0.1,26443.77,UPI,Retail Store,0,Negative quantity
+ORD0056451,2024-07-31,C00381,Customer 00381,Consumer,West,Gujarat,Ahmedabad,P0149,Staples Model 9,Grocery,Staples,-1,980.59,0.2,775.26,Credit Card,Online,0,Negative quantity
+ORD0001237,2024-09-07,C00871,Customer 00871,Consumer,West,Maharashtra,Mumbai,P0149,Staples Model 9,Grocery,Staples,0,980.59,0.1,775.26,UPI,Online,0,Zero quantity
+ORD0096322,2023-11-25,C01164,Customer 01164,Small Business,East,Bihar,Patna,P0010,Mobile Accessories Model 10,Electronics,Mobile Accessories,0,4172.63,0.1,3085.66,Credit Card,Online,0,Zero quantity
+ORD0051596,2024-05-12,C00346,Customer 00346,Consumer,West,Maharashtra,Mumbai,P0094,Furniture Model 4,Home & Kitchen,Furniture,-1,12462.42,0.3,7207.52,UPI,Online,0,Negative quantity
+ORD0066724,2024-04-12,C03168,Customer 03168,Consumer,South,Telangana,Hyderabad,P0120,Appliances Model 10,Home & Kitchen,Appliances,0,1919.16,0.2,1118.38,UPI,Retail Store,0,Zero quantity
+ORD0068197,2025-01-10,C02773,Customer 02773,Corporate,South,Tamil Nadu,Chennai,P0067,Footwear Model 7,Clothing,Footwear,-1,3114.78,0.25,2037.26,Debit Card,Online,0,Negative quantity
+ORD0084177,2025-01-25,C01139,Customer 01139,Consumer,East,West Bengal,Kolkata,P0071,Jackets Model 1,Clothing,Jackets,-1,3433.29,0.2,2393.73,Cash,Retail Store,0,Negative quantity
+ORD0040386,2024-09-12,C03835,Customer 03835,Consumer,South,Telangana,Hyderabad,P0020,Laptops Model 10,Electronics,Laptops,-1,39749.11,0.1,29849.36,UPI,Online,0,Negative quantity
+ORD0020968,2024-04-08,C01158,Customer 01158,Consumer,North,Delhi,New Delhi,P0001,Mobile Accessories Model 1,Electronics,Mobile Accessories,-1,3914.99,0.25,2668.71,UPI,Online,0,Negative quantity
+ORD0071820,2025-10-25,C03633,Customer 03633,Corporate,East,West Bengal,Kolkata,P0107,Home Decor Model 7,Home & Kitchen,Home Decor,-1,959.15,0.25,758.92,Debit Card,Online,0,Negative quantity
+ORD0071989,2025-11-13,C04507,Customer 04507,Consumer,West,Maharashtra,Mumbai,P0049,Shirts Model 9,Clothing,Shirts,-1,1159.81,0.0,668.39,UPI,Online,0,Negative quantity
+ORD0000206,2023-02-06,C04102,Customer 04102,Corporate,East,Bihar,Patna,P0097,Furniture Model 7,Home & Kitchen,Furniture,-1,5437.22,0.15,4346.15,Debit Card,Online,0,Negative quantity
+ORD0091849,2023-06-20,C04516,Customer 04516,Consumer,North,Punjab,Ludhiana,P0163,Fitness Equipment Model 3,Sports,Fitness Equipment,-1,12804.13,0.1,9549.02,UPI,Retail Store,0,Negative quantity
+ORD0075097,2025-08-07,C03742,Customer 03742,Consumer,East,Odisha,Bhubaneswar,P0162,Fitness Equipment Model 2,Sports,Fitness Equipment,-1,5261.24,0.15,3738.8,Cash,Retail Store,0,Negative quantity
+ORD0041354,2024-02-18,C01980,Customer 01980,Consumer,North,Rajasthan,Jaipur,P0198,Sportswear Model 8,Sports,Sportswear,-1,438.14,0.1,300.69,Debit Card,Retail Store,0,Negative quantity
+ORD0022517,2024-10-24,C01982,Customer 01982,Small Business,Central,Madhya Pradesh,Indore,P0191,Sportswear Model 1,Sports,Sportswear,0,2114.28,0.05,1756.63,Debit Card,Online,0,Zero quantity
+ORD0030341,2025-07-02,C04979,Customer 04979,Consumer,Central,Madhya Pradesh,Indore,P0168,Fitness Equipment Model 8,Sports,Fitness Equipment,0,2415.49,0.25,1773.73,UPI,Retail Store,0,Zero quantity
+ORD0061249,2024-10-06,C02238,Customer 02238,Consumer,South,Kerala,Kochi,P0029,Headphones Model 9,Electronics,Headphones,-1,3941.87,0.15,2840.6,Debit Card,Online,0,Negative quantity
+ORD0037623,2023-06-17,C02153,Customer 02153,Consumer,Central,Madhya Pradesh,Indore,P0007,Mobile Accessories Model 7,Electronics,Mobile Accessories,0,3290.55,0.2,2622.0,UPI,Online,0,Zero quantity
+ORD0097133,2024-10-08,C02470,Customer 02470,Small Business,North,Punjab,Ludhiana,P0060,Jeans Model 10,Clothing,Jeans,-1,1909.86,0.0,1409.84,Unknown,Online,0,Negative quantity
+ORD0002926,2025-01-21,C04751,Customer 04751,Corporate,West,Maharashtra,Mumbai,P0025,Headphones Model 5,Electronics,Headphones,0,5618.72,0.05,3325.87,UPI,Online,0,Zero quantity
+ORD0050407,2024-08-20,C04424,Customer 04424,Consumer,West,Maharashtra,Mumbai,P0115,Appliances Model 5,Home & Kitchen,Appliances,0,16398.42,0.25,9540.1,UPI,Online,0,Zero quantity
+ORD0051049,2024-05-10,C04886,Customer 04886,Consumer,West,Maharashtra,Mumbai,P0014,Laptops Model 4,Electronics,Laptops,0,55336.87,0.05,31162.47,Credit Card,Retail Store,0,Zero quantity
+ORD0091077,2023-04-25,C00201,Customer 00201,Consumer,East,Bihar,Patna,P0159,Personal Care Model 9,Grocery,Personal Care,-1,600.22,0.1,453.6,Cash,Retail Store,0,Negative quantity
+ORD0000945,2025-06-18,C04757,Customer 04757,Small Business,South,Karnataka,Bengaluru,P0014,Laptops Model 4,Electronics,Laptops,-1,55336.87,0.1,31162.47,Credit Card,Online,0,Negative quantity
+ORD0010356,2024-01-09,C03575,Customer 03575,Corporate,South,Karnataka,Bengaluru,P0173,Cricket Model 3,Sports,Cricket,0,6326.21,0.15,4988.43,Debit Card,Retail Store,0,Zero quantity
+ORD0062905,2023-12-01,C02198,Customer 02198,Consumer,East,Odisha,Bhubaneswar,P0126,Snacks Model 6,Grocery,Snacks,-1,202.54,0.1,164.11,UPI,Online,0,Negative quantity
+ORD0049221,2024-03-23,C02082,Customer 02082,Consumer,North,Delhi,New Delhi,P0191,Sportswear Model 1,Sports,Sportswear,-1,2114.28,0.3,1756.63,UPI,Retail Store,0,Negative quantity
+ORD0086104,2023-04-17,C02603,Customer 02603,Consumer,South,Telangana,Hyderabad,P0102,Home Decor Model 2,Home & Kitchen,Home Decor,-1,2102.82,0.2,1247.33,Debit Card,Online,0,Negative quantity
+ORD0065454,2024-11-16,C02384,Customer 02384,Consumer,West,Gujarat,Ahmedabad,P0087,Cookware Model 7,Home & Kitchen,Cookware,-1,1503.04,0.0,1248.75,Debit Card,Online,0,Negative quantity
+ORD0054556,2023-04-21,C01895,Customer 01895,Small Business,Central,Chhattisgarh,Raipur,P0086,Cookware Model 6,Home & Kitchen,Cookware,0,1667.31,0.1,1174.65,UPI,Retail Store,0,Zero quantity
+ORD0003089,2023-11-28,C02530,Customer 02530,Consumer,North,Punjab,Ludhiana,P0088,Cookware Model 8,Home & Kitchen,Cookware,-1,1073.66,0.15,604.98,UPI,Online,0,Negative quantity
+ORD0051673,2025-04-03,C04442,Customer 04442,Consumer,West,Gujarat,Ahmedabad,P0143,Staples Model 3,Grocery,Staples,0,592.67,0.1,399.98,Debit Card,Online,0,Zero quantity
+ORD0061408,2025-11-14,C02955,Customer 02955,Corporate,West,Maharashtra,Mumbai,P0089,Cookware Model 9,Home & Kitchen,Cookware,-1,2344.96,0.1,1987.85,Cash,Retail Store,0,Negative quantity
+ORD0059057,2025-10-03,C01996,Customer 01996,Consumer,East,West Bengal,Kolkata,P0134,Beverages Model 4,Grocery,Beverages,0,163.82,0.15,97.65,Net Banking,Online,0,Zero quantity
+ORD0047781,2024-11-02,C01304,Customer 01304,Corporate,North,Punjab,Ludhiana,P0115,Appliances Model 5,Home & Kitchen,Appliances,-1,16398.42,0.0,9540.1,UPI,Online,0,Negative quantity
+ORD0088223,2023-08-25,C03023,Customer 03023,Consumer,South,Telangana,Hyderabad,P0086,Cookware Model 6,Home & Kitchen,Cookware,-1,1667.31,0.1,1174.65,UPI,Retail Store,0,Negative quantity
+ORD0007066,2025-04-23,C01132,Customer 01132,Consumer,South,Tamil Nadu,Chennai,P0020,Laptops Model 10,Electronics,Laptops,-1,39749.11,0.0,29849.36,UPI,Retail Store,0,Negative quantity
+ORD0073995,2025-05-02,C02191,Customer 02191,Consumer,East,Odisha,Bhubaneswar,P0184,Football Model 4,Sports,Football,-1,3164.99,0.15,2378.08,Credit Card,Retail Store,0,Negative quantity
+ORD0003191,2024-10-31,C01829,Customer 01829,Consumer,South,Kerala,Kochi,P0026,Headphones Model 6,Electronics,Headphones,-1,1999.31,0.0,1104.04,Credit Card,Retail Store,0,Negative quantity
+ORD0097172,2025-11-13,C02325,Customer 02325,Corporate,North,Punjab,Ludhiana,P0143,Staples Model 3,Grocery,Staples,-1,592.67,0.3,399.98,UPI,Online,0,Negative quantity
+ORD0089032,2024-10-29,C00623,Customer 00623,Small Business,South,Karnataka,Bengaluru,P0067,Footwear Model 7,Clothing,Footwear,0,3114.78,0.0,2037.26,Cash,Retail Store,0,Zero quantity
+ORD0075702,2023-08-27,C04403,Customer 04403,Small Business,West,Gujarat,Ahmedabad,P0062,Footwear Model 2,Clothing,Footwear,-1,880.0,0.1,593.77,UPI,Retail Store,0,Negative quantity
+ORD0018052,2025-10-06,C01495,Customer 01495,Consumer,East,Bihar,Patna,P0079,Jackets Model 9,Clothing,Jackets,0,2406.17,0.0,1799.4,UPI,Online,0,Zero quantity
+ORD0037880,2024-03-08,C03623,Customer 03623,Consumer,South,Tamil Nadu,Chennai,P0055,Jeans Model 5,Clothing,Jeans,-1,969.89,0.2,796.07,UPI,Online,0,Negative quantity
+ORD0011284,2024-09-01,C03594,Customer 03594,Corporate,East,Bihar,Patna,P0106,Home Decor Model 6,Home & Kitchen,Home Decor,0,2838.2,0.1,2055.81,UPI,Online,0,Zero quantity
+ORD0003226,2024-01-23,C00737,Customer 00737,Consumer,North,Rajasthan,Jaipur,P0089,Cookware Model 9,Home & Kitchen,Cookware,0,2344.96,0.25,1987.85,UPI,Online,0,Zero quantity
+ORD0023066,2025-03-13,C04371,Customer 04371,Consumer,West,Maharashtra,Pune,P0050,Shirts Model 10,Clothing,Shirts,-1,647.81,0.0,543.23,Credit Card,Online,0,Negative quantity
+ORD0084519,2024-06-21,C01575,Customer 01575,Consumer,East,Odisha,Bhubaneswar,P0129,Snacks Model 9,Grocery,Snacks,0,248.64,0.1,144.6,UPI,Retail Store,0,Zero quantity
+ORD0004299,2024-10-18,C00851,Customer 00851,Corporate,West,Gujarat,Ahmedabad,P0186,Football Model 6,Sports,Football,-1,3121.37,0.0,1970.09,Credit Card,Retail Store,0,Negative quantity
+ORD0065786,2025-05-29,C03163,Customer 03163,Consumer,East,Odisha,Bhubaneswar,P0138,Beverages Model 8,Grocery,Beverages,0,349.94,0.0,233.79,Credit Card,Retail Store,0,Zero quantity
+ORD0003328,2025-04-09,C04703,Customer 04703,Small Business,West,Maharashtra,Mumbai,P0132,Beverages Model 2,Grocery,Beverages,0,175.86,0.1,104.31,Cash,Retail Store,0,Zero quantity
+ORD0033723,2023-12-03,C04189,Customer 04189,Corporate,North,Delhi,New Delhi,P0104,Home Decor Model 4,Home & Kitchen,Home Decor,0,700.92,0.0,528.0,Credit Card,Online,0,Zero quantity
+ORD0077242,2024-12-07,C02321,Customer 02321,Small Business,South,Tamil Nadu,Chennai,P0075,Jackets Model 5,Clothing,Jackets,0,3194.56,0.2,1777.72,UPI,Retail Store,0,Zero quantity
+ORD0087924,2024-12-30,C00428,Customer 00428,Corporate,West,Maharashtra,Mumbai,P0173,Cricket Model 3,Sports,Cricket,-1,6326.21,0.15,4988.43,Unknown,Retail Store,0,Negative quantity
+ORD0011677,2025-05-06,C03646,Customer 03646,Consumer,East,Bihar,Patna,P0162,Fitness Equipment Model 2,Sports,Fitness Equipment,-1,5261.24,0.1,3738.8,Cash,Retail Store,0,Negative quantity
+ORD0026991,2023-06-06,C03951,Customer 03951,Corporate,South,Tamil Nadu,Chennai,P0125,Snacks Model 5,Grocery,Snacks,-1,124.77,0.05,84.56,Net Banking,Retail Store,0,Negative quantity
+ORD0080703,2025-02-08,C02421,Customer 02421,Consumer,South,Tamil Nadu,Chennai,P0055,Jeans Model 5,Clothing,Jeans,0,969.89,0.3,796.07,Debit Card,Retail Store,0,Zero quantity
+ORD0024533,2024-12-13,C03815,Customer 03815,Corporate,North,Delhi,New Delhi,P0127,Snacks Model 7,Grocery,Snacks,0,147.09,0.0,91.84,Debit Card,Online,0,Zero quantity
+ORD0019711,2024-03-11,C01873,Customer 01873,Consumer,South,Karnataka,Bengaluru,P0018,Laptops Model 8,Electronics,Laptops,0,55521.13,0.0,33692.52,UPI,Online,0,Zero quantity
+ORD0007191,2024-01-30,C03517,Customer 03517,Small Business,South,Karnataka,Bengaluru,P0185,Football Model 5,Sports,Football,-1,1534.46,0.2,1257.51,UPI,Retail Store,0,Negative quantity
+ORD0080019,2023-05-04,C02507,Customer 02507,Consumer,South,Karnataka,Bengaluru,P0157,Personal Care Model 7,Grocery,Personal Care,0,387.23,0.05,255.67,Debit Card,Online,0,Zero quantity
+ORD0088504,2025-04-13,C02810,Customer 02810,Consumer,East,West Bengal,Kolkata,P0029,Headphones Model 9,Electronics,Headphones,0,3941.87,0.0,2840.6,UPI,Retail Store,0,Zero quantity
+ORD0065334,2025-07-29,C01878,Customer 01878,Consumer,West,Gujarat,Ahmedabad,P0108,Home Decor Model 8,Home & Kitchen,Home Decor,0,2918.55,0.2,2252.23,UPI,Retail Store,0,Zero quantity
+ORD0047242,2023-02-11,C04171,Customer 04171,Consumer,Central,Madhya Pradesh,Indore,P0169,Fitness Equipment Model 9,Sports,Fitness Equipment,-1,1878.89,0.05,1442.45,Credit Card,Online,0,Negative quantity
+ORD0022613,2025-10-14,C04007,Customer 04007,Consumer,West,Maharashtra,Mumbai,P0168,Fitness Equipment Model 8,Sports,Fitness Equipment,0,2415.49,0.15,1773.73,UPI,Retail Store,0,Zero quantity
+ORD0083195,2025-01-15,C00571,Customer 00571,Corporate,West,Gujarat,Ahmedabad,P0016,Laptops Model 6,Electronics,Laptops,-1,73409.54,0.1,61682.58,Credit Card,Online,0,Negative quantity
+ORD0087313,2024-02-29,C04193,Customer 04193,Consumer,South,Tamil Nadu,Chennai,P0141,Staples Model 1,Grocery,Staples,0,91.3,0.0,55.19,Net Banking,Online,0,Zero quantity
+ORD0017686,2025-11-02,C00853,Customer 00853,Consumer,West,Maharashtra,Pune,P0025,Headphones Model 5,Electronics,Headphones,-1,5618.72,0.15,3325.87,Credit Card,Online,0,Negative quantity
+ORD0002199,2023-07-17,C03452,Customer 03452,Corporate,West,Maharashtra,Mumbai,P0102,Home Decor Model 2,Home & Kitchen,Home Decor,-1,2102.82,0.2,1247.33,Cash,Retail Store,0,Negative quantity
+ORD0044328,2025-10-29,C01335,Customer 01335,Corporate,South,Karnataka,Bengaluru,P0144,Staples Model 4,Grocery,Staples,-1,96.79,0.1,64.08,Debit Card,Online,0,Negative quantity
+ORD0084057,2024-04-04,C01162,Customer 01162,Corporate,Central,Madhya Pradesh,Indore,P0131,Beverages Model 1,Grocery,Beverages,-1,98.7,0.2,78.7,Credit Card,Online,0,Negative quantity
+ORD0070391,2025-06-19,C02221,Customer 02221,Small Business,North,Punjab,Ludhiana,P0186,Football Model 6,Sports,Football,0,3121.37,0.25,1970.09,UPI,Online,0,Zero quantity
+ORD0044426,2024-11-16,C02730,Customer 02730,Consumer,Central,Chhattisgarh,Raipur,P0081,Cookware Model 1,Home & Kitchen,Cookware,-1,806.38,0.0,665.11,UPI,Online,0,Negative quantity
+ORD0070032,2023-05-25,C04667,Customer 04667,Consumer,West,Gujarat,Ahmedabad,P0108,Home Decor Model 8,Home & Kitchen,Home Decor,0,2918.55,0.05,2252.23,Cash,Retail Store,0,Zero quantity

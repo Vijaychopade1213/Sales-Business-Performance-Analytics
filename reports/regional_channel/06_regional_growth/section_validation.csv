@@ -1,0 +1,40 @@
+﻿Validation Check,Status
+Five regions available,PASS
+Three analysis years available,PASS
+Fifteen annual regional records,PASS
+Unique region-year records,PASS
+Complete regional year coverage,PASS
+Orders reconciled,PASS
+Quantity reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+First year revenue growth unavailable,PASS
+First year profit growth unavailable,PASS
+Later year revenue growth available,PASS
+Later year profit growth available,PASS
+Two CAGR intervals used,PASS
+Revenue CAGR correct,PASS
+Profit CAGR correct,PASS
+Latest revenue growth correct,PASS
+Latest profit growth correct,PASS
+Margin changes correct,PASS
+Loss rate changes correct,PASS
+Revenue growth contribution reconciled,PASS
+Profit growth contribution reconciled,PASS
+Revenue growth amount reconciled,PASS
+Profit growth amount reconciled,PASS
+Growth classifications available,PASS
+Growth profitability classifications available,PASS
+Classification counts reconciled,PASS
+Classification percentages reconciled,PASS
+Revenue growth ranks valid,PASS
+Profit growth ranks valid,PASS
+Revenue growth sorted correctly,PASS
+Regional reconciliation passed,PASS
+Annual reconciliation passed,PASS
+Twelve business insights generated,PASS
+Executive summary complete,PASS
+Previous comparative validation passed,PASS
+Original dataset unchanged,PASS

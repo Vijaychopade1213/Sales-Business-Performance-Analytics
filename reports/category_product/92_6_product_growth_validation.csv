@@ -1,0 +1,37 @@
+﻿Validation Check,Status
+Six hundred annual product records,PASS
+Unique product-year combinations,PASS
+Three years represented,PASS
+Two hundred unique products,PASS
+All products have three years,PASS
+Five categories represented,PASS
+Twenty subcategories represented,PASS
+Annual orders reconciled,PASS
+Total revenue reconciled,PASS
+Total profit reconciled,PASS
+First-year growth unavailable,PASS
+First-year margin change unavailable,PASS
+No infinite annual growth values,PASS
+No infinite CAGR values,PASS
+All revenue ABC classes available,PASS
+Growth classifications available,PASS
+Growth profitability classifications available,PASS
+Growth classification counts reconciled,PASS
+Growth profitability counts reconciled,PASS
+Category product counts reconciled,PASS
+Subcategory product counts reconciled,PASS
+Revenue growth contribution reconciled,PASS
+Profit growth contribution reconciled,PASS
+Revenue increase reconciled,PASS
+Profit increase reconciled,PASS
+Category revenue change reconciled,PASS
+Subcategory profit change reconciled,PASS
+Top revenue growth report available,PASS
+Bottom revenue growth report available,PASS
+Top profit growth report available,PASS
+Top revenue CAGR report available,PASS
+Priority review products belong to Class A,PASS
+Twelve growth insights,PASS
+Eighteen executive metrics,PASS
+Annual financial reconciliation passed,PASS
+Original dataset unchanged,PASS

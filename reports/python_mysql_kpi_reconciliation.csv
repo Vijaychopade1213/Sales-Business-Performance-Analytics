@@ -1,0 +1,18 @@
+KPI,Python Value,MySQL Value,Difference,Unit,Status
+Total Gross Revenue,1899433873.11,1899433873.11,0.00,INR,PASS
+Total Known Discount,189763232.96,189763232.96,0.00,INR,PASS
+Total Known Net Revenue,1702304751.71,1702304751.71,0.00,INR,PASS
+Total Product Cost,1338319952.27,1338319952.27,0.00,INR,PASS
+Known-Discount Product Cost,1333121211.93,1333121211.93,0.00,INR,PASS
+Total Known Gross Profit,369183539.78,369183539.78,0.00,INR,PASS
+Overall Profit Margin,21.69,21.69,0.00,%,PASS
+Total Orders,99151.00,99151.00,0.00,Count,PASS
+Total Customers,5000.00,5000.00,0.00,Count,PASS
+Total Products,200.00,200.00,0.00,Count,PASS
+Total Quantity Sold,239894.00,239894.00,0.00,Units,PASS
+Known-Discount Average Order Value,17238.01,17238.01,0.00,INR,PASS
+Profitable Orders,93351.00,93351.00,0.00,Count,PASS
+Loss-Making Orders,5402.00,5402.00,0.00,Count,PASS
+Break-Even Orders,0.00,0.00,0.00,Count,PASS
+Unknown Profit Orders,398.00,398.00,0.00,Count,PASS
+Financial Data Coverage,99.60,99.60,0.00,%,PASS

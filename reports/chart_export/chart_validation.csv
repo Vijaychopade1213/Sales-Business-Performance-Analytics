@@ -1,0 +1,13 @@
+﻿Validation Check,Status
+All plotting cells covered,PASS
+All figures exported,PASS
+Unique paths,PASS
+Section totals reconcile,PASS
+Positive dimensions,PASS
+PNG integrity checks recorded,PASS
+Full-resolution links match,PASS
+Thumbnail sources match,PASS
+Guide links match,PASS
+Local target files exist,PASS
+chart_catalog.csv readback,PASS
+chart_summary.csv readback,PASS

@@ -1,0 +1,12 @@
+﻿File Name,Rows,Columns,File Exists,File Size (KB),Shape Matches,Columns Match,Content Matches,Status,Error
+category_region_analysis.csv,25,12,True,3.45,True,True,True,PASS,
+category_discount_analysis.csv,35,13,True,4.26,True,True,True,PASS,
+category_channel_analysis.csv,10,14,True,1.98,True,True,True,PASS,
+segment_channel_analysis.csv,6,16,True,1.54,True,True,True,PASS,
+region_channel_analysis.csv,10,19,True,2.49,True,True,True,PASS,
+year_category_analysis.csv,15,19,True,3.44,True,True,True,PASS,
+quantity_discount_analysis.csv,70,22,True,16.89,True,True,True,PASS,
+region_channel_insights.csv,6,5,True,0.41,True,True,True,PASS,
+year_category_insights.csv,7,5,True,0.5,True,True,True,PASS,
+quantity_discount_insights.csv,9,5,True,0.54,True,True,True,PASS,
+negative_quantity_discount_combinations.csv,6,22,True,1.96,True,True,True,PASS,

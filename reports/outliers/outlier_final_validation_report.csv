@@ -1,0 +1,253 @@
+﻿Check ID,Section,Validation Check,Status
+OUT-VAL-001,IQR Detection,Summary dimensions,PASS
+OUT-VAL-002,IQR Detection,Unique numerical variables,PASS
+OUT-VAL-003,IQR Detection,Record count reconciliation,PASS
+OUT-VAL-004,IQR Detection,Outlier classification reconciliation,PASS
+OUT-VAL-005,IQR Detection,Lower and upper outlier reconciliation,PASS
+OUT-VAL-006,IQR Detection,IQR values valid,PASS
+OUT-VAL-007,IQR Detection,Boundary ordering valid,PASS
+OUT-VAL-008,IQR Detection,Outlier percentages valid,PASS
+OUT-VAL-009,IQR Detection,Transaction flag count reconciliation,PASS
+OUT-VAL-010,IQR Detection,Missing flag reconciliation,PASS
+OUT-VAL-011,IQR Detection,Transaction count reconciliation,PASS
+OUT-VAL-012,IQR Detection,Evaluated variable reconciliation,PASS
+OUT-VAL-013,IQR Detection,Transaction distribution count,PASS
+OUT-VAL-014,IQR Detection,Transaction distribution percentage,PASS
+OUT-VAL-015,IQR Detection,Previous boxplot variable count,PASS
+OUT-VAL-016,IQR Detection,Previous boxplot outlier counts match,PASS
+OUT-VAL-017,IQR Detection,Previous boxplot boundaries match,PASS
+OUT-VAL-018,IQR Detection,Transaction identifiers preserved,PASS
+OUT-VAL-019,IQR Detection,Numerical source data unchanged,PASS
+OUT-VAL-020,IQR Detection,Original dataset unchanged,PASS
+OUT-VAL-021,Z-Score Detection,Summary dimensions,PASS
+OUT-VAL-022,Z-Score Detection,Z-Score dataset dimensions,PASS
+OUT-VAL-023,Z-Score Detection,Unique numerical variables,PASS
+OUT-VAL-024,Z-Score Detection,Positive standard deviations,PASS
+OUT-VAL-025,Z-Score Detection,Standardized means approximately zero,PASS
+OUT-VAL-026,Z-Score Detection,Standardized population deviations equal one,PASS
+OUT-VAL-027,Z-Score Detection,No infinite Z-Scores,PASS
+OUT-VAL-028,Z-Score Detection,Missing Z-Scores preserved,PASS
+OUT-VAL-029,Z-Score Detection,Missing flags preserved,PASS
+OUT-VAL-030,Z-Score Detection,Valid and missing record reconciliation,PASS
+OUT-VAL-031,Z-Score Detection,Lower and upper outlier reconciliation,PASS
+OUT-VAL-032,Z-Score Detection,Outlier and non-outlier reconciliation,PASS
+OUT-VAL-033,Z-Score Detection,Transaction flag reconciliation,PASS
+OUT-VAL-034,Z-Score Detection,Transaction count reconciliation,PASS
+OUT-VAL-035,Z-Score Detection,Distribution count reconciliation,PASS
+OUT-VAL-036,Z-Score Detection,Weighted distribution reconciliation,PASS
+OUT-VAL-037,Z-Score Detection,Outlier percentages valid,PASS
+OUT-VAL-038,Z-Score Detection,Transaction identifiers preserved,PASS
+OUT-VAL-039,Z-Score Detection,Numerical source unchanged,PASS
+OUT-VAL-040,Z-Score Detection,Original dataset unchanged,PASS
+OUT-VAL-041,Modified Z-Score Detection,Summary dimensions,PASS
+OUT-VAL-042,Modified Z-Score Detection,Score dataset dimensions,PASS
+OUT-VAL-043,Modified Z-Score Detection,Unique numerical variables,PASS
+OUT-VAL-044,Modified Z-Score Detection,Positive MAD values,PASS
+OUT-VAL-045,Modified Z-Score Detection,Standardized medians equal zero,PASS
+OUT-VAL-046,Modified Z-Score Detection,Standardized MAD equals scaling constant,PASS
+OUT-VAL-047,Modified Z-Score Detection,No infinite scores,PASS
+OUT-VAL-048,Modified Z-Score Detection,Missing scores preserved,PASS
+OUT-VAL-049,Modified Z-Score Detection,Missing flags preserved,PASS
+OUT-VAL-050,Modified Z-Score Detection,Record count reconciliation,PASS
+OUT-VAL-051,Modified Z-Score Detection,Lower and upper outlier reconciliation,PASS
+OUT-VAL-052,Modified Z-Score Detection,Outlier and non-outlier reconciliation,PASS
+OUT-VAL-053,Modified Z-Score Detection,Transaction flag reconciliation,PASS
+OUT-VAL-054,Modified Z-Score Detection,Transaction count reconciliation,PASS
+OUT-VAL-055,Modified Z-Score Detection,Distribution count reconciliation,PASS
+OUT-VAL-056,Modified Z-Score Detection,Weighted distribution reconciliation,PASS
+OUT-VAL-057,Modified Z-Score Detection,Outlier percentages valid,PASS
+OUT-VAL-058,Modified Z-Score Detection,MAD matches preparation summary,PASS
+OUT-VAL-059,Modified Z-Score Detection,Median matches preparation summary,PASS
+OUT-VAL-060,Modified Z-Score Detection,Transaction identifiers preserved,PASS
+OUT-VAL-061,Modified Z-Score Detection,Numerical source unchanged,PASS
+OUT-VAL-062,Modified Z-Score Detection,Original dataset unchanged,PASS
+OUT-VAL-063,Method Comparison,Method summary dimensions,PASS
+OUT-VAL-064,Method Comparison,Variable comparison dimensions,PASS
+OUT-VAL-065,Method Comparison,Transaction identifier alignment,PASS
+OUT-VAL-066,Method Comparison,Consensus dataset dimensions,PASS
+OUT-VAL-067,Method Comparison,Unique transaction identifiers,PASS
+OUT-VAL-068,Method Comparison,No missing method flags,PASS
+OUT-VAL-069,Method Comparison,Method flag counts valid,PASS
+OUT-VAL-070,Method Comparison,IQR count matches,PASS
+OUT-VAL-071,Method Comparison,Z-Score count matches,PASS
+OUT-VAL-072,Method Comparison,Modified Z-Score count matches,PASS
+OUT-VAL-073,Method Comparison,Consensus distribution reconciliation,PASS
+OUT-VAL-074,Method Comparison,Any method reconciliation,PASS
+OUT-VAL-075,Method Comparison,Multiple method reconciliation,PASS
+OUT-VAL-076,Method Comparison,Weighted consensus reconciliation,PASS
+OUT-VAL-077,Method Comparison,Consensus percentage reconciliation,PASS
+OUT-VAL-078,Method Comparison,Eight method combinations,PASS
+OUT-VAL-079,Method Comparison,Combination count reconciliation,PASS
+OUT-VAL-080,Method Comparison,Pairwise agreement dimensions,PASS
+OUT-VAL-081,Method Comparison,Pairwise count reconciliation,PASS
+OUT-VAL-082,Method Comparison,Jaccard similarity valid,PASS
+OUT-VAL-083,Method Comparison,Variable consensus dimensions,PASS
+OUT-VAL-084,Method Comparison,Variable consensus reconciliation,PASS
+OUT-VAL-085,Method Comparison,Missing observations preserved,PASS
+OUT-VAL-086,Method Comparison,Original dataset unchanged,PASS
+OUT-VAL-087,Transaction-Level Analysis,Transaction count preserved,PASS
+OUT-VAL-088,Transaction-Level Analysis,Unique order identifiers,PASS
+OUT-VAL-089,Transaction-Level Analysis,Order identifier alignment,PASS
+OUT-VAL-090,Transaction-Level Analysis,Financial source values preserved,PASS
+OUT-VAL-091,Transaction-Level Analysis,Flagged transaction count,PASS
+OUT-VAL-092,Transaction-Level Analysis,High-priority transaction count,PASS
+OUT-VAL-093,Transaction-Level Analysis,Method vote dimensions,PASS
+OUT-VAL-094,Transaction-Level Analysis,Missing method votes preserved,PASS
+OUT-VAL-095,Transaction-Level Analysis,Total statistical flag reconciliation,PASS
+OUT-VAL-096,Transaction-Level Analysis,Variable vote reconciliation,PASS
+OUT-VAL-097,Transaction-Level Analysis,Distinct variable counts valid,PASS
+OUT-VAL-098,Transaction-Level Analysis,Flagged variable count reconciliation,PASS
+OUT-VAL-099,Transaction-Level Analysis,Same-variable consensus subset,PASS
+OUT-VAL-100,Transaction-Level Analysis,Same-variable consensus count reconciliation,PASS
+OUT-VAL-101,Transaction-Level Analysis,Priority transaction reconciliation,PASS
+OUT-VAL-102,Transaction-Level Analysis,Priority percentage reconciliation,PASS
+OUT-VAL-103,Transaction-Level Analysis,Revenue reconciliation,PASS
+OUT-VAL-104,Transaction-Level Analysis,Profit reconciliation,PASS
+OUT-VAL-105,Transaction-Level Analysis,Loss-making order reconciliation,PASS
+OUT-VAL-106,Transaction-Level Analysis,Known financial order reconciliation,PASS
+OUT-VAL-107,Transaction-Level Analysis,Unknown financial orders preserved,PASS
+OUT-VAL-108,Transaction-Level Analysis,Financial status reconciliation,PASS
+OUT-VAL-109,Transaction-Level Analysis,Investigation shortlist count,PASS
+OUT-VAL-110,Transaction-Level Analysis,Investigation shortlist priority,PASS
+OUT-VAL-111,Transaction-Level Analysis,Original dataset unchanged,PASS
+OUT-VAL-112,Category-Level Analysis,Five product categories,PASS
+OUT-VAL-113,Category-Level Analysis,Transaction count reconciliation,PASS
+OUT-VAL-114,Category-Level Analysis,IQR count reconciliation,PASS
+OUT-VAL-115,Category-Level Analysis,Z-Score count reconciliation,PASS
+OUT-VAL-116,Category-Level Analysis,Modified Z-Score count reconciliation,PASS
+OUT-VAL-117,Category-Level Analysis,Flagged transaction reconciliation,PASS
+OUT-VAL-118,Category-Level Analysis,High-priority transaction reconciliation,PASS
+OUT-VAL-119,Category-Level Analysis,Same-variable consensus reconciliation,PASS
+OUT-VAL-120,Category-Level Analysis,Statistical flag reconciliation,PASS
+OUT-VAL-121,Category-Level Analysis,Revenue reconciliation,PASS
+OUT-VAL-122,Category-Level Analysis,Profit reconciliation,PASS
+OUT-VAL-123,Category-Level Analysis,Loss transaction reconciliation,PASS
+OUT-VAL-124,Category-Level Analysis,High-priority loss reconciliation,PASS
+OUT-VAL-125,Category-Level Analysis,Known financial transaction reconciliation,PASS
+OUT-VAL-126,Category-Level Analysis,Outlier rates valid,PASS
+OUT-VAL-127,Category-Level Analysis,Outlier contribution equals 100 percent,PASS
+OUT-VAL-128,Category-Level Analysis,Category-variable dimensions,PASS
+OUT-VAL-129,Category-Level Analysis,Missing observations preserved,PASS
+OUT-VAL-130,Category-Level Analysis,Variable flag reconciliation,PASS
+OUT-VAL-131,Category-Level Analysis,Priority distribution reconciliation,PASS
+OUT-VAL-132,Category-Level Analysis,Original dataset unchanged,PASS
+OUT-VAL-133,Financial Impact Analysis,Transaction count preserved,PASS
+OUT-VAL-134,Financial Impact Analysis,Financial summary dimensions,PASS
+OUT-VAL-135,Financial Impact Analysis,Priority summary dimensions,PASS
+OUT-VAL-136,Financial Impact Analysis,Scenario summary dimensions,PASS
+OUT-VAL-137,Financial Impact Analysis,Flagged transaction reconciliation,PASS
+OUT-VAL-138,Financial Impact Analysis,Unflagged transaction reconciliation,PASS
+OUT-VAL-139,Financial Impact Analysis,Known financial transaction reconciliation,PASS
+OUT-VAL-140,Financial Impact Analysis,Unknown financial transactions preserved,PASS
+OUT-VAL-141,Financial Impact Analysis,Revenue reconciliation,PASS
+OUT-VAL-142,Financial Impact Analysis,Profit reconciliation,PASS
+OUT-VAL-143,Financial Impact Analysis,Gross loss reconciliation,PASS
+OUT-VAL-144,Financial Impact Analysis,Loss-making transaction reconciliation,PASS
+OUT-VAL-145,Financial Impact Analysis,Revenue contribution reconciliation,PASS
+OUT-VAL-146,Financial Impact Analysis,Profit contribution reconciliation,PASS
+OUT-VAL-147,Financial Impact Analysis,Gross loss contribution reconciliation,PASS
+OUT-VAL-148,Financial Impact Analysis,Priority transaction reconciliation,PASS
+OUT-VAL-149,Financial Impact Analysis,Priority revenue reconciliation,PASS
+OUT-VAL-150,Financial Impact Analysis,Priority profit reconciliation,PASS
+OUT-VAL-151,Financial Impact Analysis,Scenario transaction reconciliation,PASS
+OUT-VAL-152,Financial Impact Analysis,Scenario revenue reconciliation,PASS
+OUT-VAL-153,Financial Impact Analysis,Scenario profit reconciliation,PASS
+OUT-VAL-154,Financial Impact Analysis,Original scenario excludes zero transactions,PASS
+OUT-VAL-155,Financial Impact Analysis,High-priority scenario count,PASS
+OUT-VAL-156,Financial Impact Analysis,Medium and high scenario count,PASS
+OUT-VAL-157,Financial Impact Analysis,All flagged scenario count,PASS
+OUT-VAL-158,Financial Impact Analysis,Original dataset unchanged,PASS
+OUT-VAL-159,Treatment Strategy,Transaction count preserved,PASS
+OUT-VAL-160,Treatment Strategy,Unique order identifiers,PASS
+OUT-VAL-161,Treatment Strategy,All original values preserved,PASS
+OUT-VAL-162,Treatment Strategy,All transactions retained,PASS
+OUT-VAL-163,Treatment Strategy,No financial values modified,PASS
+OUT-VAL-164,Treatment Strategy,No missing treatment actions,PASS
+OUT-VAL-165,Treatment Strategy,No missing treatment reasons,PASS
+OUT-VAL-166,Treatment Strategy,No missing review owners,PASS
+OUT-VAL-167,Treatment Strategy,Six treatment categories,PASS
+OUT-VAL-168,Treatment Strategy,Treatment transaction reconciliation,PASS
+OUT-VAL-169,Treatment Strategy,Flagged transaction reconciliation,PASS
+OUT-VAL-170,Treatment Strategy,High-priority reconciliation,PASS
+OUT-VAL-171,Treatment Strategy,Loss-making transaction reconciliation,PASS
+OUT-VAL-172,Treatment Strategy,Missing financial review count,PASS
+OUT-VAL-173,Treatment Strategy,Priority financial review count,PASS
+OUT-VAL-174,Treatment Strategy,Queue count reconciliation,PASS
+OUT-VAL-175,Treatment Strategy,Treatment percentage reconciliation,PASS
+OUT-VAL-176,Treatment Strategy,Before and after financial reconciliation,PASS
+OUT-VAL-177,Treatment Strategy,Original dataset unchanged,PASS
+OUT-VAL-178,Business Insights,Eight business insights,PASS
+OUT-VAL-179,Business Insights,Unique insight identifiers,PASS
+OUT-VAL-180,Business Insights,No missing insight information,PASS
+OUT-VAL-181,Business Insights,Valid recommendation priorities,PASS
+OUT-VAL-182,Business Insights,Four high-priority recommendations,PASS
+OUT-VAL-183,Business Insights,Four medium-priority recommendations,PASS
+OUT-VAL-184,Business Insights,Recommendation count reconciliation,PASS
+OUT-VAL-185,Business Insights,Recommendation percentage reconciliation,PASS
+OUT-VAL-186,Business Insights,Executive summary dimensions,PASS
+OUT-VAL-187,Business Insights,Unique executive metrics,PASS
+OUT-VAL-188,Business Insights,No missing executive metrics,PASS
+OUT-VAL-189,Business Insights,Flagged transaction reconciliation,PASS
+OUT-VAL-190,Business Insights,Priority loss count reconciliation,PASS
+OUT-VAL-191,Business Insights,Same-variable consensus reconciliation,PASS
+OUT-VAL-192,Business Insights,Missing financial reconciliation,PASS
+OUT-VAL-193,Business Insights,Review queue reconciliation,PASS
+OUT-VAL-194,Business Insights,Net revenue preserved,PASS
+OUT-VAL-195,Business Insights,Gross profit preserved,PASS
+OUT-VAL-196,Business Insights,Seven analytical limitations documented,PASS
+OUT-VAL-197,Business Insights,Original dataset unchanged,PASS
+OUT-VAL-198,Report Export,outlier_preparation_summary.csv,PASS
+OUT-VAL-199,Report Export,iqr_outlier_summary.csv,PASS
+OUT-VAL-200,Report Export,iqr_transaction_distribution.csv,PASS
+OUT-VAL-201,Report Export,zscore_outlier_summary.csv,PASS
+OUT-VAL-202,Report Export,zscore_transaction_distribution.csv,PASS
+OUT-VAL-203,Report Export,modified_zscore_outlier_summary.csv,PASS
+OUT-VAL-204,Report Export,modified_zscore_transaction_distribution.csv,PASS
+OUT-VAL-205,Report Export,outlier_method_comparison.csv,PASS
+OUT-VAL-206,Report Export,outlier_method_summary.csv,PASS
+OUT-VAL-207,Report Export,outlier_consensus_distribution.csv,PASS
+OUT-VAL-208,Report Export,outlier_method_combinations.csv,PASS
+OUT-VAL-209,Report Export,outlier_method_agreement.csv,PASS
+OUT-VAL-210,Report Export,outlier_variable_consensus.csv,PASS
+OUT-VAL-211,Report Export,outlier_transaction_analysis.csv,PASS
+OUT-VAL-212,Report Export,outlier_priority_summary.csv,PASS
+OUT-VAL-213,Report Export,top_20_investigation_transactions.csv,PASS
+OUT-VAL-214,Report Export,category_outlier_summary.csv,PASS
+OUT-VAL-215,Report Export,category_variable_outlier_summary.csv,PASS
+OUT-VAL-216,Report Export,category_priority_distribution.csv,PASS
+OUT-VAL-217,Report Export,outlier_financial_summary.csv,PASS
+OUT-VAL-218,Report Export,outlier_priority_financial_summary.csv,PASS
+OUT-VAL-219,Report Export,outlier_financial_scenarios.csv,PASS
+OUT-VAL-220,Report Export,outlier_treatment_data.csv,PASS
+OUT-VAL-221,Report Export,outlier_treatment_summary.csv,PASS
+OUT-VAL-222,Report Export,outlier_review_queue.csv,PASS
+OUT-VAL-223,Report Export,outlier_treatment_reconciliation.csv,PASS
+OUT-VAL-224,Report Export,outlier_business_insights.csv,PASS
+OUT-VAL-225,Report Export,outlier_executive_summary.csv,PASS
+OUT-VAL-226,Report Export,outlier_recommendation_summary.csv,PASS
+OUT-VAL-227,Report Export,outlier_analysis_limitations.csv,PASS
+OUT-VAL-228,Final Cross-Stage Validation,Original dataset dimensions preserved,PASS
+OUT-VAL-229,Final Cross-Stage Validation,Original dataset unchanged,PASS
+OUT-VAL-230,Final Cross-Stage Validation,Unique order identifiers,PASS
+OUT-VAL-231,Final Cross-Stage Validation,Transaction analysis count preserved,PASS
+OUT-VAL-232,Final Cross-Stage Validation,Treatment dataset count preserved,PASS
+OUT-VAL-233,Final Cross-Stage Validation,IQR flagged transaction reconciliation,PASS
+OUT-VAL-234,Final Cross-Stage Validation,Z-Score flagged transaction reconciliation,PASS
+OUT-VAL-235,Final Cross-Stage Validation,Modified Z-Score flagged reconciliation,PASS
+OUT-VAL-236,Final Cross-Stage Validation,Combined flagged transaction reconciliation,PASS
+OUT-VAL-237,Final Cross-Stage Validation,Unflagged transaction reconciliation,PASS
+OUT-VAL-238,Final Cross-Stage Validation,High-priority transaction reconciliation,PASS
+OUT-VAL-239,Final Cross-Stage Validation,Same-variable consensus reconciliation,PASS
+OUT-VAL-240,Final Cross-Stage Validation,High-priority loss reconciliation,PASS
+OUT-VAL-241,Final Cross-Stage Validation,Total statistical flags reconciliation,PASS
+OUT-VAL-242,Final Cross-Stage Validation,Flagged and unflagged count reconciliation,PASS
+OUT-VAL-243,Final Cross-Stage Validation,Missing financial transactions preserved,PASS
+OUT-VAL-244,Final Cross-Stage Validation,All transactions retained,PASS
+OUT-VAL-245,Final Cross-Stage Validation,No financial values modified,PASS
+OUT-VAL-246,Final Cross-Stage Validation,Net revenue reconciliation,PASS
+OUT-VAL-247,Final Cross-Stage Validation,Gross profit reconciliation,PASS
+OUT-VAL-248,Final Cross-Stage Validation,Review queue reconciliation,PASS
+OUT-VAL-249,Final Cross-Stage Validation,Eight business insights documented,PASS
+OUT-VAL-250,Final Cross-Stage Validation,Thirty analytical reports exported,PASS
+OUT-VAL-251,Final Cross-Stage Validation,Export audit verified,PASS
+OUT-VAL-252,Final Cross-Stage Validation,All expected export files available,PASS

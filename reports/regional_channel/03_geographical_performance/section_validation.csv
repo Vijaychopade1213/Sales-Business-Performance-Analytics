@@ -1,0 +1,42 @@
+﻿Validation Check,Status
+Fourteen states available,PASS
+Fifteen cities available,PASS
+Unique state hierarchy,PASS
+Unique city hierarchy,PASS
+State-region reconciliation,PASS
+City-state reconciliation,PASS
+State contribution within regions,PASS
+City contribution within states,PASS
+City contribution within regions,PASS
+Eighteen insights generated,PASS
+Executive summary complete,PASS
+Previous regional validation passed,PASS
+Original dataset unchanged,PASS
+State orders reconciled,PASS
+State quantity reconciled,PASS
+State known orders reconciled,PASS
+State unknown orders reconciled,PASS
+State net revenue reconciled,PASS
+State gross profit reconciled,PASS
+State revenue contribution valid,PASS
+State profit contribution valid,PASS
+State financial coverage valid,PASS
+State loss rates valid,PASS
+State weighted margins correct,PASS
+State revenue ranks valid,PASS
+State performance classified,PASS
+State revenue sorted correctly,PASS
+City orders reconciled,PASS
+City quantity reconciled,PASS
+City known orders reconciled,PASS
+City unknown orders reconciled,PASS
+City net revenue reconciled,PASS
+City gross profit reconciled,PASS
+City revenue contribution valid,PASS
+City profit contribution valid,PASS
+City financial coverage valid,PASS
+City loss rates valid,PASS
+City weighted margins correct,PASS
+City revenue ranks valid,PASS
+City performance classified,PASS
+City revenue sorted correctly,PASS

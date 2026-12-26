@@ -1,0 +1,240 @@
+﻿Section,Validation Check,Status,Validation Stage
+91.1 Time-Series Preparation,All source transactions preserved,PASS,Previous Analysis
+91.1 Time-Series Preparation,Unique order identifiers,PASS,Previous Analysis
+91.1 Time-Series Preparation,No missing order dates,PASS,Previous Analysis
+91.1 Time-Series Preparation,Valid datetime data type,PASS,Previous Analysis
+91.1 Time-Series Preparation,Dates sorted chronologically,PASS,Previous Analysis
+91.1 Time-Series Preparation,Correct start date,PASS,Previous Analysis
+91.1 Time-Series Preparation,Correct end date,PASS,Previous Analysis
+91.1 Time-Series Preparation,Expected calendar contains 1096 days,PASS,Previous Analysis
+91.1 Time-Series Preparation,No missing calendar dates,PASS,Previous Analysis
+91.1 Time-Series Preparation,Complete calendar coverage,PASS,Previous Analysis
+91.1 Time-Series Preparation,Daily summary dates are unique,PASS,Previous Analysis
+91.1 Time-Series Preparation,Daily summary contains 1096 records,PASS,Previous Analysis
+91.1 Time-Series Preparation,Daily transaction reconciliation,PASS,Previous Analysis
+91.1 Time-Series Preparation,Complete financial order reconciliation,PASS,Previous Analysis
+91.1 Time-Series Preparation,Incomplete financial order reconciliation,PASS,Previous Analysis
+91.1 Time-Series Preparation,Daily net revenue reconciliation,PASS,Previous Analysis
+91.1 Time-Series Preparation,Daily gross profit reconciliation,PASS,Previous Analysis
+91.1 Time-Series Preparation,Regular daily time-series frequency,PASS,Previous Analysis
+91.1 Time-Series Preparation,Thirty-six monthly periods,PASS,Previous Analysis
+91.1 Time-Series Preparation,Original dataset unchanged,PASS,Previous Analysis
+91.2 Trend Analysis,Daily periods equal 1096,PASS,Previous Analysis
+91.2 Trend Analysis,Monthly periods equal 36,PASS,Previous Analysis
+91.2 Trend Analysis,Quarterly periods equal 12,PASS,Previous Analysis
+91.2 Trend Analysis,Yearly periods equal 3,PASS,Previous Analysis
+91.2 Trend Analysis,Daily dates are unique,PASS,Previous Analysis
+91.2 Trend Analysis,Monthly periods are unique,PASS,Previous Analysis
+91.2 Trend Analysis,Quarterly periods are unique,PASS,Previous Analysis
+91.2 Trend Analysis,Yearly periods are unique,PASS,Previous Analysis
+91.2 Trend Analysis,Daily transaction reconciliation,PASS,Previous Analysis
+91.2 Trend Analysis,Monthly transaction reconciliation,PASS,Previous Analysis
+91.2 Trend Analysis,Quarterly transaction reconciliation,PASS,Previous Analysis
+91.2 Trend Analysis,Yearly transaction reconciliation,PASS,Previous Analysis
+91.2 Trend Analysis,Complete financial orders reconcile,PASS,Previous Analysis
+91.2 Trend Analysis,Incomplete financial orders reconcile,PASS,Previous Analysis
+91.2 Trend Analysis,Revenue reconciles across all frequencies,PASS,Previous Analysis
+91.2 Trend Analysis,Profit reconciles across all frequencies,PASS,Previous Analysis
+91.2 Trend Analysis,Weighted margin reconciles across frequencies,PASS,Previous Analysis
+91.2 Trend Analysis,Four frequency comparison records,PASS,Previous Analysis
+91.2 Trend Analysis,Sixteen trend insights,PASS,Previous Analysis
+91.2 Trend Analysis,Four reconciliation records,PASS,Previous Analysis
+91.2 Trend Analysis,All frequency reconciliations passed,PASS,Previous Analysis
+91.2 Trend Analysis,Monthly revenue matches Step 90,PASS,Previous Analysis
+91.2 Trend Analysis,Yearly revenue matches Step 90,PASS,Previous Analysis
+91.2 Trend Analysis,Original dataset unchanged,PASS,Previous Analysis
+91.3 Moving Average Analysis,Daily record count preserved,PASS,Previous Analysis
+91.3 Moving Average Analysis,Monthly record count preserved,PASS,Previous Analysis
+91.3 Moving Average Analysis,Daily dates sorted,PASS,Previous Analysis
+91.3 Moving Average Analysis,Monthly dates sorted,PASS,Previous Analysis
+91.3 Moving Average Analysis,Daily revenue reconciliation,PASS,Previous Analysis
+91.3 Moving Average Analysis,Monthly revenue reconciliation,PASS,Previous Analysis
+91.3 Moving Average Analysis,Daily gross profit reconciliation,PASS,Previous Analysis
+91.3 Moving Average Analysis,Monthly gross profit reconciliation,PASS,Previous Analysis
+91.3 Moving Average Analysis,Daily transaction reconciliation,PASS,Previous Analysis
+91.3 Moving Average Analysis,Monthly transaction reconciliation,PASS,Previous Analysis
+91.3 Moving Average Analysis,7-day MA initial missing values,PASS,Previous Analysis
+91.3 Moving Average Analysis,30-day MA initial missing values,PASS,Previous Analysis
+91.3 Moving Average Analysis,90-day MA initial missing values,PASS,Previous Analysis
+91.3 Moving Average Analysis,3-month MA initial missing values,PASS,Previous Analysis
+91.3 Moving Average Analysis,6-month MA initial missing values,PASS,Previous Analysis
+91.3 Moving Average Analysis,12-month MA initial missing values,PASS,Previous Analysis
+91.3 Moving Average Analysis,Latest 7-day MA independently reconciled,PASS,Previous Analysis
+91.3 Moving Average Analysis,Latest 30-day MA independently reconciled,PASS,Previous Analysis
+91.3 Moving Average Analysis,Latest 90-day MA independently reconciled,PASS,Previous Analysis
+91.3 Moving Average Analysis,Latest 12-month MA independently reconciled,PASS,Previous Analysis
+91.3 Moving Average Analysis,All moving average coverage checks passed,PASS,Previous Analysis
+91.3 Moving Average Analysis,Eighteen moving average coverage records,PASS,Previous Analysis
+91.3 Moving Average Analysis,Six latest moving average snapshots,PASS,Previous Analysis
+91.3 Moving Average Analysis,Six smoothing comparison records,PASS,Previous Analysis
+91.3 Moving Average Analysis,Daily source data preserved,PASS,Previous Analysis
+91.3 Moving Average Analysis,Monthly source data preserved,PASS,Previous Analysis
+91.3 Moving Average Analysis,Original dataset unchanged,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily record count preserved,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly record count preserved,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily dates sorted,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly dates sorted,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily revenue reconciliation,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly revenue reconciliation,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily profit reconciliation,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly profit reconciliation,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily orders reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly orders reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,All coverage checks passed,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Eighteen coverage records,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Eighteen latest growth records,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Eighteen growth statistics records,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Twelve revenue growth insights,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,No infinite growth values,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Growth direction counts reconcile,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily source data preserved,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly source data preserved,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Original dataset unchanged,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily revenue 7d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily profit 7d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily orders 7d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily revenue 30d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily profit 30d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily orders 30d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily revenue 90d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily profit 90d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Daily orders 90d growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly revenue 3m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly profit 3m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly orders 3m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly revenue 6m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly profit 6m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly orders 6m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly revenue 12m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly profit 12m growth reconciled,PASS,Previous Analysis
+91.4 Rolling Growth Analysis,Monthly orders 12m growth reconciled,PASS,Previous Analysis
+91.5 Monthly Seasonality,Thirty-six monthly source records,PASS,Previous Analysis
+91.5 Monthly Seasonality,Three years available,PASS,Previous Analysis
+91.5 Monthly Seasonality,Twelve calendar months,PASS,Previous Analysis
+91.5 Monthly Seasonality,Three observations per calendar month,PASS,Previous Analysis
+91.5 Monthly Seasonality,Twelve months available in each year,PASS,Previous Analysis
+91.5 Monthly Seasonality,Unique year-month periods,PASS,Previous Analysis
+91.5 Monthly Seasonality,Revenue reconciliation,PASS,Previous Analysis
+91.5 Monthly Seasonality,Gross profit reconciliation,PASS,Previous Analysis
+91.5 Monthly Seasonality,Transaction count reconciliation,PASS,Previous Analysis
+91.5 Monthly Seasonality,Revenue seasonal index average equals 100,PASS,Previous Analysis
+91.5 Monthly Seasonality,Profit seasonal index average equals 100,PASS,Previous Analysis
+91.5 Monthly Seasonality,Order seasonal index average equals 100,PASS,Previous Analysis
+91.5 Monthly Seasonality,Annual revenue index averages equal 100,PASS,Previous Analysis
+91.5 Monthly Seasonality,Revenue contribution equals 100 percent,PASS,Previous Analysis
+91.5 Monthly Seasonality,Revenue pivot dimensions,PASS,Previous Analysis
+91.5 Monthly Seasonality,Profit pivot dimensions,PASS,Previous Analysis
+91.5 Monthly Seasonality,Seasonal index pivot dimensions,PASS,Previous Analysis
+91.5 Monthly Seasonality,No missing seasonal indices,PASS,Previous Analysis
+91.5 Monthly Seasonality,All months classified,PASS,Previous Analysis
+91.5 Monthly Seasonality,Classification month count reconciled,PASS,Previous Analysis
+91.5 Monthly Seasonality,Classification revenue reconciled,PASS,Previous Analysis
+91.5 Monthly Seasonality,Six seasonality insights,PASS,Previous Analysis
+91.5 Monthly Seasonality,Twelve executive summary metrics,PASS,Previous Analysis
+91.5 Monthly Seasonality,Monthly source data preserved,PASS,Previous Analysis
+91.5 Monthly Seasonality,Original dataset unchanged,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Twelve quarterly source records,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Four quarterly summary records,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Three years per quarter,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly pivot dimensions,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Seven weekday records,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Two day-type records,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday pivot dimensions,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Daily source records preserved,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday calendar days reconcile,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Day-type calendar days reconcile,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly revenue index average equals 100,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly profit index average equals 100,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly order index average equals 100,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday weighted seasonal index equals 100,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Day-type weighted seasonal index equals 100,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,No missing quarterly seasonal indices,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,No missing weekday seasonal indices,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Seven business insights,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly source data unchanged,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Daily source data unchanged,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Original dataset unchanged,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly revenue reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly profit reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly order reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Quarterly revenue contribution,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday revenue reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday profit reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday order reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Weekday revenue contribution,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Day-type revenue reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Day-type profit reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Day-type order reconciliation,PASS,Previous Analysis
+91.6 Quarterly and Weekday Seasonality,Day-type revenue contribution,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Thirty-six monthly observations,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Monthly index is unique,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Monthly index is sorted,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Monthly start frequency,PASS,Previous Analysis
+91.7 Time-Series Decomposition,No missing source observations,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Twelve-month seasonal period,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Three decomposition metrics,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Revenue reconciliation,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Profit reconciliation,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Order reconciliation,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Trend strength within valid range,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Seasonal strength within valid range,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Three strength summary records,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Three decomposition insight records,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Three residual summary records,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Combined report dimensions,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Original dataset unchanged,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Revenue: complete components,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Revenue: reconstruction accuracy,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Revenue: seasonal adjustment accuracy,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Revenue: observation count preserved,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Gross Profit: complete components,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Gross Profit: reconstruction accuracy,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Gross Profit: seasonal adjustment accuracy,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Gross Profit: observation count preserved,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Orders: complete components,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Orders: reconstruction accuracy,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Orders: seasonal adjustment accuracy,PASS,Previous Analysis
+91.7 Time-Series Decomposition,Orders: observation count preserved,PASS,Previous Analysis
+91.8 Business Insights,Thirteen business insights,PASS,Previous Analysis
+91.8 Business Insights,Unique insight identifiers,PASS,Previous Analysis
+91.8 Business Insights,All insights have findings,PASS,Previous Analysis
+91.8 Business Insights,All insights have evidence,PASS,Previous Analysis
+91.8 Business Insights,All insights have recommendations,PASS,Previous Analysis
+91.8 Business Insights,Valid priority labels,PASS,Previous Analysis
+91.8 Business Insights,Priority counts reconciled,PASS,Previous Analysis
+91.8 Business Insights,Priority percentage reconciled,PASS,Previous Analysis
+91.8 Business Insights,Twenty-nine executive metrics,PASS,Previous Analysis
+91.8 Business Insights,Unique executive metric names,PASS,Previous Analysis
+91.8 Business Insights,No missing executive values,PASS,Previous Analysis
+91.8 Business Insights,Eight analytical limitations,PASS,Previous Analysis
+91.8 Business Insights,Revenue reconciliation,PASS,Previous Analysis
+91.8 Business Insights,Profit reconciliation,PASS,Previous Analysis
+91.8 Business Insights,Order reconciliation,PASS,Previous Analysis
+91.8 Business Insights,Annual and 12-month growth reconciled,PASS,Previous Analysis
+91.8 Business Insights,Seasonal strength within valid range,PASS,Previous Analysis
+91.8 Business Insights,Trend strength within valid range,PASS,Previous Analysis
+91.8 Business Insights,Original dataset unchanged,PASS,Previous Analysis
+91.9 Final Validation,Forty-eight analytical reports available,PASS,Final Validation
+91.9 Final Validation,Unique analytical report names,PASS,Final Validation
+91.9 Final Validation,Eight previous validation sections,PASS,Final Validation
+91.9 Final Validation,All analytical reports are DataFrames,PASS,Final Validation
+91.9 Final Validation,All analytical reports are non-empty,PASS,Final Validation
+91.9 Final Validation,Report directory exists,PASS,Final Validation
+91.9 Final Validation,All analytical exports successful,PASS,Final Validation
+91.9 Final Validation,All exported row counts match,PASS,Final Validation
+91.9 Final Validation,All exported column counts match,PASS,Final Validation
+91.9 Final Validation,All exported files non-empty,PASS,Final Validation
+91.9 Final Validation,All expected CSV files exist,PASS,Final Validation
+91.9 Final Validation,All previous validations passed,PASS,Final Validation
+91.9 Final Validation,Twelve reconciliation reports,PASS,Final Validation
+91.9 Final Validation,All financial reconciliations passed,PASS,Final Validation
+91.9 Final Validation,Daily calendar coverage preserved,PASS,Final Validation
+91.9 Final Validation,Monthly calendar coverage preserved,PASS,Final Validation
+91.9 Final Validation,Quarterly calendar coverage preserved,PASS,Final Validation
+91.9 Final Validation,Yearly calendar coverage preserved,PASS,Final Validation
+91.9 Final Validation,Business insights available,PASS,Final Validation
+91.9 Final Validation,Executive summary available,PASS,Final Validation
+91.9 Final Validation,Decomposition metrics available,PASS,Final Validation
+91.9 Final Validation,Original dataset row count preserved,PASS,Final Validation
+91.9 Final Validation,Original dataset unchanged,PASS,Final Validation
+91.9 Final Validation,Original source file exists,PASS,Final Validation

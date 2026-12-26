@@ -1,0 +1,191 @@
+﻿Section,Validation Check,Status
+Source Data,Original transaction count,PASS
+Source Data,Numerical variable count,PASS
+Source Data,Complete transaction count,PASS
+Source Data,Excluded transaction count,PASS
+Source Data,Complete dataset dimensions,PASS
+Source Data,No missing correlation data,PASS
+Source Data,No infinite numerical values,PASS
+Source Data,All selected variables numerical,PASS
+Source Data,No constant variables,PASS
+Source Data,Independent complete case data matches,PASS
+Source Data,Unique pair count,PASS
+Source Data,Financial coverage calculation,PASS
+Pearson Matrix,Matrix dimensions,PASS
+Pearson Matrix,Matrix row labels,PASS
+Pearson Matrix,Matrix column labels,PASS
+Pearson Matrix,Matrix symmetry,PASS
+Pearson Matrix,Diagonal coefficients equal one,PASS
+Pearson Matrix,Coefficient range valid,PASS
+Pearson Matrix,No missing coefficients,PASS
+Pearson Matrix,No infinite coefficients,PASS
+Pearson Matrix,Independent matrix calculation matches,PASS
+Pearson Matrix,Unique pair count,PASS
+Pearson Matrix,No duplicate variable pairs,PASS
+Pearson Matrix,No self-correlation pairs,PASS
+Pearson Matrix,Pair coefficients match matrix,PASS
+Pearson Matrix,Absolute coefficients correct,PASS
+Pearson Matrix,Strength distribution count,PASS
+Pearson Matrix,Strength distribution percentage,PASS
+Spearman Matrix,Matrix dimensions,PASS
+Spearman Matrix,Matrix row labels,PASS
+Spearman Matrix,Matrix column labels,PASS
+Spearman Matrix,Matrix symmetry,PASS
+Spearman Matrix,Diagonal coefficients equal one,PASS
+Spearman Matrix,Coefficient range valid,PASS
+Spearman Matrix,No missing coefficients,PASS
+Spearman Matrix,No infinite coefficients,PASS
+Spearman Matrix,Independent matrix calculation matches,PASS
+Spearman Matrix,Unique pair count,PASS
+Spearman Matrix,No duplicate variable pairs,PASS
+Spearman Matrix,No self-correlation pairs,PASS
+Spearman Matrix,Pair coefficients match matrix,PASS
+Spearman Matrix,Absolute coefficients correct,PASS
+Spearman Matrix,Strength distribution count,PASS
+Spearman Matrix,Strength distribution percentage,PASS
+Method Comparison,Comparison dataset dimensions,PASS
+Method Comparison,No missing comparison values,PASS
+Method Comparison,No duplicate comparison pairs,PASS
+Method Comparison,Direction agreement count,PASS
+Method Comparison,Direction disagreement count,PASS
+Method Comparison,Strength agreement count,PASS
+Method Comparison,Strength disagreement count,PASS
+Method Comparison,Pearson stronger count,PASS
+Method Comparison,Spearman stronger count,PASS
+Method Comparison,Equal strength count,PASS
+Method Comparison,Signed difference calculation,PASS
+Method Comparison,Absolute difference calculation,PASS
+Method Comparison,Strength difference calculation,PASS
+Method Comparison,Difference matrix calculation,PASS
+Method Comparison,Absolute difference matrix calculation,PASS
+Method Comparison,Difference matrix diagonal,PASS
+Method Comparison,Direction agreement percentage,PASS
+Method Comparison,Strength agreement percentage,PASS
+Method Comparison,Difference distribution count,PASS
+Method Comparison,Difference distribution percentage,PASS
+Method Comparison,Comparison KPI dimensions,PASS
+Relationship Classification,Consistently Strong count,PASS
+Relationship Classification,Pearson Only Strong count,PASS
+Relationship Classification,Spearman Only Strong count,PASS
+Relationship Classification,Intermediate count,PASS
+Relationship Classification,Consistently Weak count,PASS
+Relationship Classification,Direction Conflict count,PASS
+Relationship Classification,Relationship dataset dimensions,PASS
+Relationship Classification,Independent classification matches,PASS
+Relationship Classification,Classification total,PASS
+Relationship Classification,Classification percentage,PASS
+Relationship Classification,Consistently very strong count,PASS
+Relationship Classification,Practically negligible count,PASS
+Relationship Classification,Method-specific strong count,PASS
+Relationship Classification,Strong derived variable pairs,PASS
+Relationship Classification,Strong input-only pairs,PASS
+Relationship Classification,Transition matrix dimensions,PASS
+Relationship Classification,Transition matrix total,PASS
+Relationship Classification,Transition matrix diagonal,PASS
+Relationship Classification,Variable relationship type total,PASS
+Relationship Classification,No missing relationship values,PASS
+Relationship Classification,Original comparison preserved,PASS
+Business Insights,Business insight dimensions,PASS
+Business Insights,Unique insight IDs,PASS
+Business Insights,No missing business insight values,PASS
+Business Insights,High priority recommendations,PASS
+Business Insights,Medium priority recommendations,PASS
+Business Insights,Executive KPI dimensions,PASS
+Business Insights,Executive KPI names unique,PASS
+Business Insights,Analytical limitation dimensions,PASS
+Business Insights,Unique limitation IDs,PASS
+Business Insights,Discount evidence dimensions,PASS
+Business Insights,Recommendation priority total,PASS
+Business Insights,Recommendation priority percentage,PASS
+Business Insights,COR-001 source reconciliation,PASS
+Business Insights,COR-002 source reconciliation,PASS
+Business Insights,COR-003 source reconciliation,PASS
+Business Insights,COR-004 source reconciliation,PASS
+Business Insights,COR-005 source reconciliation,PASS
+Business Insights,COR-006 source reconciliation,PASS
+Business Insights,COR-007 source reconciliation,PASS
+Financial Reconciliation,Net revenue matches source,PASS
+Financial Reconciliation,Gross profit matches source,PASS
+Financial Reconciliation,Known net revenue baseline,PASS
+Financial Reconciliation,Known gross profit baseline,PASS
+Financial Reconciliation,Weighted profit margin,PASS
+Financial Reconciliation,Loss-making order count,PASS
+Financial Reconciliation,Loss-making order rate,PASS
+Financial Reconciliation,Discount evidence order total,PASS
+Financial Reconciliation,Discount evidence loss total,PASS
+Financial Reconciliation,Discount evidence revenue total,PASS
+Financial Reconciliation,Discount evidence profit total,PASS
+Financial Reconciliation,Maximum discount percentage,PASS
+Financial Reconciliation,Maximum discount group negative margin,PASS
+Visualization Data,Pearson visualization values match,PASS
+Visualization Data,Spearman visualization values match,PASS
+Visualization Data,Pearson triangular mask count,PASS
+Visualization Data,Spearman triangular mask count,PASS
+Visualization Data,Visualization labels match,PASS
+Visualization Data,Visualization masks match,PASS
+Visualization Data,Pearson top ten relationships,PASS
+Visualization Data,Spearman top ten relationships,PASS
+Exported Reports,pearson_correlation_matrix.csv exists,PASS
+Exported Reports,pearson_correlation_matrix.csv content matches,PASS
+Exported Reports,spearman_correlation_matrix.csv exists,PASS
+Exported Reports,spearman_correlation_matrix.csv content matches,PASS
+Exported Reports,correlation_difference_matrix.csv exists,PASS
+Exported Reports,correlation_difference_matrix.csv content matches,PASS
+Exported Reports,correlation_absolute_difference_matrix.csv exists,PASS
+Exported Reports,correlation_absolute_difference_matrix.csv content matches,PASS
+Exported Reports,correlation_data_quality_summary.csv exists,PASS
+Exported Reports,correlation_data_quality_summary.csv content matches,PASS
+Exported Reports,pearson_correlation_pairs.csv exists,PASS
+Exported Reports,pearson_correlation_pairs.csv content matches,PASS
+Exported Reports,spearman_correlation_pairs.csv exists,PASS
+Exported Reports,spearman_correlation_pairs.csv content matches,PASS
+Exported Reports,pearson_strength_distribution.csv exists,PASS
+Exported Reports,pearson_strength_distribution.csv content matches,PASS
+Exported Reports,spearman_strength_distribution.csv exists,PASS
+Exported Reports,spearman_strength_distribution.csv content matches,PASS
+Exported Reports,correlation_method_comparison.csv exists,PASS
+Exported Reports,correlation_method_comparison.csv content matches,PASS
+Exported Reports,correlation_comparison_kpi_summary.csv exists,PASS
+Exported Reports,correlation_comparison_kpi_summary.csv content matches,PASS
+Exported Reports,correlation_difference_distribution.csv exists,PASS
+Exported Reports,correlation_difference_distribution.csv content matches,PASS
+Exported Reports,correlation_relationship_analysis.csv exists,PASS
+Exported Reports,correlation_relationship_analysis.csv content matches,PASS
+Exported Reports,correlation_relationship_classification.csv exists,PASS
+Exported Reports,correlation_relationship_classification.csv content matches,PASS
+Exported Reports,correlation_strength_transition.csv exists,PASS
+Exported Reports,correlation_strength_transition.csv content matches,PASS
+Exported Reports,correlation_variable_type_summary.csv exists,PASS
+Exported Reports,correlation_variable_type_summary.csv content matches,PASS
+Exported Reports,correlation_strong_relationships.csv exists,PASS
+Exported Reports,correlation_strong_relationships.csv content matches,PASS
+Exported Reports,correlation_weak_relationships.csv exists,PASS
+Exported Reports,correlation_weak_relationships.csv content matches,PASS
+Exported Reports,correlation_direction_conflicts.csv exists,PASS
+Exported Reports,correlation_direction_conflicts.csv content matches,PASS
+Exported Reports,correlation_negligible_relationships.csv exists,PASS
+Exported Reports,correlation_negligible_relationships.csv content matches,PASS
+Exported Reports,correlation_business_insights.csv exists,PASS
+Exported Reports,correlation_business_insights.csv content matches,PASS
+Exported Reports,correlation_executive_summary.csv exists,PASS
+Exported Reports,correlation_executive_summary.csv content matches,PASS
+Exported Reports,correlation_discount_evidence.csv exists,PASS
+Exported Reports,correlation_discount_evidence.csv content matches,PASS
+Exported Reports,correlation_recommendation_priorities.csv exists,PASS
+Exported Reports,correlation_recommendation_priorities.csv content matches,PASS
+Exported Reports,correlation_analysis_limitations.csv exists,PASS
+Exported Reports,correlation_analysis_limitations.csv content matches,PASS
+Exported Reports,Analytical report count,PASS
+Exported Reports,Successful export count,PASS
+Exported Reports,Failed export count,PASS
+Exported Reports,Total exported analytical rows,PASS
+Exported Reports,Export success rate,PASS
+Exported Reports,Export audit file exists,PASS
+Exported Reports,Export audit dimensions,PASS
+Exported Reports,Export audit statuses successful,PASS
+Exported Reports,Matrix export labels valid,PASS
+Exported Reports,Transition export labels valid,PASS
+Exported Reports,Independent export audit content validation,PASS
+Dataset Integrity,Original dataset dimensions,PASS
+Dataset Integrity,Original dataset unchanged,PASS
+Dataset Integrity,Correlation dataset unchanged,PASS

@@ -1,0 +1,38 @@
+Validation Check,Status
+Revenue-profit valid records,PASS
+Pearson correlation valid,PASS
+Spearman correlation valid,PASS
+Discount analysis order reconciliation,PASS
+Discount analysis loss reconciliation,PASS
+Discount analysis profit reconciliation,PASS
+Quantity analysis order reconciliation,PASS
+Quantity analysis revenue reconciliation,PASS
+Quantity analysis profit reconciliation,PASS
+Category analysis order reconciliation,PASS
+Category analysis revenue reconciliation,PASS
+Category analysis profit reconciliation,PASS
+Category margin valid order reconciliation,PASS
+Category margin profitable orders,PASS
+Category margin loss-making orders,PASS
+Channel analysis order reconciliation,PASS
+Channel analysis revenue reconciliation,PASS
+Channel analysis profit reconciliation,PASS
+Region analysis order reconciliation,PASS
+Region analysis revenue reconciliation,PASS
+Region analysis profit reconciliation,PASS
+Region analysis loss reconciliation,PASS
+Original dataset unchanged,PASS
+revenue_profit_analysis.csv exists,PASS
+revenue_profit_analysis.csv content matches,PASS
+discount_margin_analysis.csv exists,PASS
+discount_margin_analysis.csv content matches,PASS
+quantity_revenue_analysis.csv exists,PASS
+quantity_revenue_analysis.csv content matches,PASS
+category_revenue_analysis.csv exists,PASS
+category_revenue_analysis.csv content matches,PASS
+category_margin_analysis.csv exists,PASS
+category_margin_analysis.csv content matches,PASS
+channel_revenue_analysis.csv exists,PASS
+channel_revenue_analysis.csv content matches,PASS
+region_profit_analysis.csv exists,PASS
+region_profit_analysis.csv content matches,PASS

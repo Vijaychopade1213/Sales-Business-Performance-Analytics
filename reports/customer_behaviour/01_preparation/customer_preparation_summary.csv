@@ -1,0 +1,17 @@
+﻿Metric,Value
+Total Transactions,99151
+Unique Customers,5000
+Unique Customer Segments,3
+Unique Regions,5
+Unique States,14
+Unique Cities,15
+Complete Financial Records,98753
+Incomplete Financial Records,398
+Financial Coverage (%),99.59859204647456
+Customers Requiring Financial Review,385
+Average Orders per Customer,19.8302
+Total Quantity,239894
+First Transaction Date,2023-01-01 00:00:00
+Last Transaction Date,2025-12-31 00:00:00
+Known Net Revenue,1702304751.71
+Known Gross Profit,369183539.78000003

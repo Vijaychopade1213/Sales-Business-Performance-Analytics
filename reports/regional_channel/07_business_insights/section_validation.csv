@@ -1,0 +1,28 @@
+﻿Validation Check,Status
+Nineteen business insights generated,PASS
+Unique insight identifiers,PASS
+Complete insight records,PASS
+No empty insight fields,PASS
+Valid priority classifications,PASS
+High priority insights available,PASS
+Priority counts reconciled,PASS
+Priority percentages reconciled,PASS
+Six business areas available,PASS
+Business area counts reconciled,PASS
+Business area priorities reconciled,PASS
+Six business actions proposed,PASS
+Action plan business areas covered,PASS
+Complete action plan,PASS
+Monitoring KPIs available,PASS
+Recommendations available,PASS
+Evidence available,PASS
+Ten analysis limitations documented,PASS
+Synthetic data limitation documented,PASS
+Missing financial data limitation documented,PASS
+Executive summary complete,PASS
+Unique executive summary metrics,PASS
+Executive summary values available,PASS
+Financial coverage reconciled,PASS
+Previous analytical validations passed,PASS
+Six analytical reports registered,PASS
+Original dataset unchanged,PASS

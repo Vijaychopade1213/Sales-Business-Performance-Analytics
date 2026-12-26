@@ -1,0 +1,8 @@
+﻿Validation Check,Status
+Recency measured after last order,PASS
+All orders counted,PASS
+Quintile balance,PASS
+Missing monetary values unscored,PASS
+Each customer assigned once,PASS
+Known financial totals,PASS
+Partial histories flagged,PASS

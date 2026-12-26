@@ -1,0 +1,26 @@
+Validation Check,Status
+Total dataset records,PASS
+Valid revenue records,PASS
+Missing revenue records,PASS
+Mean revenue reconciliation,PASS
+Median revenue reconciliation,PASS
+Valid profit records,PASS
+Mean profit reconciliation,PASS
+Profitable orders,PASS
+Loss-making orders,PASS
+Break-even orders,PASS
+Quantity frequency reconciliation,PASS
+Total quantity reconciliation,PASS
+Invalid quantities,PASS
+Valid discount records,PASS
+Missing discount records,PASS
+Zero-discount orders,PASS
+Discounted orders,PASS
+Discount frequency reconciliation,PASS
+Invalid discount values,PASS
+Box plot summary shape,PASS
+Box plot outlier reconciliation,PASS
+Categorical frequency summary shape,PASS
+Categorical frequency reconciliation,PASS
+Original dataset unchanged,PASS
+All exported reports exist,PASS

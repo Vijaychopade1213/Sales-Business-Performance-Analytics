@@ -1,0 +1,246 @@
+﻿Check ID,Section,Validation Check,Status
+1,92.1 - Data Preparation,All transactions preserved,PASS
+2,92.1 - Data Preparation,Expected analytical columns,PASS
+3,92.1 - Data Preparation,Unique order identifiers,PASS
+4,92.1 - Data Preparation,Complete financial records,PASS
+5,92.1 - Data Preparation,Incomplete financial records,PASS
+6,92.1 - Data Preparation,Financial record counts reconcile,PASS
+7,92.1 - Data Preparation,No missing complete financial values,PASS
+8,92.1 - Data Preparation,Five unique categories,PASS
+9,92.1 - Data Preparation,Twenty subcategory groups,PASS
+10,92.1 - Data Preparation,Two hundred unique products,PASS
+11,92.1 - Data Preparation,Product master unique identifiers,PASS
+12,92.1 - Data Preparation,No missing product master values,PASS
+13,92.1 - Data Preparation,All product mappings consistent,PASS
+14,92.1 - Data Preparation,Forty products per category,PASS
+15,92.1 - Data Preparation,Four subcategories per category,PASS
+16,92.1 - Data Preparation,Ten products per subcategory,PASS
+17,92.1 - Data Preparation,Category product counts reconcile,PASS
+18,92.1 - Data Preparation,Subcategory product counts reconcile,PASS
+19,92.1 - Data Preparation,Product contribution reconciles,PASS
+20,92.1 - Data Preparation,Positive product prices,PASS
+21,92.1 - Data Preparation,Positive product costs,PASS
+22,92.1 - Data Preparation,Product costs within selling price,PASS
+23,92.1 - Data Preparation,Revenue reconciliation,PASS
+24,92.1 - Data Preparation,Profit reconciliation,PASS
+25,92.1 - Data Preparation,Original dataset unchanged,PASS
+26,92.2 - Category Performance,Five category records,PASS
+27,92.2 - Category Performance,Unique category records,PASS
+28,92.2 - Category Performance,All categories represented,PASS
+29,92.2 - Category Performance,Total orders reconciled,PASS
+30,92.2 - Category Performance,Known financial orders reconciled,PASS
+31,92.2 - Category Performance,Unknown financial orders reconciled,PASS
+32,92.2 - Category Performance,Total products reconciled,PASS
+33,92.2 - Category Performance,Total quantity reconciled,PASS
+34,92.2 - Category Performance,Revenue reconciled,PASS
+35,92.2 - Category Performance,Gross profit reconciled,PASS
+36,92.2 - Category Performance,Revenue contribution equals 100,PASS
+37,92.2 - Category Performance,Profit contribution equals 100,PASS
+38,92.2 - Category Performance,Order contribution equals 100,PASS
+39,92.2 - Category Performance,Quantity contribution equals 100,PASS
+40,92.2 - Category Performance,Profitability counts reconciled,PASS
+41,92.2 - Category Performance,Financial coverage within valid range,PASS
+42,92.2 - Category Performance,Loss order rate within valid range,PASS
+43,92.2 - Category Performance,Gross profit calculation reconciled,PASS
+44,92.2 - Category Performance,All categories classified,PASS
+45,92.2 - Category Performance,Revenue rank within valid range,PASS
+46,92.2 - Category Performance,Cumulative contribution equals 100,PASS
+47,92.2 - Category Performance,HHI within valid range,PASS
+48,92.2 - Category Performance,Twelve category business insights,PASS
+49,92.2 - Category Performance,Gross loss is non-negative,PASS
+50,92.2 - Category Performance,Original dataset unchanged,PASS
+51,92.3 - Product Performance,Two hundred product records,PASS
+52,92.3 - Product Performance,Unique product identifiers,PASS
+53,92.3 - Product Performance,All master products represented,PASS
+54,92.3 - Product Performance,Five categories represented,PASS
+55,92.3 - Product Performance,Forty products per category,PASS
+56,92.3 - Product Performance,Product prices available,PASS
+57,92.3 - Product Performance,Total orders reconciled,PASS
+58,92.3 - Product Performance,Known financial orders reconciled,PASS
+59,92.3 - Product Performance,Unknown financial orders reconciled,PASS
+60,92.3 - Product Performance,Total quantity reconciled,PASS
+61,92.3 - Product Performance,Net revenue reconciled,PASS
+62,92.3 - Product Performance,Gross profit reconciled,PASS
+63,92.3 - Product Performance,Revenue contribution equals 100,PASS
+64,92.3 - Product Performance,Profit contribution equals 100,PASS
+65,92.3 - Product Performance,Order contribution equals 100,PASS
+66,92.3 - Product Performance,Quantity contribution equals 100,PASS
+67,92.3 - Product Performance,Category revenue contributions reconcile,PASS
+68,92.3 - Product Performance,Category profit contributions reconcile,PASS
+69,92.3 - Product Performance,Overall rankings within valid range,PASS
+70,92.3 - Product Performance,Category rankings within valid range,PASS
+71,92.3 - Product Performance,Top revenue products available,PASS
+72,92.3 - Product Performance,Bottom revenue products available,PASS
+73,92.3 - Product Performance,Top profit products available,PASS
+74,92.3 - Product Performance,Bottom profit products available,PASS
+75,92.3 - Product Performance,Top margin products available,PASS
+76,92.3 - Product Performance,Top quantity products available,PASS
+77,92.3 - Product Performance,Top five products per category,PASS
+78,92.3 - Product Performance,Classification product counts reconcile,PASS
+79,92.3 - Product Performance,Classification revenue reconciled,PASS
+80,92.3 - Product Performance,Product profitability counts reconcile,PASS
+81,92.3 - Product Performance,Product loss rates within valid range,PASS
+82,92.3 - Product Performance,Financial coverage within valid range,PASS
+83,92.3 - Product Performance,Gross losses non-negative,PASS
+84,92.3 - Product Performance,Twelve product insights,PASS
+85,92.3 - Product Performance,Fifteen executive metrics,PASS
+86,92.3 - Product Performance,Product and category totals reconciled,PASS
+87,92.3 - Product Performance,Original dataset unchanged,PASS
+88,92.4 - Pareto and ABC,All 200 revenue products represented,PASS
+89,92.4 - Pareto and ABC,Unique revenue product identifiers,PASS
+90,92.4 - Pareto and ABC,Revenue sorted descending,PASS
+91,92.4 - Pareto and ABC,Profit sorted descending,PASS
+92,92.4 - Pareto and ABC,Revenue reconciled,PASS
+93,92.4 - Pareto and ABC,Profit reconciled including negative products,PASS
+94,92.4 - Pareto and ABC,Profit product counts reconciled,PASS
+95,92.4 - Pareto and ABC,Revenue contribution equals 100,PASS
+96,92.4 - Pareto and ABC,Profit contribution equals 100,PASS
+97,92.4 - Pareto and ABC,Revenue cumulative values increasing,PASS
+98,92.4 - Pareto and ABC,Profit cumulative values increasing,PASS
+99,92.4 - Pareto and ABC,Final revenue contribution equals 100,PASS
+100,92.4 - Pareto and ABC,Final profit contribution equals 100,PASS
+101,92.4 - Pareto and ABC,Valid revenue ABC classes,PASS
+102,92.4 - Pareto and ABC,Valid profit ABC classes,PASS
+103,92.4 - Pareto and ABC,Revenue ABC product counts reconciled,PASS
+104,92.4 - Pareto and ABC,Profit ABC product counts reconciled,PASS
+105,92.4 - Pareto and ABC,Revenue ABC contribution reconciled,PASS
+106,92.4 - Pareto and ABC,Profit ABC contribution reconciled,PASS
+107,92.4 - Pareto and ABC,Revenue ABC Class A covers 80 percent,PASS
+108,92.4 - Pareto and ABC,Profit ABC Class A covers 80 percent,PASS
+109,92.4 - Pareto and ABC,Twelve Pareto threshold records,PASS
+110,92.4 - Pareto and ABC,Pareto thresholds achieved,PASS
+111,92.4 - Pareto and ABC,Top 20 percent product count,PASS
+112,92.4 - Pareto and ABC,All products included in ABC comparison,PASS
+113,92.4 - Pareto and ABC,ABC matrix product count reconciled,PASS
+114,92.4 - Pareto and ABC,Category ABC product counts reconciled,PASS
+115,92.4 - Pareto and ABC,Forty ABC products per category,PASS
+116,92.4 - Pareto and ABC,Category ABC contributions reconcile,PASS
+117,92.4 - Pareto and ABC,Category ABC revenue reconciled,PASS
+118,92.4 - Pareto and ABC,Twelve executive metrics,PASS
+119,92.4 - Pareto and ABC,Original dataset unchanged,PASS
+120,92.5 - Subcategory Performance,Twenty subcategory groups,PASS
+121,92.5 - Subcategory Performance,Unique category-subcategory combinations,PASS
+122,92.5 - Subcategory Performance,Five categories represented,PASS
+123,92.5 - Subcategory Performance,Four subcategories per category,PASS
+124,92.5 - Subcategory Performance,Ten products per subcategory,PASS
+125,92.5 - Subcategory Performance,Total products reconciled,PASS
+126,92.5 - Subcategory Performance,Total orders reconciled,PASS
+127,92.5 - Subcategory Performance,Known financial orders reconciled,PASS
+128,92.5 - Subcategory Performance,Unknown financial orders reconciled,PASS
+129,92.5 - Subcategory Performance,Total quantity reconciled,PASS
+130,92.5 - Subcategory Performance,Revenue reconciled,PASS
+131,92.5 - Subcategory Performance,Gross profit reconciled,PASS
+132,92.5 - Subcategory Performance,Revenue contribution equals 100,PASS
+133,92.5 - Subcategory Performance,Profit contribution equals 100,PASS
+134,92.5 - Subcategory Performance,Order contribution equals 100,PASS
+135,92.5 - Subcategory Performance,Quantity contribution equals 100,PASS
+136,92.5 - Subcategory Performance,Within-category revenue contribution reconciled,PASS
+137,92.5 - Subcategory Performance,Within-category profit contribution reconciled,PASS
+138,92.5 - Subcategory Performance,Overall rankings valid,PASS
+139,92.5 - Subcategory Performance,Category rankings valid,PASS
+140,92.5 - Subcategory Performance,Parent category margins available,PASS
+141,92.5 - Subcategory Performance,All subcategories classified,PASS
+142,92.5 - Subcategory Performance,ABC counts reconcile per subcategory,PASS
+143,92.5 - Subcategory Performance,Class A products reconciled,PASS
+144,92.5 - Subcategory Performance,Class B products reconciled,PASS
+145,92.5 - Subcategory Performance,Class C products reconciled,PASS
+146,92.5 - Subcategory Performance,Profitability counts reconciled,PASS
+147,92.5 - Subcategory Performance,Financial coverage valid,PASS
+148,92.5 - Subcategory Performance,Loss order rates valid,PASS
+149,92.5 - Subcategory Performance,Gross loss non-negative,PASS
+150,92.5 - Subcategory Performance,Five top revenue subcategories,PASS
+151,92.5 - Subcategory Performance,Five bottom revenue subcategories,PASS
+152,92.5 - Subcategory Performance,Five top profit subcategories,PASS
+153,92.5 - Subcategory Performance,Five top margin subcategories,PASS
+154,92.5 - Subcategory Performance,One leading subcategory per category,PASS
+155,92.5 - Subcategory Performance,Category concentration HHI valid,PASS
+156,92.5 - Subcategory Performance,Twelve business insights,PASS
+157,92.5 - Subcategory Performance,Fourteen executive metrics,PASS
+158,92.5 - Subcategory Performance,Category financial reconciliation passed,PASS
+159,92.5 - Subcategory Performance,Original dataset unchanged,PASS
+160,92.6 - Product Growth,Six hundred annual product records,PASS
+161,92.6 - Product Growth,Unique product-year combinations,PASS
+162,92.6 - Product Growth,Three years represented,PASS
+163,92.6 - Product Growth,Two hundred unique products,PASS
+164,92.6 - Product Growth,All products have three years,PASS
+165,92.6 - Product Growth,Five categories represented,PASS
+166,92.6 - Product Growth,Twenty subcategories represented,PASS
+167,92.6 - Product Growth,Annual orders reconciled,PASS
+168,92.6 - Product Growth,Total revenue reconciled,PASS
+169,92.6 - Product Growth,Total profit reconciled,PASS
+170,92.6 - Product Growth,First-year growth unavailable,PASS
+171,92.6 - Product Growth,First-year margin change unavailable,PASS
+172,92.6 - Product Growth,No infinite annual growth values,PASS
+173,92.6 - Product Growth,No infinite CAGR values,PASS
+174,92.6 - Product Growth,All revenue ABC classes available,PASS
+175,92.6 - Product Growth,Growth classifications available,PASS
+176,92.6 - Product Growth,Growth profitability classifications available,PASS
+177,92.6 - Product Growth,Growth classification counts reconciled,PASS
+178,92.6 - Product Growth,Growth profitability counts reconciled,PASS
+179,92.6 - Product Growth,Category product counts reconciled,PASS
+180,92.6 - Product Growth,Subcategory product counts reconciled,PASS
+181,92.6 - Product Growth,Revenue growth contribution reconciled,PASS
+182,92.6 - Product Growth,Profit growth contribution reconciled,PASS
+183,92.6 - Product Growth,Revenue increase reconciled,PASS
+184,92.6 - Product Growth,Profit increase reconciled,PASS
+185,92.6 - Product Growth,Category revenue change reconciled,PASS
+186,92.6 - Product Growth,Subcategory profit change reconciled,PASS
+187,92.6 - Product Growth,Top revenue growth report available,PASS
+188,92.6 - Product Growth,Bottom revenue growth report available,PASS
+189,92.6 - Product Growth,Top profit growth report available,PASS
+190,92.6 - Product Growth,Top revenue CAGR report available,PASS
+191,92.6 - Product Growth,Priority review products belong to Class A,PASS
+192,92.6 - Product Growth,Twelve growth insights,PASS
+193,92.6 - Product Growth,Eighteen executive metrics,PASS
+194,92.6 - Product Growth,Annual financial reconciliation passed,PASS
+195,92.6 - Product Growth,Original dataset unchanged,PASS
+196,92.7 - Business Insights,Seventeen business insights,PASS
+197,92.7 - Business Insights,Unique insight identifiers,PASS
+198,92.7 - Business Insights,No missing insight values,PASS
+199,92.7 - Business Insights,All insight text populated,PASS
+200,92.7 - Business Insights,Valid priority classifications,PASS
+201,92.7 - Business Insights,Ten high priority recommendations,PASS
+202,92.7 - Business Insights,Seven medium priority recommendations,PASS
+203,92.7 - Business Insights,Priority counts reconciled,PASS
+204,92.7 - Business Insights,Priority percentages reconciled,PASS
+205,92.7 - Business Insights,Business area counts reconciled,PASS
+206,92.7 - Business Insights,Category revenue reconciled,PASS
+207,92.7 - Business Insights,Subcategory profit reconciled,PASS
+208,92.7 - Business Insights,Revenue contribution valid,PASS
+209,92.7 - Business Insights,Category concentration HHI valid,PASS
+210,92.7 - Business Insights,Class A product count reconciled,PASS
+211,92.7 - Business Insights,Class C product count reconciled,PASS
+212,92.7 - Business Insights,ABC mismatch count reconciled,PASS
+213,92.7 - Business Insights,Priority review rate valid,PASS
+214,92.7 - Business Insights,Revenue growth counts reconciled,PASS
+215,92.7 - Business Insights,Profit growth counts reconciled,PASS
+216,92.7 - Business Insights,Margin change counts reconciled,PASS
+217,92.7 - Business Insights,Thirty-six executive metrics,PASS
+218,92.7 - Business Insights,Ten analysis limitations,PASS
+219,92.7 - Business Insights,Six management action areas,PASS
+220,92.7 - Business Insights,Subcategory validation passed,PASS
+221,92.7 - Business Insights,Product growth validation passed,PASS
+222,92.7 - Business Insights,Original dataset unchanged,PASS
+223,92.8 - Report Export,Report directory exists,PASS
+224,92.8 - Report Export,All seven previous sections available,PASS
+225,92.8 - Report Export,Previous validation checks passed,PASS
+226,92.8 - Report Export,Analytical reports registered,PASS
+227,92.8 - Report Export,Unique report filenames,PASS
+228,92.8 - Report Export,All registered reports exported,PASS
+229,92.8 - Report Export,All exports successful,PASS
+230,92.8 - Report Export,All report files exist,PASS
+231,92.8 - Report Export,All report files non-empty,PASS
+232,92.8 - Report Export,All exported row counts match,PASS
+233,92.8 - Report Export,All exported column names match,PASS
+234,92.8 - Report Export,All exported report shapes match,PASS
+235,92.8 - Report Export,Five category records,PASS
+236,92.8 - Report Export,Twenty subcategory records,PASS
+237,92.8 - Report Export,Two hundred product records,PASS
+238,92.8 - Report Export,Six hundred annual product records,PASS
+239,92.8 - Report Export,Two hundred product growth records,PASS
+240,92.8 - Report Export,Revenue ABC classification complete,PASS
+241,92.8 - Report Export,Seventeen business recommendations,PASS
+242,92.8 - Report Export,Executive summary available,PASS
+243,92.8 - Report Export,All four financial levels reconciled,PASS
+244,92.8 - Report Export,Source transaction count unchanged,PASS
+245,92.8 - Report Export,Original dataset unchanged,PASS

@@ -1,0 +1,8 @@
+﻿Limitation,Description,Mitigation
+Synthetic dataset,"Results describe generated portfolio data, not an actual company's performance.",Disclose synthetic data in all reports.
+Global statistical thresholds,Category-specific anomalies have not been independently detected.,Evaluate segmented thresholds in future work.
+Skewed numerical distributions,Z-Score may be less suitable for highly skewed distributions.,Compare robust methods such as IQR and MAD.
+Dependent financial variables,"Revenue, cost and profit are mathematically related, so their flags are not independent.",Interpret multiple flags with business context.
+Missing discount values,398 transactions have incomplete financial information.,Preserve missing values and report coverage.
+No confirmed anomaly labels,Statistical flags do not establish fraud or confirmed data errors.,Perform source and business verification.
+Proposed treatment rules,Review priorities and suggested owners have not been operationally tested.,Validate rules with business stakeholders before production deployment.

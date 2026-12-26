@@ -1,0 +1,4 @@
+﻿segment,total_customers,total_orders,total_quantity,known_financial_orders,unknown_financial_orders,customer_share_pct,average_orders_per_customer,financial_coverage_pct
+Consumer,3299,65415,158242,65144,271,65.98,19.828735980600182,99.58572192922112
+Corporate,971,19342,46857,19277,65,19.42,19.91967044284243,99.66394374935373
+Small Business,730,14394,34795,14332,62,14.6,19.71780821917808,99.56926497151592

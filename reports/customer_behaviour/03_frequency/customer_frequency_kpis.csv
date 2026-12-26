@@ -1,0 +1,14 @@
+﻿Metric,Value
+Customers,5000.0
+One-time customers,0.0
+Repeat customers,5000.0
+Repeat customer rate (%),100.0
+Returned on a later date (%),100.0
+Mean orders per customer,19.8302
+Median orders per customer,20.0
+Minimum orders,5.0
+Maximum orders,39.0
+"Orders after first per customer, summed",94151.0
+Additional same-day orders,987.0
+Median days to first later purchase,48.0
+Median gap across all distinct-date intervals (days),36.0

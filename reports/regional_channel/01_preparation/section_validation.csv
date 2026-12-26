@@ -1,0 +1,29 @@
+﻿Validation Check,Status
+Transaction count reconciled,PASS
+Unique order IDs,PASS
+Required columns available,PASS
+Five regions available,PASS
+Fourteen states available,PASS
+Fifteen cities available,PASS
+Two sales channels available,PASS
+Valid sales channel labels,PASS
+No missing geographical values,PASS
+No missing sales channels,PASS
+Unique geographical master records,PASS
+State-region consistency,PASS
+City-region consistency,PASS
+Financial records partition reconciled,PASS
+Financial record groups do not overlap,PASS
+Complete financial records valid,PASS
+Incomplete financial records identified,PASS
+Financial coverage valid,PASS
+Regional order counts reconciled,PASS
+Channel order counts reconciled,PASS
+Region-channel order counts reconciled,PASS
+Regional known financial counts reconciled,PASS
+Channel known financial counts reconciled,PASS
+Region-channel combinations complete,PASS
+Quantity reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+Original dataset unchanged,PASS

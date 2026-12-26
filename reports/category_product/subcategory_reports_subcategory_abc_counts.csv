@@ -1,0 +1,21 @@
+﻿category,sub_category,class_a_products,class_b_products,class_c_products
+Clothing,Footwear,0,5,5
+Clothing,Jackets,0,8,2
+Clothing,Jeans,0,3,7
+Clothing,Shirts,0,1,9
+Electronics,Headphones,1,7,2
+Electronics,Laptops,10,0,0
+Electronics,Mobile Accessories,0,8,2
+Electronics,Smartphones,10,0,0
+Grocery,Beverages,0,0,10
+Grocery,Personal Care,0,0,10
+Grocery,Snacks,0,0,10
+Grocery,Staples,0,0,10
+Home & Kitchen,Appliances,7,3,0
+Home & Kitchen,Cookware,0,4,6
+Home & Kitchen,Furniture,8,2,0
+Home & Kitchen,Home Decor,0,5,5
+Sports,Cricket,3,6,1
+Sports,Fitness Equipment,6,2,2
+Sports,Football,0,5,5
+Sports,Sportswear,0,6,4

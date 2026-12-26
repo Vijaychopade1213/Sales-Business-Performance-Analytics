@@ -1,0 +1,34 @@
+﻿Validation Check,Status
+Five regions available,PASS
+Unique regional records,PASS
+No missing region names,PASS
+Transaction count reconciled,PASS
+Quantity reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Gross revenue reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+Profitable orders reconciled,PASS
+Loss-making orders reconciled,PASS
+Break-even orders reconciled,PASS
+Gross loss reconciled,PASS
+Revenue contribution totals 100 percent,PASS
+Profit contribution totals 100 percent,PASS
+Order contribution totals 100 percent,PASS
+Quantity contribution totals 100 percent,PASS
+Financial coverage valid,PASS
+Loss order rates valid,PASS
+Weighted profit margins correct,PASS
+Average order values correct,PASS
+Revenue ranks valid,PASS
+Profit ranks valid,PASS
+Margin ranks valid,PASS
+All regions classified,PASS
+Revenue sorted correctly,PASS
+Cumulative revenue contribution reconciled,PASS
+Regional HHI valid,PASS
+Fourteen business insights generated,PASS
+Fifteen executive metrics generated,PASS
+Previous preparation validation passed,PASS
+Original dataset unchanged,PASS

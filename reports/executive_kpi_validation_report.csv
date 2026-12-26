@@ -1,0 +1,22 @@
+KPI,Expected Value,Actual Value,Status
+analysis_start_date,2023-01-01,2023-01-01,PASS
+analysis_end_date,2025-12-31,2025-12-31,PASS
+total_orders,99151,99151,PASS
+total_customers,5000,5000,PASS
+total_products,200,200,PASS
+total_categories,5,5,PASS
+total_regions,5,5,PASS
+total_quantity_sold,239894,239894.0,PASS
+total_gross_revenue,1899433873.11,1899433873.11,PASS
+total_known_discount,189763232.96,189763232.96,PASS
+total_known_net_revenue,1702304751.71,1702304751.71,PASS
+total_product_cost,1338319952.27,1338319952.27,PASS
+known_discount_product_cost,1333121211.93,1333121211.93,PASS
+total_known_gross_profit,369183539.78,369183539.78,PASS
+overall_profit_margin_percent,21.69,21.69,PASS
+average_order_value,17238.01,17238.01,PASS
+profitable_orders,93351,93351.0,PASS
+loss_making_orders,5402,5402.0,PASS
+break_even_orders,0,0.0,PASS
+unknown_profit_orders,398,398.0,PASS
+financial_data_coverage_percent,99.6,99.6,PASS

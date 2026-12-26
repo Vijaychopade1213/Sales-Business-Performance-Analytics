@@ -1,0 +1,277 @@
+﻿Step,Validation Check,Status
+93.1,Transaction count reconciled,PASS
+93.1,Unique order IDs,PASS
+93.1,Required columns available,PASS
+93.1,Five regions available,PASS
+93.1,Fourteen states available,PASS
+93.1,Fifteen cities available,PASS
+93.1,Two sales channels available,PASS
+93.1,Valid sales channel labels,PASS
+93.1,No missing geographical values,PASS
+93.1,No missing sales channels,PASS
+93.1,Unique geographical master records,PASS
+93.1,State-region consistency,PASS
+93.1,City-region consistency,PASS
+93.1,Financial records partition reconciled,PASS
+93.1,Financial record groups do not overlap,PASS
+93.1,Complete financial records valid,PASS
+93.1,Incomplete financial records identified,PASS
+93.1,Financial coverage valid,PASS
+93.1,Regional order counts reconciled,PASS
+93.1,Channel order counts reconciled,PASS
+93.1,Region-channel order counts reconciled,PASS
+93.1,Regional known financial counts reconciled,PASS
+93.1,Channel known financial counts reconciled,PASS
+93.1,Region-channel combinations complete,PASS
+93.1,Quantity reconciled,PASS
+93.1,Net revenue reconciled,PASS
+93.1,Gross profit reconciled,PASS
+93.1,Original dataset unchanged,PASS
+93.2,Five regions available,PASS
+93.2,Unique regional records,PASS
+93.2,No missing region names,PASS
+93.2,Transaction count reconciled,PASS
+93.2,Quantity reconciled,PASS
+93.2,Known financial orders reconciled,PASS
+93.2,Unknown financial orders reconciled,PASS
+93.2,Gross revenue reconciled,PASS
+93.2,Net revenue reconciled,PASS
+93.2,Gross profit reconciled,PASS
+93.2,Profitable orders reconciled,PASS
+93.2,Loss-making orders reconciled,PASS
+93.2,Break-even orders reconciled,PASS
+93.2,Gross loss reconciled,PASS
+93.2,Revenue contribution totals 100 percent,PASS
+93.2,Profit contribution totals 100 percent,PASS
+93.2,Order contribution totals 100 percent,PASS
+93.2,Quantity contribution totals 100 percent,PASS
+93.2,Financial coverage valid,PASS
+93.2,Loss order rates valid,PASS
+93.2,Weighted profit margins correct,PASS
+93.2,Average order values correct,PASS
+93.2,Revenue ranks valid,PASS
+93.2,Profit ranks valid,PASS
+93.2,Margin ranks valid,PASS
+93.2,All regions classified,PASS
+93.2,Revenue sorted correctly,PASS
+93.2,Cumulative revenue contribution reconciled,PASS
+93.2,Regional HHI valid,PASS
+93.2,Fourteen business insights generated,PASS
+93.2,Fifteen executive metrics generated,PASS
+93.2,Previous preparation validation passed,PASS
+93.2,Original dataset unchanged,PASS
+93.3,Fourteen states available,PASS
+93.3,Fifteen cities available,PASS
+93.3,Unique state hierarchy,PASS
+93.3,Unique city hierarchy,PASS
+93.3,State-region reconciliation,PASS
+93.3,City-state reconciliation,PASS
+93.3,State contribution within regions,PASS
+93.3,City contribution within states,PASS
+93.3,City contribution within regions,PASS
+93.3,Eighteen insights generated,PASS
+93.3,Executive summary complete,PASS
+93.3,Previous regional validation passed,PASS
+93.3,Original dataset unchanged,PASS
+93.3,State orders reconciled,PASS
+93.3,State quantity reconciled,PASS
+93.3,State known orders reconciled,PASS
+93.3,State unknown orders reconciled,PASS
+93.3,State net revenue reconciled,PASS
+93.3,State gross profit reconciled,PASS
+93.3,State revenue contribution valid,PASS
+93.3,State profit contribution valid,PASS
+93.3,State financial coverage valid,PASS
+93.3,State loss rates valid,PASS
+93.3,State weighted margins correct,PASS
+93.3,State revenue ranks valid,PASS
+93.3,State performance classified,PASS
+93.3,State revenue sorted correctly,PASS
+93.3,City orders reconciled,PASS
+93.3,City quantity reconciled,PASS
+93.3,City known orders reconciled,PASS
+93.3,City unknown orders reconciled,PASS
+93.3,City net revenue reconciled,PASS
+93.3,City gross profit reconciled,PASS
+93.3,City revenue contribution valid,PASS
+93.3,City profit contribution valid,PASS
+93.3,City financial coverage valid,PASS
+93.3,City loss rates valid,PASS
+93.3,City weighted margins correct,PASS
+93.3,City revenue ranks valid,PASS
+93.3,City performance classified,PASS
+93.3,City revenue sorted correctly,PASS
+93.4,Two sales channels available,PASS
+93.4,Expected channel names available,PASS
+93.4,Unique sales channel records,PASS
+93.4,Orders reconciled,PASS
+93.4,Quantity reconciled,PASS
+93.4,Known financial orders reconciled,PASS
+93.4,Unknown financial orders reconciled,PASS
+93.4,Gross revenue reconciled,PASS
+93.4,Net revenue reconciled,PASS
+93.4,Gross profit reconciled,PASS
+93.4,Profitable orders reconciled,PASS
+93.4,Loss orders reconciled,PASS
+93.4,Break-even orders reconciled,PASS
+93.4,Revenue contribution reconciled,PASS
+93.4,Profit contribution reconciled,PASS
+93.4,Order contribution reconciled,PASS
+93.4,Quantity contribution reconciled,PASS
+93.4,Weighted margins correct,PASS
+93.4,Average order values correct,PASS
+93.4,Financial coverage valid,PASS
+93.4,Loss order rates valid,PASS
+93.4,Effective discount rates valid,PASS
+93.4,Unique customer activity records,PASS
+93.4,Customer count reconciled,PASS
+93.4,Customer orders reconciled,PASS
+93.4,Online customer orders reconciled,PASS
+93.4,Retail customer orders reconciled,PASS
+93.4,Customer usage counts reconciled,PASS
+93.4,Customer preference counts reconciled,PASS
+93.4,Customer usage percentages reconciled,PASS
+93.4,Customer preference percentages reconciled,PASS
+93.4,Customer online shares valid,PASS
+93.4,Comparison report complete,PASS
+93.4,Business insights complete,PASS
+93.4,Executive summary complete,PASS
+93.4,Previous geographical validation passed,PASS
+93.4,Original dataset unchanged,PASS
+93.5,Ten region-channel combinations,PASS
+93.5,Five regions available,PASS
+93.5,Two channels available,PASS
+93.5,Unique region-channel combinations,PASS
+93.5,Complete regional channel coverage,PASS
+93.5,Orders reconciled,PASS
+93.5,Quantity reconciled,PASS
+93.5,Known financial orders reconciled,PASS
+93.5,Unknown financial orders reconciled,PASS
+93.5,Gross revenue reconciled,PASS
+93.5,Net revenue reconciled,PASS
+93.5,Gross profit reconciled,PASS
+93.5,Profitable orders reconciled,PASS
+93.5,Loss orders reconciled,PASS
+93.5,Break-even orders reconciled,PASS
+93.5,Gross loss reconciled,PASS
+93.5,Revenue contribution reconciled,PASS
+93.5,Profit contribution reconciled,PASS
+93.5,Order contribution reconciled,PASS
+93.5,Quantity contribution reconciled,PASS
+93.5,Region revenue shares reconciled,PASS
+93.5,Channel revenue shares reconciled,PASS
+93.5,Region profit shares reconciled,PASS
+93.5,Channel profit shares reconciled,PASS
+93.5,Region order shares reconciled,PASS
+93.5,Channel order shares reconciled,PASS
+93.5,Weighted margins correct,PASS
+93.5,Average order values correct,PASS
+93.5,Financial coverage valid,PASS
+93.5,Loss rates valid,PASS
+93.5,Revenue ranks valid,PASS
+93.5,All combinations classified,PASS
+93.5,Revenue pivot complete,PASS
+93.5,Profit pivot complete,PASS
+93.5,Margin pivot complete,PASS
+93.5,Regional comparison complete,PASS
+93.5,Unique regional customer records,PASS
+93.5,Regional customer orders reconciled,PASS
+93.5,Regional customer counts reconciled,PASS
+93.5,Regional customer preference shares reconciled,PASS
+93.5,Region financial reconciliation passed,PASS
+93.5,Channel financial reconciliation passed,PASS
+93.5,Fourteen business insights generated,PASS
+93.5,Executive summary complete,PASS
+93.5,Previous channel validation passed,PASS
+93.5,Original dataset unchanged,PASS
+93.6,Five regions available,PASS
+93.6,Three analysis years available,PASS
+93.6,Fifteen annual regional records,PASS
+93.6,Unique region-year records,PASS
+93.6,Complete regional year coverage,PASS
+93.6,Orders reconciled,PASS
+93.6,Quantity reconciled,PASS
+93.6,Known financial orders reconciled,PASS
+93.6,Unknown financial orders reconciled,PASS
+93.6,Net revenue reconciled,PASS
+93.6,Gross profit reconciled,PASS
+93.6,First year revenue growth unavailable,PASS
+93.6,First year profit growth unavailable,PASS
+93.6,Later year revenue growth available,PASS
+93.6,Later year profit growth available,PASS
+93.6,Two CAGR intervals used,PASS
+93.6,Revenue CAGR correct,PASS
+93.6,Profit CAGR correct,PASS
+93.6,Latest revenue growth correct,PASS
+93.6,Latest profit growth correct,PASS
+93.6,Margin changes correct,PASS
+93.6,Loss rate changes correct,PASS
+93.6,Revenue growth contribution reconciled,PASS
+93.6,Profit growth contribution reconciled,PASS
+93.6,Revenue growth amount reconciled,PASS
+93.6,Profit growth amount reconciled,PASS
+93.6,Growth classifications available,PASS
+93.6,Growth profitability classifications available,PASS
+93.6,Classification counts reconciled,PASS
+93.6,Classification percentages reconciled,PASS
+93.6,Revenue growth ranks valid,PASS
+93.6,Profit growth ranks valid,PASS
+93.6,Revenue growth sorted correctly,PASS
+93.6,Regional reconciliation passed,PASS
+93.6,Annual reconciliation passed,PASS
+93.6,Twelve business insights generated,PASS
+93.6,Executive summary complete,PASS
+93.6,Previous comparative validation passed,PASS
+93.6,Original dataset unchanged,PASS
+93.7,Nineteen business insights generated,PASS
+93.7,Unique insight identifiers,PASS
+93.7,Complete insight records,PASS
+93.7,No empty insight fields,PASS
+93.7,Valid priority classifications,PASS
+93.7,High priority insights available,PASS
+93.7,Priority counts reconciled,PASS
+93.7,Priority percentages reconciled,PASS
+93.7,Six business areas available,PASS
+93.7,Business area counts reconciled,PASS
+93.7,Business area priorities reconciled,PASS
+93.7,Six business actions proposed,PASS
+93.7,Action plan business areas covered,PASS
+93.7,Complete action plan,PASS
+93.7,Monitoring KPIs available,PASS
+93.7,Recommendations available,PASS
+93.7,Evidence available,PASS
+93.7,Ten analysis limitations documented,PASS
+93.7,Synthetic data limitation documented,PASS
+93.7,Missing financial data limitation documented,PASS
+93.7,Executive summary complete,PASS
+93.7,Unique executive summary metrics,PASS
+93.7,Executive summary values available,PASS
+93.7,Financial coverage reconciled,PASS
+93.7,Previous analytical validations passed,PASS
+93.7,Six analytical reports registered,PASS
+93.7,Original dataset unchanged,PASS
+93.8,Seven analytical sections available,PASS
+93.8,Seventy-one analytical reports registered,PASS
+93.8,Seven section validation reports registered,PASS
+93.8,Seventy-eight registered files,PASS
+93.8,All previous validation checks available,PASS
+93.8,All previous validation checks passed,PASS
+93.8,Preparation reports restored,PASS
+93.8,Preparation validation restored,PASS
+93.8,All preparation validations passed,PASS
+93.8,All registered files exported,PASS
+93.8,Unique exported file paths,PASS
+93.8,All exported files exist,PASS
+93.8,All exported files nonempty,PASS
+93.8,All exported report shapes match,PASS
+93.8,All exported column names match,PASS
+93.8,All registered exports passed,PASS
+93.8,Six reconciliation levels available,PASS
+93.8,All financial reconciliations passed,PASS
+93.8,Total transactions reconciled,PASS
+93.8,Total quantity reconciled,PASS
+93.8,Financial record counts reconciled,PASS
+93.8,Net revenue reconciled,PASS
+93.8,Gross profit reconciled,PASS
+93.8,Business insights complete,PASS
+93.8,Original dataset unchanged,PASS

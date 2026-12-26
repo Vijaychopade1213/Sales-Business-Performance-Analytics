@@ -1,0 +1,7 @@
+﻿Analysis Level,Order Difference,Quantity Difference,Known Financial Difference,Unknown Financial Difference,Revenue Difference,Profit Difference,Status
+Region,0,0,0,0,-2.384185791015625e-07,-5.960464477539063e-08,PASS
+State,0,0,0,0,-2.384185791015625e-07,0.0,PASS
+City,0,0,0,0,-2.384185791015625e-07,0.0,PASS
+Sales Channel,0,0,0,0,-2.384185791015625e-07,-5.960464477539063e-08,PASS
+Region-Channel,0,0,0,0,0.0,0.0,PASS
+Region-Year,0,0,0,0,-2.384185791015625e-07,-5.960464477539063e-08,PASS

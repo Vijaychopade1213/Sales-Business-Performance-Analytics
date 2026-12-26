@@ -1,0 +1,153 @@
+﻿Section,Validation Check,Status
+Category x Region,Expected summary shape,PASS
+Category x Region,Unique group combinations,PASS
+Category x Region,No missing grouping values,PASS
+Category x Region,Total order count reconciliation,PASS
+Category x Region,Total net revenue reconciliation,PASS
+Category x Region,Total gross profit reconciliation,PASS
+Category x Region,Overall weighted margin reconciliation,PASS
+Category x Region,Individual group labels match,PASS
+Category x Region,Individual group total_orders reconciliation,PASS
+Category x Region,Individual group total_net_revenue reconciliation,PASS
+Category x Region,Individual group total_gross_profit reconciliation,PASS
+Category x Region,Individual weighted profit margins,PASS
+Category x Discount,Expected summary shape,PASS
+Category x Discount,Unique group combinations,PASS
+Category x Discount,No missing grouping values,PASS
+Category x Discount,Total order count reconciliation,PASS
+Category x Discount,Total net revenue reconciliation,PASS
+Category x Discount,Total gross profit reconciliation,PASS
+Category x Discount,Overall weighted margin reconciliation,PASS
+Category x Discount,Individual group labels match,PASS
+Category x Discount,Individual group total_orders reconciliation,PASS
+Category x Discount,Individual group total_net_revenue reconciliation,PASS
+Category x Discount,Individual group total_gross_profit reconciliation,PASS
+Category x Discount,Individual weighted profit margins,PASS
+Category x Channel,Expected summary shape,PASS
+Category x Channel,Unique group combinations,PASS
+Category x Channel,No missing grouping values,PASS
+Category x Channel,Total order count reconciliation,PASS
+Category x Channel,Total net revenue reconciliation,PASS
+Category x Channel,Total gross profit reconciliation,PASS
+Category x Channel,Overall weighted margin reconciliation,PASS
+Category x Channel,Individual group labels match,PASS
+Category x Channel,Individual group total_orders reconciliation,PASS
+Category x Channel,Individual group total_net_revenue reconciliation,PASS
+Category x Channel,Individual group total_gross_profit reconciliation,PASS
+Category x Channel,Individual weighted profit margins,PASS
+Segment x Channel,Expected summary shape,PASS
+Segment x Channel,Unique group combinations,PASS
+Segment x Channel,No missing grouping values,PASS
+Segment x Channel,Total order count reconciliation,PASS
+Segment x Channel,Total net revenue reconciliation,PASS
+Segment x Channel,Total gross profit reconciliation,PASS
+Segment x Channel,Overall weighted margin reconciliation,PASS
+Segment x Channel,Individual group labels match,PASS
+Segment x Channel,Individual group total_orders reconciliation,PASS
+Segment x Channel,Individual group total_net_revenue reconciliation,PASS
+Segment x Channel,Individual group total_gross_profit reconciliation,PASS
+Segment x Channel,Individual weighted profit margins,PASS
+Region x Channel,Expected summary shape,PASS
+Region x Channel,Unique group combinations,PASS
+Region x Channel,No missing grouping values,PASS
+Region x Channel,Total order count reconciliation,PASS
+Region x Channel,Total net revenue reconciliation,PASS
+Region x Channel,Total gross profit reconciliation,PASS
+Region x Channel,Overall weighted margin reconciliation,PASS
+Region x Channel,Individual group labels match,PASS
+Region x Channel,Individual group total_orders reconciliation,PASS
+Region x Channel,Individual group total_net_revenue reconciliation,PASS
+Region x Channel,Individual group total_gross_profit reconciliation,PASS
+Region x Channel,Individual weighted profit margins,PASS
+Year x Category,Expected summary shape,PASS
+Year x Category,Unique group combinations,PASS
+Year x Category,No missing grouping values,PASS
+Year x Category,Total order count reconciliation,PASS
+Year x Category,Total net revenue reconciliation,PASS
+Year x Category,Total gross profit reconciliation,PASS
+Year x Category,Overall weighted margin reconciliation,PASS
+Year x Category,Individual group labels match,PASS
+Year x Category,Individual group total_orders reconciliation,PASS
+Year x Category,Individual group total_net_revenue reconciliation,PASS
+Year x Category,Individual group total_gross_profit reconciliation,PASS
+Year x Category,Individual weighted profit margins,PASS
+Quantity x Discount,Expected summary shape,PASS
+Quantity x Discount,Unique group combinations,PASS
+Quantity x Discount,No missing grouping values,PASS
+Quantity x Discount,Total order count reconciliation,PASS
+Quantity x Discount,Total net revenue reconciliation,PASS
+Quantity x Discount,Total gross profit reconciliation,PASS
+Quantity x Discount,Overall weighted margin reconciliation,PASS
+Quantity x Discount,Individual group labels match,PASS
+Quantity x Discount,Individual group total_orders reconciliation,PASS
+Quantity x Discount,Individual group total_net_revenue reconciliation,PASS
+Quantity x Discount,Individual group total_gross_profit reconciliation,PASS
+Quantity x Discount,Individual weighted profit margins,PASS
+Category x Region,Total quantity reconciliation,PASS
+Category x Channel,Total quantity reconciliation,PASS
+Segment x Channel,Total quantity reconciliation,PASS
+Region x Channel,Total quantity reconciliation,PASS
+Year x Category,Total quantity reconciliation,PASS
+Quantity x Discount,Total quantity reconciliation,PASS
+Category x Region,Valid financial orders reconciliation,PASS
+Category x Channel,Valid financial orders reconciliation,PASS
+Segment x Channel,Valid financial orders reconciliation,PASS
+Region x Channel,Valid financial orders reconciliation,PASS
+Year x Category,Valid financial orders reconciliation,PASS
+Category x Region,revenue_contribution totals 100%,PASS
+Category x Channel,revenue_contribution totals 100%,PASS
+Segment x Channel,revenue_contribution totals 100%,PASS
+Region x Channel,revenue_contribution totals 100%,PASS
+Region x Channel,profit_contribution totals 100%,PASS
+Year x Category,revenue_contribution totals 100%,PASS
+Quantity x Discount,revenue_contribution totals 100%,PASS
+Quantity x Discount,profit_contribution totals 100%,PASS
+Category x Discount,Profitable orders reconciliation,PASS
+Category x Discount,Loss-making orders reconciliation,PASS
+Category x Discount,Break-even orders reconciliation,PASS
+Category x Discount,Financial order classification reconciliation,PASS
+Region x Channel,Profitable orders reconciliation,PASS
+Region x Channel,Loss-making orders reconciliation,PASS
+Region x Channel,Break-even orders reconciliation,PASS
+Region x Channel,Financial order classification reconciliation,PASS
+Quantity x Discount,Profitable orders reconciliation,PASS
+Quantity x Discount,Loss-making orders reconciliation,PASS
+Quantity x Discount,Break-even orders reconciliation,PASS
+Quantity x Discount,Financial order classification reconciliation,PASS
+Quantity x Discount,Total gross loss reconciliation,PASS
+Quantity x Discount,Valid financial quantity reconciliation,PASS
+Quantity x Discount,Loss rate percentage range,PASS
+Quantity x Discount,Group-level revenue equation,PASS
+Quantity x Discount,Group-level profit equation,PASS
+Year x Category,First-year revenue growth is unavailable,PASS
+Year x Category,Subsequent revenue growth is available,PASS
+Year x Category,Annual category revenue shares total 100%,PASS
+Report Export,category_region_analysis.csv exists,PASS
+Report Export,category_region_analysis.csv content matches,PASS
+Report Export,category_discount_analysis.csv exists,PASS
+Report Export,category_discount_analysis.csv content matches,PASS
+Report Export,category_channel_analysis.csv exists,PASS
+Report Export,category_channel_analysis.csv content matches,PASS
+Report Export,segment_channel_analysis.csv exists,PASS
+Report Export,segment_channel_analysis.csv content matches,PASS
+Report Export,region_channel_analysis.csv exists,PASS
+Report Export,region_channel_analysis.csv content matches,PASS
+Report Export,year_category_analysis.csv exists,PASS
+Report Export,year_category_analysis.csv content matches,PASS
+Report Export,quantity_discount_analysis.csv exists,PASS
+Report Export,quantity_discount_analysis.csv content matches,PASS
+Report Export,region_channel_insights.csv exists,PASS
+Report Export,region_channel_insights.csv content matches,PASS
+Report Export,year_category_insights.csv exists,PASS
+Report Export,year_category_insights.csv content matches,PASS
+Report Export,quantity_discount_insights.csv exists,PASS
+Report Export,quantity_discount_insights.csv content matches,PASS
+Report Export,negative_quantity_discount_combinations.csv exists,PASS
+Report Export,negative_quantity_discount_combinations.csv content matches,PASS
+Report Export,Export audit file exists,PASS
+Report Export,All 11 analytical exports passed,PASS
+Dataset Integrity,Original dataset unchanged,PASS
+Dataset Integrity,Original order count unchanged,PASS
+Dataset Integrity,Unique order IDs maintained,PASS
+Dataset Integrity,Valid financial order count,PASS
+Dataset Integrity,Missing financial records count,PASS

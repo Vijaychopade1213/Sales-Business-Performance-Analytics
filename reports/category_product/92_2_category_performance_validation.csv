@@ -1,0 +1,26 @@
+﻿Validation Check,Status
+Five category records,PASS
+Unique category records,PASS
+All categories represented,PASS
+Total orders reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Total products reconciled,PASS
+Total quantity reconciled,PASS
+Revenue reconciled,PASS
+Gross profit reconciled,PASS
+Revenue contribution equals 100,PASS
+Profit contribution equals 100,PASS
+Order contribution equals 100,PASS
+Quantity contribution equals 100,PASS
+Profitability counts reconciled,PASS
+Financial coverage within valid range,PASS
+Loss order rate within valid range,PASS
+Gross profit calculation reconciled,PASS
+All categories classified,PASS
+Revenue rank within valid range,PASS
+Cumulative contribution equals 100,PASS
+HHI within valid range,PASS
+Twelve category business insights,PASS
+Gross loss is non-negative,PASS
+Original dataset unchanged,PASS

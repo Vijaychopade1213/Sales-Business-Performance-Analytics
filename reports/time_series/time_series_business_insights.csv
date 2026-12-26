@@ -1,0 +1,14 @@
+﻿Insight ID,Area,Finding,Evidence,Recommendation,Priority
+TS01,Revenue Growth,Revenue changed by 29.41% between 2023 and 2025.,Revenue CAGR: 13.76%,Use historical growth as a baseline for sales planning and target setting.,High
+TS02,Profitability,Latest annual revenue growth was 12.60% and profit growth was 14.79%.,Profit CAGR: 14.61%,Monitor revenue and profit growth together rather than sales alone.,High
+TS03,Monthly Performance,2025-12 recorded the highest monthly revenue.,"Revenue: INR 78,692,904.37",Review product mix and order volume during high-performing months.,Medium
+TS04,Short-Term Momentum,The latest 7-day revenue average was -12.01% relative to the 30-day average.,"7-day MA: INR 2,220,681.40",Monitor recent performance and investigate sustained deviations before taking corrective action.,Medium
+TS05,Long-Term Momentum,The latest 3-month revenue average was +41.24% relative to the 12-month average.,"3-month MA: INR 75,300,299.81",Compare recent performance with seasonally comparable periods.,Medium
+TS06,Rolling Growth,30-day rolling growth: 7.51%; 12-month rolling growth: 12.60%.,3-month rolling growth: 61.41%,Use multiple rolling windows to monitor changes in business momentum.,High
+TS07,Peak Monthly Seasonality,December has the highest revenue seasonal index.,Seasonal index: 144.79,Plan inventory and operational capacity ahead of expected peak demand.,High
+TS08,Low Monthly Seasonality,March has the lowest revenue seasonal index.,Seasonal index: 82.70,Review inventory commitments and test targeted promotions during weaker periods.,Medium
+TS09,Quarterly Seasonality,Q4 has the highest quarterly seasonal index.,Seasonal index: 140.33,Align quarterly budgets and procurement with historical seasonal patterns.,High
+TS10,Weekday Operations,Wednesday has the highest average daily revenue.,"Average revenue: INR 1,607,717.28",Review staffing and fulfillment capacity against daily demand patterns.,Medium
+TS11,Weekend Performance,Weekend average daily revenue was -0.46% relative to weekdays.,Comparison normalized by the number of observed days.,Evaluate whether weekend-specific operational changes are justified.,Medium
+TS12,Time-Series Decomposition,Revenue seasonal strength was 0.9772 and trend strength was 0.9229.,Order seasonal strength: 0.9936,Separate seasonal effects from underlying performance when reviewing business growth.,High
+TS13,Residual Monitoring,The largest absolute revenue residual occurred in 2024-08.,"Residual: INR 4,861,424.01",Investigate unusual fluctuations without automatically treating them as data errors.,Medium

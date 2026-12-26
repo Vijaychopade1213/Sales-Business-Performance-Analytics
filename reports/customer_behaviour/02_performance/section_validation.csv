@@ -1,0 +1,10 @@
+﻿Validation Check,Status
+All customers retained once,PASS
+All orders retained,PASS
+Known orders per customer,PASS
+Incomplete histories retained,PASS
+Known net revenue,PASS
+Known gross profit,PASS
+Loss orders,PASS
+Contribution totals,PASS
+First 80% crossing,PASS

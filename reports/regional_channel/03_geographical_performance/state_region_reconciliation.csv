@@ -1,0 +1,6 @@
+﻿region,total_orders_child,total_quantity_child,known_financial_orders_child,unknown_financial_orders_child,total_net_revenue_child,total_gross_profit_child,total_orders_parent,total_quantity_parent,known_financial_orders_parent,unknown_financial_orders_parent,total_net_revenue_parent,total_gross_profit_parent,_merge,total_orders_difference,total_quantity_difference,known_financial_orders_difference,unknown_financial_orders_difference,total_net_revenue_difference,total_gross_profit_difference,Status
+Central,12824,31302,12782,42,217229013.07999998,47412938.26,12824,31302,12782,42,217229013.08,47412938.260000005,both,0,0,0,0,-2.9802322387695312e-08,-7.450580596923828e-09,PASS
+East,19583,47271,19506,77,332815015.01,72135334.47,19583,47271,19506,77,332815015.01,72135334.47,both,0,0,0,0,0.0,0.0,PASS
+North,19612,47398,19521,91,336440014.12,72330372.71000001,19612,47398,19521,91,336440014.12,72330372.71000001,both,0,0,0,0,0.0,0.0,PASS
+South,27228,65734,27122,106,473219397.83000004,102774392.33,27228,65734,27122,106,473219397.83,102774392.33,both,0,0,0,0,5.960464477539063e-08,0.0,PASS
+West,19904,48189,19822,82,342601311.66999996,74530502.01,19904,48189,19822,82,342601311.67,74530502.01,both,0,0,0,0,-5.960464477539063e-08,0.0,PASS

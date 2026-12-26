@@ -1,0 +1,10 @@
+﻿Validation Check,Status
+Source unchanged,PASS
+Unique non-null order IDs,PASS
+SQL 17 range supported,PASS
+Flag matches missing rate,PASS
+Financial missingness consistent,PASS
+Gross revenue and cost available,PASS
+Discount amount matches rate within half a paisa,PASS
+Net revenue identity,PASS
+Known gross profit identity,PASS

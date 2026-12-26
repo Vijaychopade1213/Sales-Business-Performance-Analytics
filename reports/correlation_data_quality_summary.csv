@@ -1,0 +1,11 @@
+﻿Variable,Data Type,Total Records,Valid Records,Missing Records,Unique Values,Missing Percentage
+quantity,int64,99151,99151,0,10,0.0
+unit_price,float64,99151,99151,0,200,0.0
+discount,float64,99151,98753,398,7,0.4014079535254309
+cost_price,float64,99151,99151,0,200,0.0
+gross_revenue,float64,99151,99151,0,1968,0.0
+discount_amount,float64,99151,98753,398,4504,0.4014079535254309
+net_revenue,float64,99151,98753,398,9600,0.4014079535254309
+total_cost,float64,99151,99151,0,1969,0.0
+profit,float64,99151,98753,398,10178,0.4014079535254309
+profit_margin,float64,99151,98753,398,1262,0.4014079535254309

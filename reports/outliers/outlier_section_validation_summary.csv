@@ -1,0 +1,12 @@
+﻿Section,total_checks,passed_checks,failed_checks,pass_percentage,Section Status
+IQR Detection,20,20,0,100.0,PASS
+Z-Score Detection,20,20,0,100.0,PASS
+Modified Z-Score Detection,22,22,0,100.0,PASS
+Method Comparison,24,24,0,100.0,PASS
+Transaction-Level Analysis,25,25,0,100.0,PASS
+Category-Level Analysis,21,21,0,100.0,PASS
+Financial Impact Analysis,26,26,0,100.0,PASS
+Treatment Strategy,19,19,0,100.0,PASS
+Business Insights,20,20,0,100.0,PASS
+Report Export,30,30,0,100.0,PASS
+Final Cross-Stage Validation,25,25,0,100.0,PASS

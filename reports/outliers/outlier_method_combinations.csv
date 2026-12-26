@@ -1,0 +1,9 @@
+﻿IQR Flag,Z-Score Flag,Modified Z-Score Flag,Transaction Count,Methods Flagged,Percentage,Combination
+False,False,False,69036,0,69.62713437080816,None
+False,False,True,6293,1,6.346885054109388,Modified Z-Score
+False,True,False,0,1,0.0,Z-Score
+False,True,True,0,2,0.0,Z-Score + Modified Z-Score
+True,False,False,705,1,0.7110367015965547,IQR
+True,False,True,15851,2,15.986727314903531,IQR + Modified Z-Score
+True,True,False,230,2,0.23196942037901785,IQR + Z-Score
+True,True,True,7036,3,7.096247138203346,IQR + Z-Score + Modified Z-Score

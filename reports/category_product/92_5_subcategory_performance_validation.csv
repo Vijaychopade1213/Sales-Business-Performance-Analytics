@@ -1,0 +1,41 @@
+﻿Validation Check,Status
+Twenty subcategory groups,PASS
+Unique category-subcategory combinations,PASS
+Five categories represented,PASS
+Four subcategories per category,PASS
+Ten products per subcategory,PASS
+Total products reconciled,PASS
+Total orders reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Total quantity reconciled,PASS
+Revenue reconciled,PASS
+Gross profit reconciled,PASS
+Revenue contribution equals 100,PASS
+Profit contribution equals 100,PASS
+Order contribution equals 100,PASS
+Quantity contribution equals 100,PASS
+Within-category revenue contribution reconciled,PASS
+Within-category profit contribution reconciled,PASS
+Overall rankings valid,PASS
+Category rankings valid,PASS
+Parent category margins available,PASS
+All subcategories classified,PASS
+ABC counts reconcile per subcategory,PASS
+Class A products reconciled,PASS
+Class B products reconciled,PASS
+Class C products reconciled,PASS
+Profitability counts reconciled,PASS
+Financial coverage valid,PASS
+Loss order rates valid,PASS
+Gross loss non-negative,PASS
+Five top revenue subcategories,PASS
+Five bottom revenue subcategories,PASS
+Five top profit subcategories,PASS
+Five top margin subcategories,PASS
+One leading subcategory per category,PASS
+Category concentration HHI valid,PASS
+Twelve business insights,PASS
+Fourteen executive metrics,PASS
+Category financial reconciliation passed,PASS
+Original dataset unchanged,PASS

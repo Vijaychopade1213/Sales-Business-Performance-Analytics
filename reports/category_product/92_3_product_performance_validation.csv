@@ -1,0 +1,38 @@
+﻿Validation Check,Status
+Two hundred product records,PASS
+Unique product identifiers,PASS
+All master products represented,PASS
+Five categories represented,PASS
+Forty products per category,PASS
+Product prices available,PASS
+Total orders reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Total quantity reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+Revenue contribution equals 100,PASS
+Profit contribution equals 100,PASS
+Order contribution equals 100,PASS
+Quantity contribution equals 100,PASS
+Category revenue contributions reconcile,PASS
+Category profit contributions reconcile,PASS
+Overall rankings within valid range,PASS
+Category rankings within valid range,PASS
+Top revenue products available,PASS
+Bottom revenue products available,PASS
+Top profit products available,PASS
+Bottom profit products available,PASS
+Top margin products available,PASS
+Top quantity products available,PASS
+Top five products per category,PASS
+Classification product counts reconcile,PASS
+Classification revenue reconciled,PASS
+Product profitability counts reconcile,PASS
+Product loss rates within valid range,PASS
+Financial coverage within valid range,PASS
+Gross losses non-negative,PASS
+Twelve product insights,PASS
+Fifteen executive metrics,PASS
+Product and category totals reconciled,PASS
+Original dataset unchanged,PASS

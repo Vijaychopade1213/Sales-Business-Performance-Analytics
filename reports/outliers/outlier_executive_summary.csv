@@ -1,0 +1,27 @@
+﻿Metric,Value
+Total Transactions,99151.0
+Flagged Transactions,30115.0
+Flagged Transaction Percentage,30.372865629191836
+Unflagged Transactions,69036.0
+High-Priority Transactions,7036.0
+Same-Variable Consensus Transactions,6944.0
+High-Priority Loss Transactions,583.0
+Known Net Revenue (INR),1702304751.7099998
+Known Gross Profit (INR),369183539.7799999
+Gross Loss (INR),5252996.989999999
+Weighted Profit Margin (%),21.687276582477228
+Flagged Net Revenue (INR),1477425848.08
+Flagged Gross Profit (INR),319172920.68
+Flagged Revenue Contribution (%),86.78973882883753
+Flagged Profit Contribution (%),86.45372458105751
+Flagged Gross Loss Contribution (%),94.19060261064418
+Flagged AOV (INR),49214.71845702865
+Unflagged AOV (INR),3271.7748916823066
+Flagged to Unflagged AOV Ratio,15.042208002190225
+Missing Financial Transactions,398.0
+Review Queue Transactions,12227.0
+Monitoring Queue Transactions,21190.0
+Standard Reporting Transactions,65734.0
+Retained Transactions,99151.0
+Removed Transactions,0.0
+Financial Values Modified,0.0

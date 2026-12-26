@@ -1,0 +1,15 @@
+﻿Metric,Value
+Total Transactions,99151
+Complete Financial Transactions,98753
+Incomplete Financial Transactions,398
+Start Date,2023-01-01
+End Date,2025-12-31
+Expected Calendar Days,1096
+Available Calendar Days,1096
+Missing Calendar Days,0
+Calendar Coverage (%),100.0
+Daily Summary Records,1096
+Unique Years,3
+Unique Year-Month Periods,36
+Known Net Revenue (INR),1702304751.7099998
+Known Gross Profit (INR),369183539.78

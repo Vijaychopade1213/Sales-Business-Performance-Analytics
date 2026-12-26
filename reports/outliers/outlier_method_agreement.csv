@@ -1,0 +1,4 @@
+﻿Method A,Method B,Both Flagged,Only Method A,Only Method B,Both Unflagged,Either Flagged,Agreement Percentage,Jaccard Similarity (%)
+IQR,Z-Score,7266,16556,0,75329,23822,83.30223598349991,30.501217362102256
+IQR,Modified Z-Score,22887,935,6293,69036,30115,92.71010882391504,75.99867175826
+Z-Score,Modified Z-Score,7036,230,22144,69741,29410,77.43441821060806,23.92383543012581

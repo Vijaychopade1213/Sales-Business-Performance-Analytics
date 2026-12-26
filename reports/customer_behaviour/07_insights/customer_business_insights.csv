@@ -1,0 +1,8 @@
+﻿Topic,Evidence,Recommended test or review,Measure
+Segment mix,Consumer accounts for 66.85% of known revenue.,Compare segment size and revenue per customer before allocating campaign spend.,Gross profit per contacted customer
+Revenue concentration,"2,987 customers generate 80.00% of known revenue.",Include mid-value customers in a controlled retention test.,Incremental gross profit
+Reactivation,"1,037 customers meet the at-risk rules and contributed 27.69% of historical known revenue.",Test reminders against a holdout group. The label does not establish churn.,Difference in 60-day purchase rate
+First return,Median first later purchase was 48 days after first observation.,Test reminder timing around the observed interval.,60-day return rate
+Monthly retention,35.40% purchased in the next calendar month.,Compare similar entry months and show cohort sizes.,Month-one active share
+Profitability,5 customers have negative aggregate known gross profit.,Review product mix and discounts before extending offers.,Known gross profit in INR
+Financial coverage,385 customer histories omit unknown financial values.,Check missing discounts before acting on monetary ranks.,Complete financial history share

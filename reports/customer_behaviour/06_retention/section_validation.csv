@@ -1,0 +1,8 @@
+﻿Validation Check,Status
+All customers in one cohort,PASS
+Month zero equals cohort size,PASS
+No future months included,PASS
+Valid observed percentages,PASS
+Calendar totals reconcile,PASS
+Distinct customer months,PASS
+Eligible population never rises,PASS

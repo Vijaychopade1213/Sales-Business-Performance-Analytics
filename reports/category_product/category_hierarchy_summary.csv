@@ -1,0 +1,6 @@
+﻿category,total_subcategories,total_products,minimum_unit_price,maximum_unit_price,average_unit_price,average_cost_price,product_contribution_pct
+Clothing,4,40,447.7,5689.13,2241.1447500000004,1570.5149999999999,20.0
+Electronics,4,40,652.05,88095.37,24010.960249999996,16819.0405,20.0
+Grocery,4,40,38.64,1293.48,419.11199999999997,286.6795,20.0
+Home & Kitchen,4,40,252.96,28230.77,8201.94575,5898.3395,20.0
+Sports,4,40,438.14,13787.05,4365.8135,3073.74625,20.0

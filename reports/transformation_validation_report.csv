@@ -1,0 +1,7 @@
+Quality Check,Issue Count,Status
+Gross revenue mismatches,0,PASS
+Discount amount mismatches,0,PASS
+Net revenue mismatches,0,PASS
+Total cost mismatches,0,PASS
+Profit mismatches,0,PASS
+Profit margin mismatches,0,PASS

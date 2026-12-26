@@ -1,0 +1,46 @@
+﻿Variable 1,Variable 2,Pearson Correlation,Absolute Correlation,Direction,Strength
+gross_revenue,net_revenue,0.9951044465241071,0.9951044465241071,Positive,Very Strong
+gross_revenue,total_cost,0.9903803732660053,0.9903803732660053,Positive,Very Strong
+unit_price,cost_price,0.989392130507105,0.989392130507105,Positive,Very Strong
+net_revenue,total_cost,0.985360899244288,0.985360899244288,Positive,Very Strong
+net_revenue,profit,0.8616180044074709,0.8616180044074709,Positive,Very Strong
+gross_revenue,profit,0.8280942437583582,0.8280942437583582,Positive,Very Strong
+cost_price,total_cost,0.7697357660989992,0.7697357660989992,Positive,Strong
+unit_price,gross_revenue,0.7683251448787857,0.7683251448787857,Positive,Strong
+unit_price,net_revenue,0.7625323191483987,0.7625323191483987,Positive,Strong
+total_cost,profit,0.7624756264084974,0.7624756264084974,Positive,Strong
+unit_price,total_cost,0.7622558374928737,0.7622558374928737,Positive,Strong
+cost_price,gross_revenue,0.759531635475509,0.759531635475509,Positive,Strong
+cost_price,net_revenue,0.7537430647815548,0.7537430647815548,Positive,Strong
+gross_revenue,discount_amount,0.7357006108361437,0.7357006108361437,Positive,Strong
+discount_amount,total_cost,0.7297954608966815,0.7297954608966815,Positive,Strong
+discount_amount,net_revenue,0.665161492710813,0.665161492710813,Positive,Strong
+discount,profit_margin,-0.6302031922818127,0.6302031922818127,Negative,Strong
+unit_price,profit,0.6246008552562168,0.6246008552562168,Positive,Strong
+unit_price,discount_amount,0.5791794721074729,0.5791794721074729,Positive,Moderate
+cost_price,discount_amount,0.5729759504339004,0.5729759504339004,Positive,Moderate
+cost_price,profit,0.5689743154353653,0.5689743154353653,Positive,Moderate
+discount_amount,profit,0.3516967114337657,0.3516967114337657,Positive,Weak
+quantity,gross_revenue,0.30063154905094613,0.30063154905094613,Positive,Weak
+quantity,net_revenue,0.29922727390220727,0.29922727390220727,Positive,Weak
+quantity,total_cost,0.2972214874887471,0.2972214874887471,Positive,Weak
+discount,discount_amount,0.2595225889022175,0.2595225889022175,Positive,Weak
+quantity,profit,0.25074985057787363,0.25074985057787363,Positive,Weak
+quantity,discount_amount,0.2207123330902322,0.2207123330902322,Positive,Weak
+profit,profit_margin,0.20145419195406813,0.20145419195406813,Positive,Weak
+discount_amount,profit_margin,-0.16915516953144677,0.16915516953144677,Negative,Very Weak
+discount,profit,-0.15042079773477346,0.15042079773477346,Negative,Very Weak
+cost_price,profit_margin,-0.05553861678493097,0.05553861678493097,Negative,Very Weak
+discount,net_revenue,-0.04323525290591104,0.04323525290591104,Negative,Very Weak
+total_cost,profit_margin,-0.040466713541519476,0.040466713541519476,Negative,Very Weak
+net_revenue,profit_margin,0.021336398327206754,0.021336398327206754,Positive,Very Weak
+quantity,discount,-0.00745471244263719,0.00745471244263719,Negative,Very Weak
+unit_price,profit_margin,-0.007438164157904214,0.007438164157904214,Negative,Very Weak
+quantity,profit_margin,0.00532070527548489,0.00532070527548489,Positive,Very Weak
+discount,gross_revenue,-0.00486837953687966,0.00486837953687966,Negative,Very Weak
+discount,total_cost,-0.0045906087521043,0.0045906087521043,Negative,Very Weak
+gross_revenue,profit_margin,-0.0030348492946738245,0.0030348492946738245,Negative,Very Weak
+quantity,cost_price,-0.0016466349794030536,0.0016466349794030536,Negative,Very Weak
+quantity,unit_price,-0.0015834826393399514,0.0015834826393399514,Negative,Very Weak
+discount,cost_price,-0.0010907316455462401,0.0010907316455462401,Negative,Very Weak
+unit_price,discount,-0.0010829692051655172,0.0010829692051655172,Negative,Very Weak

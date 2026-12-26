@@ -1,0 +1,33 @@
+﻿Validation Check,Status
+All 200 revenue products represented,PASS
+Unique revenue product identifiers,PASS
+Revenue sorted descending,PASS
+Profit sorted descending,PASS
+Revenue reconciled,PASS
+Profit reconciled including negative products,PASS
+Profit product counts reconciled,PASS
+Revenue contribution equals 100,PASS
+Profit contribution equals 100,PASS
+Revenue cumulative values increasing,PASS
+Profit cumulative values increasing,PASS
+Final revenue contribution equals 100,PASS
+Final profit contribution equals 100,PASS
+Valid revenue ABC classes,PASS
+Valid profit ABC classes,PASS
+Revenue ABC product counts reconciled,PASS
+Profit ABC product counts reconciled,PASS
+Revenue ABC contribution reconciled,PASS
+Profit ABC contribution reconciled,PASS
+Revenue ABC Class A covers 80 percent,PASS
+Profit ABC Class A covers 80 percent,PASS
+Twelve Pareto threshold records,PASS
+Pareto thresholds achieved,PASS
+Top 20 percent product count,PASS
+All products included in ABC comparison,PASS
+ABC matrix product count reconciled,PASS
+Category ABC product counts reconciled,PASS
+Forty ABC products per category,PASS
+Category ABC contributions reconcile,PASS
+Category ABC revenue reconciled,PASS
+Twelve executive metrics,PASS
+Original dataset unchanged,PASS

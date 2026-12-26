@@ -1,0 +1,13 @@
+﻿Metric,Product ID,Product,Category,Value
+Highest Revenue,P0012,Laptops Model 2,Electronics,92196209.41
+Lowest Revenue,P0130,Snacks Model 10,Grocery,40523.76
+Highest Gross Profit,P0013,Laptops Model 3,Electronics,26091353.299999997
+Lowest Gross Profit,P0130,Snacks Model 10,Grocery,7853.219999999999
+Highest Profit Margin (%),P0026,Headphones Model 6,Electronics,38.52097912809142
+Lowest Profit Margin (%),P0089,Cookware Model 9,Home & Kitchen,5.550332097955548
+Highest Quantity Sold,P0040,Smartphones Model 10,Electronics,1365.0
+Highest Order Volume,P0040,Smartphones Model 10,Electronics,565.0
+Highest Customer Reach,P0040,Smartphones Model 10,Electronics,541.0
+Highest Average Order Value,P0012,Laptops Model 2,Electronics,187010.5667545639
+Highest Loss Order Rate (%),P0003,Mobile Accessories Model 3,Electronics,23.940677966101696
+Highest Gross Loss,P0016,Laptops Model 6,Electronics,1259043.5499999998

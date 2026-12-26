@@ -1,0 +1,4 @@
+﻿year,total_orders_regional,total_net_revenue_regional,total_gross_profit_regional,total_orders_business,total_net_revenue_business,total_gross_profit_business,_merge,total_orders_difference,total_net_revenue_difference,total_gross_profit_difference,Status
+2023,29294,494383469.49,106761885.28,29294,494383469.49,106761885.28,both,0,0.0,0.0,PASS
+2024,33119,568154730.86,122178660.25999999,33119,568154730.8599999,122178660.26,both,0,1.1920928955078125e-07,-1.4901161193847656e-08,PASS
+2025,36738,639766551.36,140242994.24,36738,639766551.36,140242994.24,both,0,0.0,0.0,PASS

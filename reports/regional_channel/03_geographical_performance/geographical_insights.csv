@@ -1,0 +1,19 @@
+﻿Level,Metric,Region,Location,Value
+State,Highest Revenue,West,Maharashtra,225354094.40999997
+State,Lowest Revenue,Central,Chhattisgarh,106810613.46000001
+State,Highest Gross Profit,West,Maharashtra,48813474.46000001
+State,Highest Profit Margin,East,Odisha,22.22684833824714
+State,Lowest Profit Margin,East,West Bengal,20.835959298615535
+State,Highest Orders,West,Maharashtra,13260.0
+State,Highest AOV,South,Tamil Nadu,17781.393210762333
+State,Highest Loss Rate,East,West Bengal,6.164488854727133
+State,Lowest Loss Rate,North,Punjab,4.995458673932789
+City,Highest Revenue,South,Bengaluru,125884892.85
+City,Lowest Revenue,Central,Raipur,106810613.46000001
+City,Highest Gross Profit,South,Bengaluru,26830969.6
+City,Highest Profit Margin,West,Pune,22.367937118006363
+City,Lowest Profit Margin,East,Kolkata,20.835959298615535
+City,Highest Orders,South,Bengaluru,7161.0
+City,Highest AOV,South,Chennai,17781.393210762333
+City,Highest Loss Rate,East,Kolkata,6.164488854727133
+City,Lowest Loss Rate,North,Ludhiana,4.995458673932789

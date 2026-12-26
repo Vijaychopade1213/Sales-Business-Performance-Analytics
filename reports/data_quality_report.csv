@@ -1,0 +1,18 @@
+Quality Check,Issues Found,Status
+Missing customer names,800,Needs Cleaning
+Missing discounts,402,Needs Cleaning
+Missing payment methods,602,Needs Cleaning
+Duplicate records,500,Needs Cleaning
+Negative quantities,200,Needs Cleaning
+Zero quantities,150,Needs Cleaning
+Invalid unit prices,0,Passed
+Invalid cost prices,0,Passed
+Invalid discounts,0,Passed
+Cost greater than unit price,0,Passed
+Category whitespace issues,302,Needs Cleaning
+Region capitalization issues,504,Needs Cleaning
+Invalid dates,0,Passed
+Dates outside expected range,0,Passed
+Customer name conflicts,0,Passed
+Product name conflicts,0,Passed
+Product price conflicts,0,Passed

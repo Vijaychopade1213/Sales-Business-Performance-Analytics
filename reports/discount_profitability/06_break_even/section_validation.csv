@@ -1,0 +1,5 @@
+﻿Validation Check,Status
+Complete orders only,PASS
+Loss classification matches each order,PASS
+Threshold counts by rate,PASS
+Profit after currency rounding,PASS

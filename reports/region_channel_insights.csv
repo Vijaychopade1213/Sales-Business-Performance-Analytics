@@ -1,0 +1,7 @@
+﻿Metric,Region,Sales Channel,Value,Unit
+Highest gross profit,South,Online,56330776.65,currency
+Lowest gross profit,Central,Retail Store,21313437.04,currency
+Highest profit margin,East,Retail Store,22.036367536261746,percentage
+Lowest profit margin,North,Online,21.299167711873523,percentage
+Highest loss rate,East,Online,5.810596889840768,percentage
+Lowest loss rate,West,Online,5.155596841616349,percentage

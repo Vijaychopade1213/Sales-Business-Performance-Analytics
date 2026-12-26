@@ -1,0 +1,8 @@
+﻿Topic,Evidence,Recommendation
+Observed losses,"5,402 orders lost INR 5,252,996.99 in total. The lowest observed discount with a loss was 20%.",Check product costs before approving offers. Historical rates are not safety guarantees.
+Highest rate,"At 30%, 1,508 of 2,994 orders lost money. Weighted margin was -0.11% and gross profit was INR -44,478.21.",Compare gross profit and conversion in a controlled test before changing the offer.
+Category mix,"At 30%, Home & Kitchen had the lowest gross profit (INR -307,796.38).",Review item-level costs and promotion terms in this category first.
+Channel mix,"Online at 30%: INR 188,501.36 gross profit | Retail Store at 30%: INR -232,979.57 gross profit",Compare similar products within each channel before attributing differences to channel.
+Gross loss concentration,Electronics accounted for 59.28% of loss amounts across all rates.,Review the largest negative orders alongside sales volume and loss rates.
+Break-even,"At 30%, the pooled break-even discount was 29.923% for that order mix.",Use order-specific thresholds. Product cost excludes overhead and taxes.
+Data coverage,398 orders lack discount information.,Recover missing discounts before assessing their profit. Keep them separate from zero.

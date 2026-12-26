@@ -1,0 +1,15 @@
+﻿Metric,Region,Sales Channel,Value
+Highest Revenue,South,Online,260320180.17
+Lowest Revenue,Central,Retail Store,98141458.75
+Highest Gross Profit,South,Online,56330776.650000006
+Lowest Gross Profit,Central,Retail Store,21313437.04
+Highest Profit Margin,East,Retail Store,22.036367536261757
+Lowest Profit Margin,North,Online,21.299167711873523
+Highest Orders,South,Online,15004.0
+Highest Quantity,South,Online,36147.0
+Highest AOV,East,Retail Store,17596.00434584236
+Highest Loss Rate,East,Online,5.810596889840768
+Lowest Loss Rate,West,Online,5.155596841616349
+Highest Gross Loss,South,Online,712588.4
+Highest Revenue per Customer,West,Online,189678.50414486922
+Highest Profit per Customer,West,Online,41533.360925553316

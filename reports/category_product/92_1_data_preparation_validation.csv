@@ -1,0 +1,26 @@
+﻿Validation Check,Status
+All transactions preserved,PASS
+Expected analytical columns,PASS
+Unique order identifiers,PASS
+Complete financial records,PASS
+Incomplete financial records,PASS
+Financial record counts reconcile,PASS
+No missing complete financial values,PASS
+Five unique categories,PASS
+Twenty subcategory groups,PASS
+Two hundred unique products,PASS
+Product master unique identifiers,PASS
+No missing product master values,PASS
+All product mappings consistent,PASS
+Forty products per category,PASS
+Four subcategories per category,PASS
+Ten products per subcategory,PASS
+Category product counts reconcile,PASS
+Subcategory product counts reconcile,PASS
+Product contribution reconciles,PASS
+Positive product prices,PASS
+Positive product costs,PASS
+Product costs within selling price,PASS
+Revenue reconciliation,PASS
+Profit reconciliation,PASS
+Original dataset unchanged,PASS

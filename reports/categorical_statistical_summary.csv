@@ -1,0 +1,12 @@
+variable,total_records,unique_values,most_frequent_value,frequency,frequency_percent,missing_values
+segment,99151,3,Consumer,65415,65.98,0
+region,99151,5,South,27228,27.46,0
+state,99151,14,Maharashtra,13260,13.37,0
+city,99151,15,Bengaluru,7161,7.22,0
+category,99151,5,Electronics,20015,20.19,0
+sub_category,99151,20,Headphones,5100,5.14,0
+payment_method,99151,6,UPI,50424,50.86,0
+sales_channel,99151,2,Online,54444,54.91,0
+month_name,99151,12,December,11833,11.93,0
+quarter,99151,4,Q4,34941,35.24,0
+day_name,99151,7,Tuesday,14358,14.48,0

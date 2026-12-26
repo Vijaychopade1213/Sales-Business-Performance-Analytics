@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 418.11587716878694,
+            "y": 668.857361658852
+          },
+          "nodeIndex": "DimCustomer",
+          "nodeLineageTag": "920ff4f3-e23a-41d1-9353-1844b66dd17f",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 412.37954239192482,
+            "y": -10
+          },
+          "nodeIndex": "DimDate",
+          "nodeLineageTag": "628d0c26-4332-4076-ad1c-090139596035",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 10,
+            "y": 666.9234679277555
+          },
+          "nodeIndex": "DimProduct",
+          "nodeLineageTag": "3eabdb03-d260-420e-9aec-39e2c02ef507",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 242.029051386891,
+            "y": 315.55199849018766
+          },
+          "nodeIndex": "FactSales",
+          "nodeLineageTag": "50535798-b363-41c2-b151-bca0fe6080ef",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

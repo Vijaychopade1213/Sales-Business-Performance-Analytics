@@ -1,0 +1,13 @@
+﻿Metric,Category,Subcategory,Value
+Highest Revenue,Electronics,Laptops,624119024.5699999
+Lowest Revenue,Grocery,Snacks,1627286.46
+Highest Gross Profit,Electronics,Laptops,139912898.89000002
+Lowest Gross Profit,Grocery,Snacks,335501.06
+Highest Profit Margin (%),Clothing,Footwear,26.792566735595557
+Lowest Profit Margin (%),Home & Kitchen,Cookware,15.976132408704968
+Highest Order Volume,Electronics,Headphones,5100.0
+Highest Quantity Sold,Electronics,Headphones,12307.0
+Highest Average Order Value,Electronics,Laptops,125149.19281531982
+Highest Loss Order Rate (%),Home & Kitchen,Cookware,10.188216039279869
+Highest Gross Loss,Electronics,Laptops,2332812.38
+Highest Category Revenue Share (%),Electronics,Laptops,59.878290769604824

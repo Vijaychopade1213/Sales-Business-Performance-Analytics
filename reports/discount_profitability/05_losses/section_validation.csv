@@ -1,0 +1,5 @@
+﻿Validation Check,Status
+Loss order counts,PASS
+Loss amount matches source,PASS
+Positive profit less losses,PASS
+Cost minus revenue on loss orders,PASS

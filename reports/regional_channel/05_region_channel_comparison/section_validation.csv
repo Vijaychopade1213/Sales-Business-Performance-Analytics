@@ -1,0 +1,47 @@
+﻿Validation Check,Status
+Ten region-channel combinations,PASS
+Five regions available,PASS
+Two channels available,PASS
+Unique region-channel combinations,PASS
+Complete regional channel coverage,PASS
+Orders reconciled,PASS
+Quantity reconciled,PASS
+Known financial orders reconciled,PASS
+Unknown financial orders reconciled,PASS
+Gross revenue reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+Profitable orders reconciled,PASS
+Loss orders reconciled,PASS
+Break-even orders reconciled,PASS
+Gross loss reconciled,PASS
+Revenue contribution reconciled,PASS
+Profit contribution reconciled,PASS
+Order contribution reconciled,PASS
+Quantity contribution reconciled,PASS
+Region revenue shares reconciled,PASS
+Channel revenue shares reconciled,PASS
+Region profit shares reconciled,PASS
+Channel profit shares reconciled,PASS
+Region order shares reconciled,PASS
+Channel order shares reconciled,PASS
+Weighted margins correct,PASS
+Average order values correct,PASS
+Financial coverage valid,PASS
+Loss rates valid,PASS
+Revenue ranks valid,PASS
+All combinations classified,PASS
+Revenue pivot complete,PASS
+Profit pivot complete,PASS
+Margin pivot complete,PASS
+Regional comparison complete,PASS
+Unique regional customer records,PASS
+Regional customer orders reconciled,PASS
+Regional customer counts reconciled,PASS
+Regional customer preference shares reconciled,PASS
+Region financial reconciliation passed,PASS
+Channel financial reconciliation passed,PASS
+Fourteen business insights generated,PASS
+Executive summary complete,PASS
+Previous channel validation passed,PASS
+Original dataset unchanged,PASS

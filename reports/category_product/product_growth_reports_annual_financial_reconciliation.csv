@@ -1,0 +1,4 @@
+﻿year,total_net_revenue_product,total_gross_profit_product,total_orders_product,revenue_yoy_growth_pct,profit_yoy_growth_pct,weighted_profit_margin,total_orders_source,total_net_revenue_source,total_gross_profit_source,total_orders_difference,total_net_revenue_difference,total_gross_profit_difference,Status
+2023,494383469.49,106761885.28,29294,,,21.594954497595616,29294,494383469.49,106761885.28,0,0.0,0.0,PASS
+2024,568154730.86,122178660.26,33119,14.921870556493634,14.440336024009937,21.50446940309052,33119,568154730.86,122178660.26,0,0.0,0.0,PASS
+2025,639766551.36,140242994.24,36738,12.604281300554021,14.785179295270169,21.92096381748544,36738,639766551.36,140242994.24,0,0.0,0.0,PASS

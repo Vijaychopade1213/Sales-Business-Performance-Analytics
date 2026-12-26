@@ -1,0 +1,10 @@
+﻿Metric,Quantity,Discount (%),Value,Unit
+Highest gross profit,3,0.0,28245606.12,currency
+Lowest gross profit,5,30.0,-77100.87000000001,currency
+Highest profit margin,8,0.0,31.16420113881166,percentage
+Lowest profit margin,9,30.0,-3.265058792215593,percentage
+Highest loss rate,8,30.0,65.51724137931035,percentage
+Highest profit per unit,10,0.0,2706.172777777778,currency
+Lowest profit per unit,9,30.0,-149.77512077294688,currency
+Highest average order profit,10,0.0,27061.727777777778,currency
+Highest gross loss,2,25.0,518082.76,currency

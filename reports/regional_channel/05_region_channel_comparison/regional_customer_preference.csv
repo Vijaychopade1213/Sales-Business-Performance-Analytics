@@ -1,0 +1,16 @@
+﻿region,channel_preference,customer_count,total_orders,customer_percentage
+Central,Balanced,53,1060,8.242612752721618
+Central,Online Preferred,389,7846,60.49766718506998
+Central,Retail Preferred,201,3918,31.259720062208395
+East,Balanced,89,1706,8.980827447023207
+East,Online Preferred,623,12443,62.86579212916246
+East,Retail Preferred,279,5434,28.15338042381433
+North,Balanced,78,1526,7.83132530120482
+North,Online Preferred,647,12779,64.95983935742971
+North,Retail Preferred,271,5307,27.20883534136546
+South,Balanced,109,2066,7.921511627906977
+South,Online Preferred,870,17428,63.22674418604651
+South,Retail Preferred,397,7734,28.851744186046513
+West,Balanced,77,1506,7.746478873239436
+West,Online Preferred,588,11787,59.154929577464785
+West,Retail Preferred,329,6611,33.098591549295776

@@ -1,0 +1,11 @@
+﻿Limitation,Description,Business Consideration
+Synthetic Dataset,Transactions were generated for a portfolio project,Do not present results as actual company performance
+Missing Discounts,398 records have incomplete financial information,Net revenue and profit represent known values only
+Gross Profit Definition,Profit excludes operating expenses and taxes,Do not interpret gross profit as net business profit
+Customer Counts,Customers may appear across channels,Do not sum channel-level unique customer counts
+Channel Preference,Preference is inferred from observed order frequency,Do not interpret it as stated customer preference
+Historical Analysis,Dataset covers 2023 to 2025,Historical growth does not guarantee future growth
+Causality,Analysis identifies descriptive performance patterns,Investigate underlying drivers before taking action
+Regional Coverage,Geographical representation is limited to the generated dataset,Do not generalise results to the entire Indian market
+Business Benchmarks,Growth and margin thresholds are analyst-defined,Validate thresholds against actual business targets
+Action Plan,Owners and timelines are illustrative proposals,Confirm feasibility with actual business stakeholders

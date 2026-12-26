@@ -1,0 +1,27 @@
+﻿Metric,Value
+Total Transactions,99151.0
+Valid Correlation Transactions,98753.0
+Excluded Transactions,398.0
+Financial Coverage (%),99.59859204647456
+Numerical Variables,10.0
+Unique Variable Pairs,45.0
+Consistently Strong Pairs,14.0
+Consistently Very Strong Pairs,6.0
+Consistently Weak Pairs,18.0
+Practically Negligible Pairs,11.0
+Method-Specific Strong Pairs,6.0
+Direction Conflict Pairs,3.0
+Direction Agreement (%),93.33333333333333
+Strength Agreement (%),64.44444444444444
+Mean Absolute Coefficient Difference,0.08525160127714364
+Method Coefficient Association,0.9610943591459653
+Strong Pairs Involving Derived Variables,13.0
+Derived Strong Pair Percentage,92.85714285714286
+Known Net Revenue (INR),1702304751.71
+Known Gross Profit (INR),369183539.78000003
+Weighted Profit Margin (%),21.68727658247723
+Loss-Making Orders,5402.0
+Loss-Making Order Rate (%),5.470213563132259
+Maximum Discount (%),30.0
+Maximum Discount Group Margin (%),-0.10956335266846158
+Maximum Discount Group Loss Rate (%),50.36740146960588

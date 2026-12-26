@@ -1,0 +1,8 @@
+﻿Metric,Before Treatment,After Treatment,Difference,Status
+Total Transactions,99151.0,99151.0,0.0,PASS
+Known Financial Transactions,98753.0,98753.0,0.0,PASS
+Unknown Financial Transactions,398.0,398.0,0.0,PASS
+Net Revenue,1702304751.7099998,1702304751.7099998,0.0,PASS
+Gross Profit,369183539.7799999,369183539.7799999,0.0,PASS
+Gross Loss,5252996.989999999,5252996.989999999,0.0,PASS
+Loss-Making Transactions,5402.0,5402.0,0.0,PASS

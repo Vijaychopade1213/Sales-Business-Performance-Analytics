@@ -1,0 +1,5 @@
+﻿Proposed table,Key,Rows,Preparation
+Sales,order_id,99151,One transaction per order. Keep missing discount values blank.
+Customer,customer_id,5000,Distinct customer profile with location and segment.
+Product,product_id,200,Distinct product with category and subcategory.
+Calendar,date,1096,Build a continuous date table. Use order_date and sort month names by month number.

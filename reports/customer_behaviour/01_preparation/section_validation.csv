@@ -1,0 +1,37 @@
+﻿Validation Check,Status
+Transaction count reconciled,PASS
+Expected transaction count,PASS
+Unique order IDs,PASS
+Required analysis columns available,PASS
+No missing customer IDs,PASS
+No missing customer names,PASS
+No missing customer segments,PASS
+No missing customer geography,PASS
+Customer master IDs unique,PASS
+Expected customer count,PASS
+Customer identity consistency,PASS
+Three customer segments available,PASS
+Five customer regions available,PASS
+Valid purchase dates,PASS
+Valid historical period,PASS
+Financial partition reconciled,PASS
+Financial partitions do not overlap,PASS
+Expected complete financial records,PASS
+Expected incomplete financial records,PASS
+Customer base records reconciled,PASS
+Customer base IDs unique,PASS
+Customer order totals reconciled,PASS
+Customer quantity totals reconciled,PASS
+Customer financial counts reconciled,PASS
+Known financial totals reconciled,PASS
+Unknown financial totals reconciled,PASS
+Valid financial coverage,PASS
+Valid observed purchase span,PASS
+Segment customer counts reconciled,PASS
+Regional customer counts reconciled,PASS
+Segment orders reconciled,PASS
+Regional orders reconciled,PASS
+Financial review orders reconciled,PASS
+Net revenue reconciled,PASS
+Gross profit reconciled,PASS
+Original dataset unchanged,PASS

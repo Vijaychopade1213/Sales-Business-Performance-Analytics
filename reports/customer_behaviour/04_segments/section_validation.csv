@@ -1,0 +1,8 @@
+﻿Validation Check,Status
+Unique customer identities,PASS
+Customers per segment,PASS
+All orders included,PASS
+Known orders per segment,PASS
+Segment revenue and gross profit,PASS
+AOV against known orders,PASS
+Partial histories retained,PASS

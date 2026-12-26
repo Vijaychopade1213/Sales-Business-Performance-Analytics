@@ -1,0 +1,8 @@
+﻿Limitation ID,Limitation,Description,Mitigation
+L01,Synthetic Data,The dataset was generated for a portfolio project and does not represent actual company transactions.,Validate findings using real business data before operational implementation.
+L02,Correlation Does Not Establish Causation,Observed associations do not independently establish causal relationships.,Use controlled experiments or appropriate causal analysis where necessary.
+L03,Mathematical Dependency,Several financial variables share formulas or underlying numerical inputs.,Review financial formulas before interpreting relationships.
+L04,Complete Case Analysis,398 transactions with missing financial values were excluded from correlation analysis.,Report coverage and investigate the missing-data mechanism.
+L05,Extreme Values and Skewness,Highly skewed revenue and profit values may influence Pearson coefficients.,Compare Pearson and Spearman and investigate extreme observations.
+L06,Descriptive Strength Thresholds,Correlation strength thresholds are project-specific descriptive conventions.,Document thresholds and evaluate sensitivity to alternative cutoffs.
+L07,Aggregate Relationship Analysis,"Overall correlations may differ across products, categories, regions or periods.",Perform segmented analysis and investigate relevant confounding variables.

@@ -1,0 +1,576 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.139.2054.0 (24.12)+334ca1c95b576cc53924655643b0d36f21caac55"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"FactSales\",\"DimCustomer\",\"DimProduct\",\"DimDate\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "cultures": [
+      {
+        "name": "en-US",
+        "linguisticMetadata": {
+          "content": {
+            "Language": "en-US",
+            "Version": "1.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "92b32930-779f-4c8e-97cc-9830ccab54a0",
+        "fromColumn": "customer_id",
+        "fromTable": "FactSales",
+        "toColumn": "customer_id",
+        "toTable": "DimCustomer"
+      },
+      {
+        "name": "6141f31e-5d9c-4806-9f9d-edf7a4e6bab6",
+        "fromColumn": "product_id",
+        "fromTable": "FactSales",
+        "toColumn": "product_id",
+        "toTable": "DimProduct"
+      },
+      {
+        "name": "23ab8bdd-3265-4483-b4c4-939673684743",
+        "fromColumn": "order_date",
+        "fromTable": "FactSales",
+        "toColumn": "date",
+        "toTable": "DimDate"
+      }
+    ],
+    "sourceQueryCulture": "en-IN",
+    "tables": [
+      {
+        "name": "FactSales",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "order_id",
+            "dataType": "string",
+            "lineageTag": "cc5721ef-43a4-4e64-a2ba-36484a10d4b7",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_date",
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "6ae26633-702c-4d20-96ce-03bce36f5bf9",
+            "sourceColumn": "order_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "18b77ddd-dcbb-4a09-ac38-0e92211d5e52",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "lineageTag": "df2fc92f-6f43-4290-b6ea-540cd2fe7590",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sales_channel",
+            "dataType": "string",
+            "lineageTag": "ae9b9fa6-fddb-4420-9439-642a9f6e2d6c",
+            "sourceColumn": "sales_channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payment_method",
+            "dataType": "string",
+            "lineageTag": "16df9ff7-68b6-428c-adb0-6675b7287c69",
+            "sourceColumn": "payment_method",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quantity",
+            "dataType": "int64",
+            "lineageTag": "e5a27dea-6876-4d36-ae24-f3b37bdba45c",
+            "sourceColumn": "quantity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unit_price",
+            "dataType": "decimal",
+            "lineageTag": "2d998dc3-01a6-470c-b67f-034a855f2687",
+            "sourceColumn": "unit_price",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cost_price",
+            "dataType": "decimal",
+            "lineageTag": "38c965ef-fd3a-4c4b-b3a1-47bca3457a3a",
+            "sourceColumn": "cost_price",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "discount",
+            "dataType": "decimal",
+            "formatString": "0.00%",
+            "lineageTag": "1d600953-6067-4f58-ad00-62ce9d1337d2",
+            "sourceColumn": "discount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "discount_missing_flag",
+            "dataType": "int64",
+            "lineageTag": "638604f1-7130-4f7e-bb8f-28d2b33017be",
+            "sourceColumn": "discount_missing_flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gross_revenue",
+            "dataType": "decimal",
+            "lineageTag": "90927646-047d-4e4b-bfd1-82c59c8c530f",
+            "sourceColumn": "gross_revenue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "discount_amount",
+            "dataType": "decimal",
+            "lineageTag": "312195c4-b563-482e-88df-a398dce250e0",
+            "sourceColumn": "discount_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "net_revenue",
+            "dataType": "decimal",
+            "lineageTag": "75385cdd-764d-4639-b431-384948792f22",
+            "sourceColumn": "net_revenue",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "total_cost",
+            "dataType": "decimal",
+            "lineageTag": "59c6da62-510b-4328-a177-ea21b059f499",
+            "sourceColumn": "total_cost",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "profit",
+            "dataType": "decimal",
+            "lineageTag": "9c895b23-3d76-453d-a37f-f1932097dbc8",
+            "sourceColumn": "profit",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "50535798-b363-41c2-b151-bca0fe6080ef",
+        "measures": [
+          {
+            "name": "Revenue",
+            "expression": "SUM(FactSales[net_revenue])",
+            "formatString": "\"₹\"#,0.00",
+            "lineageTag": "bf0e09f4-c235-4eb4-a1e7-7827f62342c9"
+          },
+          {
+            "name": "Gross Profit",
+            "expression": "SUM(FactSales[profit])",
+            "formatString": "\"₹\"#,0.00",
+            "lineageTag": "4261c904-1db1-482c-8017-f663b84b496c"
+          },
+          {
+            "name": "Orders",
+            "expression": "COUNTROWS(FactSales)",
+            "formatString": "#,0",
+            "lineageTag": "865eb1ec-ea89-4723-84bc-ae6252cca12c"
+          },
+          {
+            "name": "Known Orders",
+            "expression": "COUNT(FactSales[net_revenue])",
+            "formatString": "#,0",
+            "lineageTag": "6f8e9b13-c2f3-496c-8a8d-faebdc244c84"
+          },
+          {
+            "name": "Customers",
+            "expression": "DISTINCTCOUNT(FactSales[customer_id])",
+            "formatString": "#,0",
+            "lineageTag": "03f0c4e5-fc34-406c-a446-02e9930ec997"
+          },
+          {
+            "name": "Margin %",
+            "expression": "DIVIDE([Gross Profit],[Revenue])",
+            "formatString": "0.00%",
+            "lineageTag": "a92daaca-778e-45bd-8958-bc309adecdd7"
+          },
+          {
+            "name": "AOV",
+            "expression": "DIVIDE([Revenue],[Known Orders])",
+            "formatString": "\"₹\"#,0.00",
+            "lineageTag": "b0fa0894-b349-435f-8455-14842113477a"
+          },
+          {
+            "name": "Coverage %",
+            "expression": "DIVIDE([Known Orders],[Orders])",
+            "formatString": "0.00%",
+            "lineageTag": "72dff69b-351f-4893-b0c0-0b4acbb13273"
+          },
+          {
+            "name": "Loss Orders",
+            "expression": "CALCULATE([Orders],FactSales[profit]<0)",
+            "formatString": "#,0",
+            "lineageTag": "3f87aff0-5417-4a64-a660-2bf2e5bbc5b6"
+          },
+          {
+            "name": "Loss Rate %",
+            "expression": "DIVIDE([Loss Orders],[Known Orders])",
+            "formatString": "0.00%",
+            "lineageTag": "ebce0ce8-c7bb-4149-9c7e-62f5f7200503"
+          },
+          {
+            "name": "Prior Year Revenue",
+            "expression": "CALCULATE([Revenue],DATEADD(DimDate[date],-1,YEAR))",
+            "formatString": "\"₹\"#,0.00",
+            "lineageTag": "ec6ffb42-8ccd-4d57-b495-1e0ae8717ada"
+          },
+          {
+            "name": "YoY %",
+            "expression": "IF(HASONEVALUE(DimDate[year]),DIVIDE([Revenue]-[Prior Year Revenue],[Prior Year Revenue]))",
+            "formatString": "0.00%",
+            "lineageTag": "805e848c-6d12-4843-bc8b-b5979fc5ac46"
+          },
+          {
+            "name": "Units",
+            "expression": "SUM(FactSales[quantity])",
+            "formatString": "#,0",
+            "lineageTag": "50098257-75a0-49d4-9c12-d5dc358f5360"
+          },
+          {
+            "name": "Discount Amount",
+            "expression": "SUM(FactSales[discount_amount])",
+            "formatString": "\"₹\"#,0.00",
+            "lineageTag": "f2397e4e-6a2d-4eaa-8a25-24fa2e1a9451"
+          },
+          {
+            "name": "Revenue per Customer",
+            "expression": "DIVIDE([Revenue],[Customers])",
+            "formatString": "\"₹\"#,0.00",
+            "lineageTag": "ccfe1830-7431-4f51-817d-54b1be3fcdf3"
+          },
+          {
+            "name": "Prior Month Revenue",
+            "displayFolder": "Growth",
+            "expression": "CALCULATE([Revenue],DATEADD(DimDate[date],-1,MONTH))",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "MoM %",
+            "displayFolder": "Growth",
+            "expression": "IF(HASONEVALUE(DimDate[year_month]),DIVIDE([Revenue]-[Prior Month Revenue],[Prior Month Revenue]))",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Latest Month Revenue",
+            "displayFolder": "Growth",
+            "expression": "VAR dt=MAX(DimDate[date]) RETURN CALCULATE([Revenue],FILTER(ALL(DimDate),EOMONTH(DimDate[date],0)=EOMONTH(dt,0)))",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "Latest MoM %",
+            "displayFolder": "Growth",
+            "expression": "VAR dt=MAX(DimDate[date]) RETURN CALCULATE([MoM %],FILTER(ALL(DimDate),EOMONTH(DimDate[date],0)=EOMONTH(dt,0)))",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Latest YoY %",
+            "displayFolder": "Growth",
+            "expression": "VAR dt=MAX(DimDate[date]) RETURN CALCULATE([YoY %],FILTER(ALL(DimDate),EOMONTH(DimDate[date],0)=EOMONTH(dt,0)))",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Latest Margin %",
+            "displayFolder": "Growth",
+            "expression": "VAR dt=MAX(DimDate[date]) RETURN CALCULATE([Margin %],FILTER(ALL(DimDate),EOMONTH(DimDate[date],0)=EOMONTH(dt,0)))",
+            "formatString": "0.00%;-0.00%;0.00%"
+          },
+          {
+            "name": "Revenue YTD",
+            "displayFolder": "Performance",
+            "expression": "TOTALYTD([Revenue],DimDate[date])",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "Profit YTD",
+            "displayFolder": "Performance",
+            "expression": "TOTALYTD([Gross Profit],DimDate[date])",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "Rolling 3M Revenue",
+            "displayFolder": "Performance",
+            "expression": "VAR dt=MAX(DimDate[date]) RETURN CALCULATE([Revenue],DATESINPERIOD(DimDate[date],dt,-3,MONTH))",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "Unknown Orders",
+            "displayFolder": "Performance",
+            "expression": "[Orders]-[Known Orders]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Prior Year Profit",
+            "displayFolder": "Performance",
+            "expression": "CALCULATE([Gross Profit],DATEADD(DimDate[date],-1,YEAR))",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "Profit YoY %",
+            "displayFolder": "Performance",
+            "expression": "IF(HASONEVALUE(DimDate[year]),DIVIDE([Gross Profit]-[Prior Year Profit],[Prior Year Profit]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Average Profit per Order",
+            "displayFolder": "Performance",
+            "expression": "DIVIDE([Gross Profit],[Known Orders])",
+            "formatString": "\"₹\"#,0.00"
+          },
+          {
+            "name": "Category Share %",
+            "displayFolder": "Performance",
+            "expression": "DIVIDE([Revenue],CALCULATE([Revenue],REMOVEFILTERS(DimProduct[category])))",
+            "formatString": "0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactSales",
+            "mode": "import",
+            "source": {
+              "expression": "let Source = Excel.Workbook(File.Contents(\"D:\\Sales_Business_Analytics\\powerbi\\Sales_Model.xlsx\"), null, true), Data = Source{[Item=\"FactSales\",Kind=\"Table\"]}[Data] in Table.TransformColumnTypes(Data,{{\"order_id\", type text},{\"order_date\", type datetime},{\"customer_id\", type text},{\"product_id\", type text},{\"sales_channel\", type text},{\"payment_method\", type text},{\"quantity\", Int64.Type},{\"unit_price\", Currency.Type},{\"cost_price\", Currency.Type},{\"discount\", Currency.Type},{\"discount_missing_flag\", Int64.Type},{\"gross_revenue\", Currency.Type},{\"discount_amount\", Currency.Type},{\"net_revenue\", Currency.Type},{\"total_cost\", Currency.Type},{\"profit\", Currency.Type}})",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCustomer",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "lineageTag": "bb66589a-5152-4bba-b202-c9c36df724f4",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_name",
+            "dataType": "string",
+            "lineageTag": "b99eb0e1-9bbb-4abb-a508-5f3c2b198b9d",
+            "sourceColumn": "customer_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "segment",
+            "dataType": "string",
+            "lineageTag": "56b836db-aebd-4116-a898-35983a59491a",
+            "sourceColumn": "segment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "lineageTag": "642cf0a8-d88d-4b33-aa8d-0565a0f9f717",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "lineageTag": "7a382581-8f4f-431c-bf75-2b2652f4f663",
+            "sourceColumn": "state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "lineageTag": "a080b506-82d3-4152-a46c-5e3749a2409c",
+            "sourceColumn": "city",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "920ff4f3-e23a-41d1-9353-1844b66dd17f",
+        "partitions": [
+          {
+            "name": "DimCustomer",
+            "mode": "import",
+            "source": {
+              "expression": "let Source = Excel.Workbook(File.Contents(\"D:\\Sales_Business_Analytics\\powerbi\\Sales_Model.xlsx\"), null, true), Data = Source{[Item=\"DimCustomer\",Kind=\"Table\"]}[Data] in Table.TransformColumnTypes(Data,{{\"customer_id\", type text},{\"customer_name\", type text},{\"segment\", type text},{\"region\", type text},{\"state\", type text},{\"city\", type text}})",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimProduct",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "lineageTag": "1cc1cb06-148b-4ad3-a63f-0963165a8bf1",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_name",
+            "dataType": "string",
+            "lineageTag": "ad62c108-a3e8-4c8c-b14c-02a281f27865",
+            "sourceColumn": "product_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "lineageTag": "cfd6b4cf-5bf0-4871-90cf-721d1f3a322c",
+            "sourceColumn": "category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sub_category",
+            "dataType": "string",
+            "lineageTag": "4b22ac52-8676-441f-a032-22dbcc855231",
+            "sourceColumn": "sub_category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "3eabdb03-d260-420e-9aec-39e2c02ef507",
+        "partitions": [
+          {
+            "name": "DimProduct",
+            "mode": "import",
+            "source": {
+              "expression": "let Source = Excel.Workbook(File.Contents(\"D:\\Sales_Business_Analytics\\powerbi\\Sales_Model.xlsx\"), null, true), Data = Source{[Item=\"DimProduct\",Kind=\"Table\"]}[Data] in Table.TransformColumnTypes(Data,{{\"product_id\", type text},{\"product_name\", type text},{\"category\", type text},{\"sub_category\", type text}})",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isKey": true,
+            "lineageTag": "e701f7f0-9a68-4050-9f3f-a17483b6ec2e",
+            "sourceColumn": "date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "lineageTag": "0e32e299-cca7-441d-8b2e-11cb737e1b25",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quarter",
+            "dataType": "string",
+            "lineageTag": "59f22aba-336e-47fd-b8f2-6a3a726011ef",
+            "sourceColumn": "quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_number",
+            "dataType": "int64",
+            "lineageTag": "867621fb-7987-45f9-b8a1-3f9396c2dfda",
+            "sourceColumn": "month_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "lineageTag": "68b49f98-1708-4c7c-9fa1-4c96210ba3a4",
+            "sortByColumn": "month_number",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "year_month",
+            "dataType": "string",
+            "lineageTag": "61c570c0-23a6-4ecf-a9c1-9af100251401",
+            "sourceColumn": "year_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday_number",
+            "dataType": "int64",
+            "lineageTag": "de0fa0d1-0678-42ae-97cc-c55622ce32be",
+            "sourceColumn": "weekday_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday",
+            "dataType": "string",
+            "lineageTag": "b0b3e97e-0e0d-4676-8d4f-1d6c9baa7de4",
+            "sortByColumn": "weekday_number",
+            "sourceColumn": "weekday",
+            "summarizeBy": "none"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "628d0c26-4332-4076-ad1c-090139596035",
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "expression": "let Source = Excel.Workbook(File.Contents(\"D:\\Sales_Business_Analytics\\powerbi\\Sales_Model.xlsx\"), null, true), Data = Source{[Item=\"DimDate\",Kind=\"Table\"]}[Data] in Table.TransformColumnTypes(Data,{{\"date\", type datetime},{\"year\", Int64.Type},{\"quarter\", type text},{\"month_number\", Int64.Type},{\"month_name\", type text},{\"year_month\", type text},{\"weekday_number\", Int64.Type},{\"weekday\", type text}})",
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

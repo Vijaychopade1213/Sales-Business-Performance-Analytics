@@ -1,0 +1,5 @@
+Execution_Method,Index_Used,Execution_Time_ms,Rows_Retrieved,Matching_Records,Time_Reduction_Percent,Row_Reduction_Percent
+Full Table Scan,None,233,99151,7299,0,0
+Single Column Index,idx_region,181,19904,7299,22.32,79.93
+Composite Index Run 1,idx_region_date,55.9,7299,7299,76.01,92.64
+Composite Index Run 2,idx_region_date,43.3,7299,7299,81.42,92.64

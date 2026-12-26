@@ -1,0 +1,3 @@
+﻿sales_channel,total_orders,unique_customers,unique_products,total_quantity,total_gross_revenue,known_financial_orders,unknown_financial_orders,financial_coverage_pct
+Online,54444,5000,200,131645,1038781113.74,54248,196,99.6399970612005
+Retail Store,44707,5000,200,108249,860652759.37,44505,202,99.54816919050707

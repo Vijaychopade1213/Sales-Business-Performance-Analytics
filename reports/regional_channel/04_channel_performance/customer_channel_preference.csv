@@ -1,0 +1,4 @@
+﻿channel_preference,customer_count,total_orders,online_orders,retail_orders,customer_percentage
+Online Preferred,3117,62283,38483,23800,62.339999999999996
+Retail Preferred,1477,29004,12029,16975,29.54
+Balanced,406,7864,3932,3932,8.12

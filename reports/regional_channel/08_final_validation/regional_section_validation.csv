@@ -1,0 +1,8 @@
+﻿Step,Folder,Analytical Reports,Validation Checks,Passed Checks,Failed Checks
+93.1,01_preparation,11,28,28,0
+93.2,02_region_performance,5,33,33,0
+93.3,03_geographical_performance,14,41,41,0
+93.4,04_channel_performance,7,37,37,0
+93.5,05_region_channel_comparison,16,46,46,0
+93.6,06_regional_growth,12,39,39,0
+93.7,07_business_insights,6,27,27,0

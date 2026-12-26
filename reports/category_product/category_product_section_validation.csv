@@ -1,0 +1,9 @@
+﻿Section,Total_Checks,Passed_Checks,Failed_Checks,Pass_Rate_Pct,Status
+92.1 - Data Preparation,25,25,0,100.0,PASS
+92.2 - Category Performance,25,25,0,100.0,PASS
+92.3 - Product Performance,37,37,0,100.0,PASS
+92.4 - Pareto and ABC,32,32,0,100.0,PASS
+92.5 - Subcategory Performance,40,40,0,100.0,PASS
+92.6 - Product Growth,36,36,0,100.0,PASS
+92.7 - Business Insights,27,27,0,100.0,PASS
+92.8 - Report Export,23,23,0,100.0,PASS

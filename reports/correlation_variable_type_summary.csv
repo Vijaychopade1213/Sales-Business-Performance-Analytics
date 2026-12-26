@@ -1,0 +1,4 @@
+﻿Variable Relationship Type,total_pairs,average_pearson_strength,average_spearman_strength,average_coefficient_difference
+Derived vs Derived,15,0.5560556794756697,0.5443266659585446,0.09301106391322829
+Input vs Derived,24,0.39381396506462923,0.4736699805935003,0.10107320362311183
+Input vs Input,6,0.16704177690319946,0.16818357289916586,0.0025665353030592092

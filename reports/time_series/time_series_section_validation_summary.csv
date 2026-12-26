@@ -1,0 +1,10 @@
+﻿Section,Total_Checks,Passed_Checks,Failed_Checks,Pass_Rate_Pct,Overall_Status
+91.1 Time-Series Preparation,20,20,0,100.0,PASS
+91.2 Trend Analysis,24,24,0,100.0,PASS
+91.3 Moving Average Analysis,27,27,0,100.0,PASS
+91.4 Rolling Growth Analysis,38,38,0,100.0,PASS
+91.5 Monthly Seasonality,25,25,0,100.0,PASS
+91.6 Quarterly and Weekday Seasonality,33,33,0,100.0,PASS
+91.7 Time-Series Decomposition,29,29,0,100.0,PASS
+91.8 Business Insights,19,19,0,100.0,PASS
+91.9 Final Validation,24,24,0,100.0,PASS

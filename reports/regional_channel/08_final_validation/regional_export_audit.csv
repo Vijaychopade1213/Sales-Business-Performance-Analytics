@@ -1,0 +1,79 @@
+﻿Step,Report Name,Report Type,File Path,Original Rows,Original Columns,Exported Rows,Exported Columns,Index Preserved,Shape Match,Column Match,File Exists,File Size Bytes,Status
+93.1,Geography master,Analytical,01_preparation/geography_master.csv,15,3,15,3,False,True,True,True,393,PASS
+93.1,State-region consistency,Analytical,01_preparation/state_region_consistency.csv,14,4,14,4,False,True,True,True,315,PASS
+93.1,City geography consistency,Analytical,01_preparation/city_geography_consistency.csv,15,4,15,4,False,True,True,True,423,PASS
+93.1,Regional hierarchy summary,Analytical,01_preparation/regional_hierarchy_summary.csv,5,5,5,5,False,True,True,True,270,PASS
+93.1,State hierarchy summary,Analytical,01_preparation/state_hierarchy_summary.csv,14,3,14,3,False,True,True,True,289,PASS
+93.1,Sales channel master,Analytical,01_preparation/sales_channel_master.csv,2,1,2,1,False,True,True,True,40,PASS
+93.1,Regional coverage summary,Analytical,01_preparation/regional_coverage_summary.csv,5,9,5,9,False,True,True,True,500,PASS
+93.1,Channel coverage summary,Analytical,01_preparation/channel_coverage_summary.csv,2,9,2,9,False,True,True,True,318,PASS
+93.1,Region-channel coverage summary,Analytical,01_preparation/region_channel_coverage_summary.csv,10,8,10,8,False,True,True,True,724,PASS
+93.1,Regional channel order pivot,Analytical,01_preparation/regional_channel_order_pivot.csv,5,2,5,3,True,True,True,True,121,PASS
+93.1,Regional preparation summary,Analytical,01_preparation/regional_preparation_summary.csv,15,2,15,2,False,True,True,True,457,PASS
+93.1,Section validation,Validation,01_preparation/section_validation.csv,28,2,28,2,False,True,True,True,1036,PASS
+93.2,Region performance summary,Analytical,02_region_performance/region_performance_summary.csv,5,44,5,44,False,True,True,True,3473,PASS
+93.2,Region ranking summary,Analytical,02_region_performance/region_ranking_summary.csv,5,15,5,15,False,True,True,True,1135,PASS
+93.2,Region concentration summary,Analytical,02_region_performance/region_concentration_summary.csv,5,4,5,4,False,True,True,True,364,PASS
+93.2,Region performance insights,Analytical,02_region_performance/region_performance_insights.csv,14,3,14,3,False,True,True,True,662,PASS
+93.2,Region executive summary,Analytical,02_region_performance/region_executive_summary.csv,15,2,15,2,False,True,True,True,599,PASS
+93.2,Section validation,Validation,02_region_performance/section_validation.csv,33,2,33,2,False,True,True,True,1172,PASS
+93.3,State performance summary,Analytical,03_geographical_performance/state_performance_summary.csv,14,43,14,43,False,True,True,True,8197,PASS
+93.3,City performance summary,Analytical,03_geographical_performance/city_performance_summary.csv,15,45,15,45,False,True,True,True,9020,PASS
+93.3,State ranking summary,Analytical,03_geographical_performance/state_ranking_summary.csv,14,16,14,16,False,True,True,True,2848,PASS
+93.3,City ranking summary,Analytical,03_geographical_performance/city_ranking_summary.csv,15,17,15,17,False,True,True,True,3164,PASS
+93.3,Top 5 revenue states,Analytical,03_geographical_performance/top_5_revenue_states.csv,5,16,5,16,False,True,True,True,1190,PASS
+93.3,Bottom 5 revenue states,Analytical,03_geographical_performance/bottom_5_revenue_states.csv,5,16,5,17,True,True,True,True,1224,PASS
+93.3,Top 5 revenue cities,Analytical,03_geographical_performance/top_5_revenue_cities.csv,5,17,5,17,False,True,True,True,1221,PASS
+93.3,Bottom 5 revenue cities,Analytical,03_geographical_performance/bottom_5_revenue_cities.csv,5,17,5,18,True,True,True,True,1272,PASS
+93.3,Top 5 profit cities,Analytical,03_geographical_performance/top_5_profit_cities.csv,5,17,5,18,True,True,True,True,1246,PASS
+93.3,Top 5 margin cities,Analytical,03_geographical_performance/top_5_margin_cities.csv,5,17,5,18,True,True,True,True,1255,PASS
+93.3,Geographical insights,Analytical,03_geographical_performance/geographical_insights.csv,18,5,18,5,False,True,True,True,1045,PASS
+93.3,Executive summary,Analytical,03_geographical_performance/executive_summary.csv,12,2,12,2,False,True,True,True,444,PASS
+93.3,State-region reconciliation,Analytical,03_geographical_performance/state_region_reconciliation.csv,5,21,5,21,False,True,True,True,1250,PASS
+93.3,City-state reconciliation,Analytical,03_geographical_performance/city_state_reconciliation.csv,14,22,14,22,False,True,True,True,2468,PASS
+93.3,Section validation,Validation,03_geographical_performance/section_validation.csv,41,2,41,2,False,True,True,True,1441,PASS
+93.4,Channel performance summary,Analytical,04_channel_performance/channel_performance_summary.csv,2,44,2,44,False,True,True,True,1927,PASS
+93.4,Channel comparison summary,Analytical,04_channel_performance/channel_comparison_summary.csv,13,7,13,7,False,True,True,True,1170,PASS
+93.4,Customer channel activity,Analytical,04_channel_performance/customer_channel_activity.csv,5000,7,5000,7,False,True,True,True,305056,PASS
+93.4,Customer channel usage,Analytical,04_channel_performance/customer_channel_usage.csv,3,4,3,4,False,True,True,True,140,PASS
+93.4,Customer channel preference,Analytical,04_channel_performance/customer_channel_preference.csv,3,6,3,6,False,True,True,True,240,PASS
+93.4,Channel performance insights,Analytical,04_channel_performance/channel_performance_insights.csv,12,3,12,3,False,True,True,True,632,PASS
+93.4,Channel executive summary,Analytical,04_channel_performance/channel_executive_summary.csv,15,2,15,2,False,True,True,True,592,PASS
+93.4,Section validation,Validation,04_channel_performance/section_validation.csv,37,2,37,2,False,True,True,True,1344,PASS
+93.5,Region-channel performance,Analytical,05_region_channel_comparison/region_channel_performance.csv,10,52,10,52,False,True,True,True,7709,PASS
+93.5,Revenue pivot,Analytical,05_region_channel_comparison/revenue_pivot.csv,5,2,5,3,True,True,True,True,225,PASS
+93.5,Profit pivot,Analytical,05_region_channel_comparison/profit_pivot.csv,5,2,5,3,True,True,True,True,199,PASS
+93.5,Margin pivot,Analytical,05_region_channel_comparison/margin_pivot.csv,5,2,5,3,True,True,True,True,252,PASS
+93.5,Order pivot,Analytical,05_region_channel_comparison/order_pivot.csv,5,2,5,3,True,True,True,True,121,PASS
+93.5,AOV pivot,Analytical,05_region_channel_comparison/aov_pivot.csv,5,2,5,3,True,True,True,True,248,PASS
+93.5,Loss rate pivot,Analytical,05_region_channel_comparison/loss_rate_pivot.csv,5,2,5,3,True,True,True,True,248,PASS
+93.5,Revenue share pivot,Analytical,05_region_channel_comparison/revenue_share_pivot.csv,5,2,5,3,True,True,True,True,250,PASS
+93.5,Regional channel comparison,Analytical,05_region_channel_comparison/regional_channel_comparison.csv,5,19,5,19,False,True,True,True,1517,PASS
+93.5,Regional customer activity,Analytical,05_region_channel_comparison/regional_customer_activity.csv,5000,7,5000,7,False,True,True,True,261401,PASS
+93.5,Regional customer preference,Analytical,05_region_channel_comparison/regional_customer_preference.csv,15,5,15,5,False,True,True,True,806,PASS
+93.5,Customer preference pivot,Analytical,05_region_channel_comparison/customer_preference_pivot.csv,5,3,5,4,True,True,True,True,362,PASS
+93.5,Region reconciliation,Analytical,05_region_channel_comparison/region_reconciliation.csv,5,21,5,21,False,True,True,True,1300,PASS
+93.5,Channel reconciliation,Analytical,05_region_channel_comparison/channel_reconciliation.csv,2,21,2,21,False,True,True,True,845,PASS
+93.5,Comparative business insights,Analytical,05_region_channel_comparison/comparative_business_insights.csv,14,4,14,4,False,True,True,True,737,PASS
+93.5,Executive summary,Analytical,05_region_channel_comparison/executive_summary.csv,16,2,16,2,False,True,True,True,543,PASS
+93.5,Section validation,Validation,05_region_channel_comparison/section_validation.csv,46,2,46,2,False,True,True,True,1653,PASS
+93.6,Regional yearly performance,Analytical,06_regional_growth/regional_yearly_performance.csv,15,37,15,37,False,True,True,True,6734,PASS
+93.6,Annual business growth,Analytical,06_regional_growth/annual_business_growth.csv,3,9,3,9,False,True,True,True,472,PASS
+93.6,Regional growth summary,Analytical,06_regional_growth/regional_growth_summary.csv,5,45,5,45,False,True,True,True,4296,PASS
+93.6,Regional growth ranking,Analytical,06_regional_growth/regional_growth_ranking.csv,5,16,5,16,False,True,True,True,1821,PASS
+93.6,Regional growth contribution,Analytical,06_regional_growth/regional_growth_contribution.csv,5,5,5,5,False,True,True,True,490,PASS
+93.6,Growth profitability classification,Analytical,06_regional_growth/growth_profitability_classification.csv,3,8,3,8,False,True,True,True,510,PASS
+93.6,Regional priority review,Analytical,06_regional_growth/regional_priority_review.csv,2,45,2,45,False,True,True,True,2342,PASS
+93.6,Regional growth insights,Analytical,06_regional_growth/regional_growth_insights.csv,12,3,12,3,False,True,True,True,586,PASS
+93.6,Regional growth executive summary,Analytical,06_regional_growth/regional_growth_executive_summary.csv,18,2,18,2,False,True,True,True,626,PASS
+93.6,Regional growth reconciliation,Analytical,06_regional_growth/regional_growth_reconciliation.csv,5,21,5,21,False,True,True,True,1225,PASS
+93.6,Annual growth reconciliation,Analytical,06_regional_growth/annual_growth_reconciliation.csv,3,12,3,12,False,True,True,True,580,PASS
+93.6,Yearly regional revenue pivot,Analytical,06_regional_growth/yearly_regional_revenue_pivot.csv,3,5,3,6,True,True,True,True,269,PASS
+93.6,Section validation,Validation,06_regional_growth/section_validation.csv,39,2,39,2,False,True,True,True,1447,PASS
+93.7,Regional business insights,Analytical,07_business_insights/regional_business_insights.csv,19,8,19,8,False,True,True,True,5537,PASS
+93.7,Insight priority summary,Analytical,07_business_insights/insight_priority_summary.csv,2,3,2,3,False,True,True,True,93,PASS
+93.7,Business area summary,Analytical,07_business_insights/business_area_summary.csv,6,4,6,4,False,True,True,True,227,PASS
+93.7,Regional business action plan,Analytical,07_business_insights/regional_business_action_plan.csv,6,6,6,6,False,True,True,True,972,PASS
+93.7,Regional analysis limitations,Analytical,07_business_insights/regional_analysis_limitations.csv,10,3,10,3,False,True,True,True,1232,PASS
+93.7,Regional executive summary,Analytical,07_business_insights/regional_executive_summary.csv,30,2,30,2,False,True,True,True,1020,PASS
+93.7,Section validation,Validation,07_business_insights/section_validation.csv,27,2,27,2,False,True,True,True,1023,PASS

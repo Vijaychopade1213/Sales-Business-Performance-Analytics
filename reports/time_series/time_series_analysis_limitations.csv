@@ -1,0 +1,9 @@
+﻿Limitation,Description,Mitigation
+Synthetic Dataset,Historical patterns are simulated.,Do not generalize to actual market demand.
+Limited Historical Coverage,Only three annual cycles are available.,Use longer history for production decisions.
+Missing Financial Information,398 orders have unknown discount values.,Revenue and profit use known financial records.
+Seasonal Confounding,Rolling growth can include seasonal effects.,Compare equivalent seasonal periods.
+Decomposition Model,Only robust additive STL was evaluated.,Compare alternative models if required.
+Residual Interpretation,Residuals are unexplained model variation.,Investigate before classifying anomalies.
+Forecasting,No out-of-sample forecasting was performed.,Do not interpret strength as forecast accuracy.
+Business Recommendations,Recommendations are based on historical EDA.,Validate with operational data before adoption.
